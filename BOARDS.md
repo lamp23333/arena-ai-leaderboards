@@ -1,6 +1,6 @@
 # LMArena leaderboards — auto-generated overview
 
-Source: [lmarena-ai/leaderboard-dataset](https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset) · fetched at `2026-11-30T01:48:23.496655+00:00`
+Source: [lmarena-ai/leaderboard-dataset](https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset) · fetched at `2026-11-30T10:30:40.792657+00:00`
 
 Data files: `data/<date>/<slug>.json` (overall) and `data/<date>/all/<slug>.json` (every category).
 
@@ -210,20 +210,20 @@ publish date `2026-11-09` · 46 rows · categories: overall
 
 ## image-edit
 
-publish date `2026-11-17` · 156 rows · categories: agentic, multi_image_edit, multi_image_edit_agentic, overall
+publish date `2026-11-29` · 166 rows · categories: agentic, multi_image_edit, multi_image_edit_agentic, overall
 
 | # | model | vendor | score | ±ci | votes |
 |---|---|---|---|---|---|
-| 1 | gpt-image-2-5-sunburst | openai | 1518.62 | 4.42 | 140743 |
-| 2 | gpt-image-2-5-flare | openai | 1483.62 | 4.24 | 137820 |
-| 3 | gpt-image-2-6-sunburst-medium | openai | 1480.71 | 6.99 | 16881 |
-| 4 | mai-image-2-7 | microsoft-ai | 1475.48 | 11.02 | 3007 |
-| 5 | gpt-image-2-medium | openai | 1461.52 | 2.94 | 371930 |
-| 6 | gpt-image-2-6-flare-medium | openai | 1460.69 | 6.78 | 16830 |
-| 7 | grok-imagine-image-2-0 | xai | 1437.37 | 5.76 | 33908 |
-| 8 | mai-image-2-6 | microsoft-ai | 1427.44 | 4.66 | 82671 |
-| 9 | gemini-nano-banana-2-1 | google | 1427.17 | 5.96 | 12041 |
-| 10 | grok-imagine-image-2-0-20260801 | xai | 1418.61 | 3.98 | 144482 |
+| 1 | gpt-image-2-5-sunburst | openai | 1519.01 | 4.12 | 172922 |
+| 2 | gpt-image-2-5-flare | openai | 1484.28 | 3.94 | 170007 |
+| 3 | gpt-image-2-6-sunburst-medium | openai | 1480.36 | 5.59 | 51545 |
+| 4 | mai-image-2-7 | microsoft-ai | 1472.06 | 6.91 | 18196 |
+| 5 | gpt-image-2-medium | openai | 1460.89 | 2.83 | 398324 |
+| 6 | gpt-image-2-6-flare-medium | openai | 1458.46 | 5.43 | 51000 |
+| 7 | grok-imagine-image-2-0 | xai | 1437.93 | 5.77 | 33806 |
+| 8 | mai-image-2-6 | microsoft-ai | 1427.3 | 4.71 | 82523 |
+| 9 | grok-imagine-image-2-0-20260801 | xai | 1418.85 | 3.72 | 178851 |
+| 10 | gemini-nano-banana-2-1 | google | 1416.83 | 3.75 | 215621 |
 
 ## image-to-video
 
@@ -346,20 +346,20 @@ publish date `2026-11-22` · 11320 rows · categories: chinese, coding, creative
 
 ## text-to-image
 
-publish date `2026-11-20` · 752 rows · categories: 3d_modeling, agentic, art, cartoon, chinese, commercial_design, english, overall, photorealistic, portraits, russian, text_rendering
+publish date `2026-11-29` · 761 rows · categories: 3d_modeling, agentic, art, cartoon, chinese, commercial_design, english, overall, photorealistic, portraits, russian, text_rendering
 
 | # | model | vendor | score | ±ci | votes |
 |---|---|---|---|---|---|
-| 1 | gpt-image-2-5-sunburst | openai | 1428.96 | 4.83 | 73040 |
-| 2 | gpt-image-2-6-sunburst-medium | openai | 1412.03 | 9.12 | 7168 |
-| 3 | gpt-image-2-5-flare | openai | 1399.89 | 4.73 | 72202 |
-| 4 | mai-image-2-7 | microsoft-ai | 1384.52 | 10.49 | 4485 |
-| 5 | gpt-image-2-medium | openai | 1381.56 | 3.74 | 112925 |
-| 6 | gpt-image-2-6-flare-medium | openai | 1376.34 | 9.1 | 7042 |
-| 7 | mai-image-2-6 | microsoft-ai | 1329.0 | 4.97 | 43475 |
-| 8 | grok-imagine-image-2-0 | xai | 1318.2 | 7.49 | 9877 |
-| 9 | gemini-nano-banana-2-1 | google | 1305.01 | 5.06 | 45471 |
-| 10 | reve-2-1 | reve | 1301.63 | 7.63 | 7896 |
+| 1 | gpt-image-2-5-sunburst | openai | 1429.67 | 4.56 | 83564 |
+| 2 | gpt-image-2-6-sunburst-medium | openai | 1413.83 | 7.01 | 17768 |
+| 3 | gpt-image-2-5-flare | openai | 1397.48 | 4.47 | 82475 |
+| 4 | gpt-image-2-medium | openai | 1381.78 | 3.64 | 117586 |
+| 5 | mai-image-2-7 | microsoft-ai | 1377.95 | 8.35 | 8358 |
+| 6 | gpt-image-2-6-flare-medium | openai | 1376.56 | 7.0 | 17485 |
+| 7 | mai-image-2-6 | microsoft-ai | 1328.86 | 4.92 | 43560 |
+| 8 | grok-imagine-image-2-0 | xai | 1317.56 | 7.46 | 9912 |
+| 9 | gemini-nano-banana-2-1 | google | 1305.46 | 4.73 | 56387 |
+| 10 | reve-2-1 | reve | 1301.72 | 7.62 | 7906 |
 
 ## text-to-video
 

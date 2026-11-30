@@ -1,6 +1,6 @@
 {
   "date": "2026-11-30",
-  "fetched_at": "2026-11-30T01:48:23.496655+00:00",
+  "fetched_at": "2026-11-30T10:30:40.792657+00:00",
   "leaderboards": {
     "agent": {
       "model_count": 69,
@@ -120,10 +120,10 @@
       ]
     },
     "image-edit": {
-      "model_count": 64,
-      "rows": 156,
+      "model_count": 65,
+      "rows": 166,
       "categories": 4,
-      "publish_date": "2026-11-17",
+      "publish_date": "2026-11-29",
       "category_list": [
         "agentic",
         "multi_image_edit",
@@ -279,10 +279,10 @@
       ]
     },
     "text-to-image": {
-      "model_count": 87,
-      "rows": 752,
+      "model_count": 88,
+      "rows": 761,
       "categories": 12,
-      "publish_date": "2026-11-20",
+      "publish_date": "2026-11-29",
       "category_list": [
         "3d_modeling",
         "agentic",

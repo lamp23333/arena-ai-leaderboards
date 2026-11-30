@@ -1,0 +1,46 @@
+name: Data Watchdog
+
+on:
+  schedule:
+    # 每 3 小时检查一次：数据不是当天就自动补跑
+    - cron: '17 */3 * * *'
+  workflow_dispatch:
+    inputs:
+      force:
+        description: '强制补跑（忽略新鲜度检查）'
+        type: boolean
+        default: false
+
+permissions:
+  contents: read
+  actions: write
+
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Check data freshness
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          FORCE: ${{ inputs.force }}
+        run: |
+          set -u
+          TODAY=$(date -u +%F)
+          ARENA=$(python3 -c "import json;print(json.load(open('data/latest.json')).get('date',''))")
+          AA=$(python3 -c "import json;print(json.load(open('data-aa/latest.json')).get('date',''))")
+          echo "today=$TODAY arena=$ARENA aa=$AA force=$FORCE"
+
+          if [ "$ARENA" != "$TODAY" ] || [ "$FORCE" = "true" ]; then
+            echo "::warning::arena stale or forced ($ARENA)"
+            gh workflow run fetch.yml --repo "$GITHUB_REPOSITORY" --ref main && echo "dispatched fetch.yml"
+          fi
+
+          if [ "$AA" != "$TODAY" ] || [ "$FORCE" = "true" ]; then
+            echo "::warning::aa stale or forced ($AA)"
+            gh workflow run fetch-aa.yml --repo "$GITHUB_REPOSITORY" --ref main && echo "dispatched fetch-aa.yml"
+          fi
+
+          echo "watchdog done"

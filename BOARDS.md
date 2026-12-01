@@ -1,6 +1,6 @@
 # LMArena leaderboards — auto-generated overview
 
-Source: [lmarena-ai/leaderboard-dataset](https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset) · fetched at `2026-11-30T10:30:40.792657+00:00`
+Source: [lmarena-ai/leaderboard-dataset](https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset) · fetched at `2026-12-01T05:51:11.924418+00:00`
 
 Data files: `data/<date>/<slug>.json` (overall) and `data/<date>/all/<slug>.json` (every category).
 
@@ -176,37 +176,37 @@ publish date `2026-11-22` · 69 rows · categories: overall
 
 ## document
 
-publish date `2026-11-09` · 46 rows · categories: overall
+publish date `2026-11-30` · 48 rows · categories: overall
 
 | # | model | vendor | score | ±ci | votes |
 |---|---|---|---|---|---|
-| 1 | claude-fable-5-1-max | anthropic | 1514.84 | 15.15 | 1453 |
-| 2 | claude-opus-5-high | anthropic | 1508.66 | 5.64 | 16189 |
-| 3 | claude-opus-4-6-high | anthropic | 1507.61 | 6.36 | 29456 |
-| 4 | claude-opus-4-6 | anthropic | 1506.22 | 5.22 | 47264 |
-| 5 | claude-fable-5-high | anthropic | 1496.61 | 6.65 | 12357 |
-| 6 | claude-opus-4-7-high | anthropic | 1495.68 | 6.42 | 23327 |
-| 7 | claude-opus-4-7 | anthropic | 1494.79 | 6.39 | 23628 |
-| 8 | gpt-5-5-high | openai | 1484.29 | 5.35 | 27324 |
-| 9 | gemini-3-8-flash-high | google | 1481.92 | 7.94 | 6950 |
-| 10 | claude-sonnet-4-6 | anthropic | 1481.88 | 5.85 | 61055 |
+| 1 | claude-fable-5-1-max | anthropic | 1513.95 | 15.25 | 1443 |
+| 2 | claude-opus-5-high | anthropic | 1508.6 | 5.72 | 16105 |
+| 3 | claude-opus-4-6-high | anthropic | 1507.32 | 6.45 | 29352 |
+| 4 | claude-opus-4-6 | anthropic | 1506.25 | 5.31 | 47120 |
+| 5 | claude-fable-5-high | anthropic | 1496.48 | 6.71 | 12299 |
+| 6 | claude-opus-4-7-high | anthropic | 1495.23 | 6.51 | 23250 |
+| 7 | claude-opus-4-7 | anthropic | 1494.88 | 6.47 | 23563 |
+| 8 | gpt-5-5-high | openai | 1484.71 | 5.43 | 27210 |
+| 9 | gemini-3-8-flash-high | google | 1483.86 | 7.4 | 9219 |
+| 10 | claude-sonnet-4-6 | anthropic | 1482.19 | 5.95 | 60926 |
 
 ## document-style-control
 
-publish date `2026-11-09` · 46 rows · categories: overall
+publish date `2026-11-30` · 48 rows · categories: overall
 
 | # | model | vendor | score | ±ci | votes |
 |---|---|---|---|---|---|
-| 1 | claude-fable-5-high | anthropic | 1500.12 | 6.7 | 12357 |
-| 2 | claude-fable-5-1-max | anthropic | 1498.42 | 15.23 | 1453 |
-| 3 | claude-opus-4-6-high | anthropic | 1496.89 | 6.41 | 29456 |
-| 4 | claude-opus-4-6 | anthropic | 1495.6 | 5.3 | 47264 |
-| 5 | claude-opus-4-7 | anthropic | 1494.44 | 6.39 | 23628 |
-| 6 | claude-opus-4-7-high | anthropic | 1494.35 | 6.47 | 23327 |
-| 7 | gpt-5-6-sol-xhigh | openai | 1486.49 | 6.88 | 9649 |
-| 8 | claude-opus-5-high | anthropic | 1485.94 | 5.75 | 16189 |
-| 9 | claude-opus-4-8-high | anthropic | 1485.42 | 6.89 | 12069 |
-| 10 | gpt-5-5-high | openai | 1481.45 | 5.45 | 27324 |
+| 1 | claude-fable-5-high | anthropic | 1499.98 | 6.76 | 12299 |
+| 2 | claude-fable-5-1-max | anthropic | 1498.41 | 15.32 | 1443 |
+| 3 | claude-opus-4-6-high | anthropic | 1496.83 | 6.5 | 29352 |
+| 4 | claude-opus-4-6 | anthropic | 1495.94 | 5.38 | 47120 |
+| 5 | claude-opus-4-7 | anthropic | 1494.51 | 6.47 | 23563 |
+| 6 | claude-opus-4-7-high | anthropic | 1493.89 | 6.55 | 23250 |
+| 7 | gpt-5-6-sol-xhigh | openai | 1486.66 | 6.67 | 11429 |
+| 8 | claude-opus-5-high | anthropic | 1486.5 | 5.81 | 16105 |
+| 9 | claude-opus-4-8-high | anthropic | 1485.0 | 6.98 | 12037 |
+| 10 | gpt-5-5-high | openai | 1482.3 | 5.53 | 27210 |
 
 ## image-edit
 
@@ -227,20 +227,20 @@ publish date `2026-11-29` · 166 rows · categories: agentic, multi_image_edit, 
 
 ## image-to-video
 
-publish date `2026-11-09` · 50 rows · categories: overall
+publish date `2026-11-30` · 51 rows · categories: overall
 
 | # | model | vendor | score | ±ci | votes |
 |---|---|---|---|---|---|
-| 1 | gemini-omni-1-2-flash | google | 1503.01 | 11.84 | 2666 |
-| 2 | dreamina-seedance-2-5-720p | bytedance | 1494.05 | 8.05 | 42724 |
-| 3 | minimax-h3 | minimax | 1493.36 | 5.61 | 121481 |
-| 4 | gemini-omni-1-1-flash | google | 1487.03 | 11.03 | 3725 |
-| 5 | wan-3-0 | alibaba | 1481.84 | 10.82 | 3437 |
-| 6 | dreamina-seedance-2-0-720p | bytedance | 1479.96 | 7.03 | 148231 |
-| 7 | skyreels-v4 | skyreel | 1475.33 | 15.62 | 1542 |
-| 8 | gemini-omni-flash | google | 1462.76 | 5.52 | 136190 |
-| 9 | hidream-o1-video-1-0 | hidream | 1457.91 | 8.59 | 25149 |
-| 10 | grok-imagine-video-1-5-720p | xai | 1453.33 | 4.59 | 197120 |
+| 1 | gemini-omni-1-2-flash | google | 1510.33 | 6.32 | 69629 |
+| 2 | kling-4-0-20261103 | kling | 1497.85 | 19.81 | 1380 |
+| 3 | minimax-h3 | minimax | 1495.43 | 5.29 | 152480 |
+| 4 | dreamina-seedance-2-5-720p | bytedance | 1495.14 | 7.0 | 53624 |
+| 5 | gemini-omni-1-1-flash | google | 1487.7 | 11.05 | 3721 |
+| 6 | wan-3-0 | alibaba | 1482.74 | 10.8 | 3440 |
+| 7 | dreamina-seedance-2-0-720p | bytedance | 1478.88 | 6.72 | 158884 |
+| 8 | skyreels-v4 | skyreel | 1477.48 | 15.71 | 1539 |
+| 9 | gemini-omni-flash | google | 1466.13 | 5.41 | 158868 |
+| 10 | hidream-o1-video-1-0 | hidream | 1456.65 | 9.31 | 29590 |
 
 ## search
 
@@ -363,20 +363,20 @@ publish date `2026-11-29` · 761 rows · categories: 3d_modeling, agentic, art, 
 
 ## text-to-video
 
-publish date `2026-11-09` · 50 rows · categories: overall
+publish date `2026-11-30` · 51 rows · categories: overall
 
 | # | model | vendor | score | ±ci | votes |
 |---|---|---|---|---|---|
-| 1 | gemini-omni-1-2-flash | google | 1540.08 | 15.62 | 1714 |
-| 2 | gemini-omni-1-1-flash | google | 1512.97 | 15.32 | 1792 |
-| 3 | gemini-omni-flash | google | 1509.41 | 8.43 | 46707 |
-| 4 | flux-3-video | bfl | 1491.05 | 17.03 | 1314 |
-| 5 | grok-imagine-video-1-5 | xai | 1487.5 | 18.59 | 1249 |
-| 6 | dreamina-seedance-2-0-720p | bytedance | 1483.38 | 7.88 | 72137 |
-| 7 | dreamina-seedance-2-5-720p | bytedance | 1479.5 | 8.28 | 25421 |
-| 8 | wan-3-0 | alibaba | 1476.21 | 11.55 | 3060 |
-| 9 | skyreels-v4 | skyreel | 1458.73 | 18.3 | 1060 |
-| 10 | muse-video | meta | 1457.13 | 14.56 | 2225 |
+| 1 | gemini-omni-1-2-flash | google | 1540.65 | 8.37 | 32626 |
+| 2 | gemini-omni-1-1-flash | google | 1513.59 | 15.34 | 1786 |
+| 3 | gemini-omni-flash | google | 1510.82 | 7.98 | 57873 |
+| 4 | kling-4-0-20261103 | kling | 1505.43 | 16.33 | 1366 |
+| 5 | grok-imagine-video-1-5 | xai | 1487.38 | 18.56 | 1248 |
+| 6 | dreamina-seedance-2-5-720p | bytedance | 1487.01 | 7.5 | 35571 |
+| 7 | dreamina-seedance-2-0-720p | bytedance | 1479.8 | 7.39 | 81098 |
+| 8 | wan-3-0 | alibaba | 1476.36 | 11.54 | 3057 |
+| 9 | muse-video | meta | 1458.3 | 14.63 | 2223 |
+| 10 | skyreels-v4 | skyreel | 1457.77 | 18.34 | 1055 |
 
 ## video-edit
 
@@ -431,7 +431,7 @@ publish date `2026-11-25` · 1176 rows · categories: captioning, chinese, creat
 
 ## webdev
 
-publish date `2026-11-23` · 700 rows · categories: image_to_webdev, overall, webdev, webdev-html, webdev-react
+publish date `2026-11-30` · 702 rows · categories: image_to_webdev, overall, webdev, webdev-html, webdev-react
 
 | # | model | vendor | score | ±ci | votes |
 |---|---|---|---|---|---|

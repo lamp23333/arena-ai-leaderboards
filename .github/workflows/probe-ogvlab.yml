@@ -1,0 +1,27 @@
+name: probe-ogvlab
+on:
+  workflow_dispatch:
+jobs:
+  p:
+    runs-on: ubuntu-latest
+    steps:
+      - name: harvest
+        run: |
+          UA="Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
+          for d in opengvlab.com www.opengvlab.com; do
+            code=$(curl -sSL -m 20 -A "$UA" -o p.html -w "%{http_code}" "https://$d" 2>/dev/null || echo ERR)
+            echo "=== $d -> $code $(wc -c < p.html 2>/dev/null) bytes"
+            if [ "$code" = "200" ]; then
+              grep -oiE '<title[^>]*>[^<]*' p.html | head -1
+              echo '-- logo-ish tokens --'
+              grep -oiE 'logo[a-z0-9._/-]*|favicon[a-z0-9._/-]*' p.html | sort -u | head -15
+              echo '-- image srcs --'
+              grep -oiE 'src="[^""]{0,100}"' p.html | head -12
+            fi
+            echo
+          done
+          echo '=== direct candidates ==='
+          for p in /logo.svg /logo.png /favicon.svg /favicon.ico /apple-touch-icon.png /static/logo.svg /images/logo.svg /assets/logo.svg; do
+            out=$(curl -sSL -m 15 -A "$UA" -o f.bin -w "%{http_code} %{content_type} %{size_download}" "https://opengvlab.com$p" 2>/dev/null || echo ERR)
+            echo "$p -> $out"
+          done

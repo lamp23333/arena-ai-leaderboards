@@ -5,24 +5,16 @@ jobs:
   p:
     runs-on: ubuntu-latest
     steps:
-      - name: status codes
+      - name: paths
         run: |
           UA="Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
-          for u in \
-            /api/v2/language/models \
-            /api/v2/language/models/free \
-            /api/v2/data/llms/models \
-            /api/v2/arena/text-to-image \
-            /api/v2/arena/text-to-image/free \
-            /api/v2/arena/text-to-video \
-            /api/v2/arena/speech ; do
-            code=$(curl -sS -m 20 -A "$UA" -o body.txt -w "%{http_code}" "https://artificialanalysis.ai$u" || echo ERR)
-            echo "$code  $u  $(head -c 90 body.txt | tr -d '\n')"
-          done
-      - name: with fake key
-        run: |
-          UA="Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
-          for u in /api/v2/language/models/free /api/v2/language/models ; do
-            code=$(curl -sS -m 20 -A "$UA" -H "x-api-key: invalid_test_key" -o body.txt -w "%{http_code}" "https://artificialanalysis.ai$u" || echo ERR)
-            echo "keyed $code  $u  $(head -c 120 body.txt | tr -d '\n')"
-          done
+          curl -sS -m 30 -A "$UA" https://artificialanalysis.ai/data-api/docs/reference -o ref.html
+          echo "ref bytes: $(wc -c < ref.html)"
+          echo '--- all api/v2 paths ---'
+          grep -oE 'api/v2/[a-zA-Z0-9/_.-]+' ref.html | sort -u
+          echo '--- free endpoints only ---'
+          grep -oE 'api/v2/[a-zA-Z0-9/_.-]+' ref.html | grep '/free' | sort -u
+          echo '--- tier table ---'
+          curl -sS -m 30 -A "$UA" https://artificialanalysis.ai/data-api -o dp.html
+          sed 's/<[^>]*>/ /g' dp.html | tr -s ' ' | grep -oE 'Daily rate limit[^|]{0,120}' | head -3
+          sed 's/<[^>]*>/ /g' dp.html | tr -s ' ' | grep -oE 'requests per (day|month)' | sort | uniq -c

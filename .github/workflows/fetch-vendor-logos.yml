@@ -1,0 +1,32 @@
+name: fetch-vendor-logos
+on:
+  workflow_dispatch:
+jobs:
+  p:
+    runs-on: ubuntu-latest
+    permissions:
+      contents: write
+    steps:
+      - uses: actions/checkout@v4
+      - name: download
+        run: |
+          UA="Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
+          mkdir -p assets/logos
+          curl -sSL -m 20 -A "$UA" https://hidreamai.com/favicon.ico -o assets/logos/hidream.ico
+          curl -sSL -m 20 -A "$UA" https://diffbot.com/favicon.svg -o assets/logos/diffbot.svg
+          curl -sSL -m 20 -A "$UA" https://genmo.ai/logo.svg -o assets/logos/genmo.svg
+          curl -sSL -m 20 -A "$UA" https://unisound.com/favicon.ico -o assets/logos/unisound.ico
+          curl -sSL -m 20 -A "$UA" https://openbmb.cn/favicon.svg -o assets/logos/openbmb.svg
+          ls -l assets/logos/
+          file assets/logos/* || true
+      - name: commit
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add assets/logos
+          git diff --cached --quiet && echo "nothing to commit" && exit 0
+          git commit -m "assets: vendor logos not covered by icon CDN"
+          for i in 1 2 3 4 5; do
+            git pull --rebase --autostash && git push && break
+            echo "push retry $i"; sleep 3
+          done

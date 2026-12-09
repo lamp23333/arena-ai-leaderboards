@@ -1,0 +1,40 @@
+name: bundle-icons
+on:
+  workflow_dispatch:
+jobs:
+  p:
+    runs-on: ubuntu-latest
+    permissions:
+      contents: write
+    steps:
+      - uses: actions/checkout@v4
+      - name: download
+        run: |
+          mkdir -p assets/icons
+          UA="Mozilla/5.0"
+          for s in agnesai ai2 ai21 alibaba antgroup anthropic arcee aws baichuan baidu bfl bytedance
+cohere deepseek google happyhorse huggingface ibm ideogram inception internlm kling krea
+kwaikat lightricks liquid llava longcat luma meta microsoft minimax mistral moonshot
+nousresearch nvidia openai perplexity pika pixverse poolside prunaai recraft reflection
+reka reve runway skywork snowflake stability stepfun tencent tii together upstage vidu xai
+xiaomimimo zai zeroone; do
+            for base in "https://cdn.jsdelivr.net/npm/@lobehub/icons-static-svg@latest/icons" "https://unpkg.com/@lobehub/icons-static-svg@latest/icons"; do
+              code=$(curl -sSL -m 25 -A "$UA" -o "assets/icons/$s.svg" -w "%{http_code}" "$base/$s.svg" || echo ERR)
+              if [ "$code" = "200" ]; then break; fi
+            done
+            sz=$(wc -c < "assets/icons/$s.svg" 2>/dev/null || echo 0)
+            if [ "$sz" -lt 80 ]; then echo "WEAK $s ($sz B, code=$code)"; fi
+          done
+          echo "downloaded: $(ls assets/icons | wc -l) files"
+          du -sh assets/icons
+      - name: commit
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add assets/icons
+          git diff --cached --quiet && echo "nothing to commit" && exit 0
+          git commit -m "assets: bundle vendor icons locally (no CDN dependency)"
+          for i in 1 2 3 4 5; do
+            git pull --rebase --autostash && git push && break
+            echo "push retry $i"; sleep 3
+          done

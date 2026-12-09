@@ -26,6 +26,8 @@ import urllib.error
 import urllib.request
 
 API_URL = "https://artificialanalysis.ai/api/v2/language/models"
+# Free-tier keys are only accepted on the /free route (standard routes return 403).
+API_URL_FREE = "https://artificialanalysis.ai/api/v2/language/models/free"
 # The real leaderboard page: it ships the whole language-model catalogue
 # inside the "initialModels" prop of the Next.js flight payload.
 PAGE_URL = "https://artificialanalysis.ai/leaderboards/models"
@@ -364,7 +366,19 @@ def collect_from_page():
 
 
 def collect_from_api(key):
-    status, body = fetch(API_URL, {"x-api-key": key})
+    """Try the /free route first (works for free-tier keys), then the standard one."""
+    last = ""
+    for url in (API_URL_FREE, API_URL):
+        try:
+            return _collect_from_url(url, key)
+        except Exception as exc:
+            last = url + " -> " + type(exc).__name__ + ": " + str(exc)[:160]
+            print("api endpoint failed:", last)
+    raise RuntimeError(last or "api failed")
+
+
+def _collect_from_url(url, key):
+    status, body = fetch(url, {"x-api-key": key})
     text = body.decode("utf-8", "replace")
     if status != 200:
         raise RuntimeError("api http " + str(status) + " " + text[:200])
@@ -380,6 +394,8 @@ def collect_from_api(key):
             item = normalize(obj)
             if item:
                 out[item["model"]] = item
+    if not out:
+        raise RuntimeError("no models parsed from " + url)
     return list(out.values()), len(text)
 
 

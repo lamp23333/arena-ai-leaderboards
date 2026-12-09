@@ -5,25 +5,16 @@ jobs:
   p:
     runs-on: ubuntu-latest
     steps:
-      - name: sitemap
+      - name: docs detail
         run: |
           UA="Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
-          curl -sS -A "$UA" https://artificialanalysis.ai/sitemap.xml -o sm.xml
-          echo "sitemap bytes: $(wc -c < sm.xml)"
-          grep -o '<loc>[^<]*</loc>' sm.xml | sed 's|</*loc>||g' > urls.txt
-          echo "total urls: $(wc -l < urls.txt)"
-          echo '--- api-ish urls ---'
-          grep -Ei 'api|developer|doc|pricing|subscri|key|plan' urls.txt || echo NONE
-      - name: pages
-        run: |
-          UA="Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
-          for p in api-reference api developers api-keys pricing docs subscription; do
-            code=$(curl -sS -o page.html -w "%{http_code}" -A "$UA" "https://artificialanalysis.ai/$p" || echo ERR)
-            echo "=== /$p -> $code $(wc -c < page.html) bytes"
-            if [ "$code" = "200" ]; then
-              sed 's/<script[^>]*>/ /g; s/<[^>]*>/ /g' page.html | tr -s ' \n' ' ' > text.txt
-              grep -oiE '.{100}(api key|api-key|freetier|free tier|requests per|get started|sign up|api access|per month|per day).{160}' text.txt | head -15
-            fi
+          for u in "https://artificialanalysis.ai/api-reference" "https://artificialanalysis.ai/data-api" "https://artificialanalysis.ai/data-api/docs" "https://artificialanalysis.ai/data-api/docs/reference" "https://artificialanalysis.ai/pricing"; do
+            curl -sS -A "$UA" "$u" -o page.html
+            echo "=== $u | $(wc -c < page.html) bytes"
+            sed 's/<script[^>]*>/ /g; s/<[^>]+>/ /g' page.html | tr -s ' \n' ' ' > text.txt
+            echo '--- quota / free ---'
+            grep -oiE '.{70}(rate limit|requests per|free tier|free plan|free api|per day|per month|free of charge|no cost).{130}' text.txt | head -10
+            echo '--- hrefs ---'
+            grep -oiE 'href="[^"]{0,90}"' page.html | grep -iE 'account|sign|login|key|insight|subscri|pricing' | sort -u | head -12
+            echo
           done
-          echo '--- links containing key/signup ---'
-          grep -oiE 'href="[^"]*(sign|register|onboard|apikey|api-key)[^"]*"' page.html | sort -u | head -20

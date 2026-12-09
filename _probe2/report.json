@@ -1,0 +1,127 @@
+{
+ "heygen": {
+  "err": "no verifiable svg"
+ },
+ "inworld": {
+  "host": "inworld.ai",
+  "kind": "named",
+  "conf": "high",
+  "url": "https://static.inworld.ai/public-website-2025/images/static/7cf7e79990876119d72b02b3.svg",
+  "marks": "inworld",
+  "paths": 2
+ },
+ "hume-ai": {
+  "err": "no verifiable svg"
+ },
+ "kyutai": {
+  "err": "no verifiable svg"
+ },
+ "soniox": {
+  "err": "no verifiable svg"
+ },
+ "rev-ai": {
+  "err": "no verifiable svg"
+ },
+ "resemble-ai": {
+  "err": "no verifiable svg"
+ },
+ "creatify": {
+  "err": "no verifiable svg"
+ },
+ "utopai-studios": {
+  "err": "no verifiable svg"
+ },
+ "breezeblue": {
+  "err": "no verifiable svg"
+ },
+ "lokutor": {
+  "err": "no verifiable svg"
+ },
+ "salesforce": {
+  "err": "no verifiable svg"
+ },
+ "async": {
+  "err": "no verifiable svg"
+ },
+ "bland-ai": {
+  "err": "no verifiable svg"
+ },
+ "modulate": {
+  "err": "no verifiable svg"
+ },
+ "speechifyai": {
+  "err": "no verifiable svg"
+ },
+ "openvoice": {
+  "err": "no verifiable svg"
+ },
+ "murf-ai": {
+  "err": "no verifiable svg"
+ },
+ "sk-telecom": {
+  "err": "no verifiable svg"
+ },
+ "silma-ai": {
+  "err": "no verifiable svg"
+ },
+ "hidream": {
+  "err": "no verifiable svg"
+ },
+ "mureka": {
+  "err": "no verifiable svg"
+ },
+ "krafton": {
+  "err": "no verifiable svg"
+ },
+ "nanbeige": {
+  "err": "no verifiable svg"
+ },
+ "yoob": {
+  "err": "no verifiable svg"
+ },
+ "newport-ai": {
+  "err": "no verifiable svg"
+ },
+ "multiverse-computing": {
+  "err": "no verifiable svg"
+ },
+ "apodex": {
+  "err": "no verifiable svg"
+ },
+ "korea-telecom": {
+  "err": "URLError:<urlopen error timed out>"
+ },
+ "nlpearl": {
+  "err": "no verifiable svg"
+ },
+ "neuphonic": {
+  "err": "no verifiable svg"
+ },
+ "metavoice": {
+  "err": "HTTPError:HTTP Error 403: Forbidden"
+ },
+ "canva": {
+  "err": "HTTPError:HTTP Error 403: Forbidden"
+ },
+ "china-mobile": {
+  "err": "no verifiable svg"
+ },
+ "migu": {
+  "err": "no verifiable svg"
+ },
+ "hithink": {
+  "err": "no verifiable svg"
+ },
+ "joy-future-academy": {
+  "err": "no verifiable svg"
+ },
+ "boson-ai": {
+  "err": "no verifiable svg"
+ },
+ "sonauto": {
+  "err": "no verifiable svg"
+ },
+ "institute-of-foundation-models": {
+  "err": "no verifiable svg"
+ }
+}

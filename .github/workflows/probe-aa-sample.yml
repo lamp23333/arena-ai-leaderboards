@@ -1,0 +1,16 @@
+name: probe-aa-sample
+on:
+  workflow_dispatch:
+jobs:
+  p:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: sample
+        env:
+          AA_API_KEY: ${{ secrets.AA_API_KEY }}
+        run: |
+          echo 'CmltcG9ydCBqc29uLCBvcywgdXJsbGliLnJlcXVlc3QKCktFWSA9IChvcy5lbnZpcm9uLmdldCgnQUFfQVBJX0tFWScpIG9yICcnKS5zdHJpcCgpClVBID0geydVc2VyLUFnZW50JzogJ01vemlsbGEvNS4wJywgJ0FjY2VwdCc6ICdhcHBsaWNhdGlvbi9qc29uJywgJ3gtYXBpLWtleSc6IEtFWX0KQkFTRSA9ICdodHRwczovL2FydGlmaWNpYWxhbmFseXNpcy5haScKCmZvciBib2FyZCBpbiBbJ3RleHQtdG8taW1hZ2UnLCAnc3BlZWNoLXRvLXNwZWVjaCcsICdzcGVlY2gtdG8tdGV4dCcsICdtdXNpYy13aXRoLXZvY2FscyddOgogICAgdXJsID0gQkFTRSArICcvYXBpL3YyL21lZGlhLycgKyBib2FyZCArICcvbW9kZWxzL2ZyZWUnCiAgICB3aXRoIHVybGxpYi5yZXF1ZXN0LnVybG9wZW4odXJsbGliLnJlcXVlc3QuUmVxdWVzdCh1cmwsIGhlYWRlcnM9VUEpLCB0aW1lb3V0PTQwKSBhcyByOgogICAgICAgIGQgPSBqc29uLmxvYWRzKHIucmVhZCgpKQogICAgcm93cyA9IGRbJ2RhdGEnXQogICAgcHJpbnQoJz09PT09JywgYm9hcmQsICdyb3dzPScsIGxlbihyb3dzKSkKICAgIHByaW50KGpzb24uZHVtcHMocm93c1swXSwgaW5kZW50PTEsIGVuc3VyZV9hc2NpaT1GYWxzZSlbOjkwMF0pCiAgICBwcmludCgpCg==' | base64 -d > c.py
+          python3 c.py

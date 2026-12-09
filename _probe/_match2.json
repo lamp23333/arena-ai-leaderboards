@@ -1,0 +1,18 @@
+{
+ "inclusionai": {
+  "source": "lobehub",
+  "name": "antgroup"
+ },
+ "rime": {
+  "source": "simple-icons",
+  "name": "rime"
+ },
+ "zoom": {
+  "source": "simple-icons",
+  "name": "zoom"
+ },
+ "deepgram": {
+  "source": "simple-icons",
+  "name": "deepgram"
+ }
+}

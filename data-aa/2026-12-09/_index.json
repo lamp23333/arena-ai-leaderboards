@@ -1,0 +1,175 @@
+{
+ "date": "2026-12-09",
+ "boards": [
+  {
+   "slug": "language",
+   "label": "Language Models",
+   "score_label": "Index",
+   "lower_is_better": false,
+   "columns": [
+    "rank",
+    "model",
+    "vendor",
+    "score",
+    "price_in",
+    "price_out",
+    "speed"
+   ],
+   "count": 172
+  },
+  {
+   "slug": "text-to-image",
+   "label": "Text to Image",
+   "score_label": "ELO",
+   "lower_is_better": false,
+   "columns": [
+    "rank",
+    "model",
+    "vendor",
+    "score",
+    "ci"
+   ],
+   "count": 121
+  },
+  {
+   "slug": "image-editing",
+   "label": "Image Editing",
+   "score_label": "ELO",
+   "lower_is_better": false,
+   "columns": [
+    "rank",
+    "model",
+    "vendor",
+    "score",
+    "ci"
+   ],
+   "count": 90
+  },
+  {
+   "slug": "text-to-video",
+   "label": "Text to Video",
+   "score_label": "ELO",
+   "lower_is_better": false,
+   "columns": [
+    "rank",
+    "model",
+    "vendor",
+    "score",
+    "ci"
+   ],
+   "count": 44
+  },
+  {
+   "slug": "text-to-video-audio",
+   "label": "Text to Video (Audio)",
+   "score_label": "ELO",
+   "lower_is_better": false,
+   "columns": [
+    "rank",
+    "model",
+    "vendor",
+    "score",
+    "ci"
+   ],
+   "count": 40
+  },
+  {
+   "slug": "image-to-video",
+   "label": "Image to Video",
+   "score_label": "ELO",
+   "lower_is_better": false,
+   "columns": [
+    "rank",
+    "model",
+    "vendor",
+    "score",
+    "ci"
+   ],
+   "count": 46
+  },
+  {
+   "slug": "image-to-video-audio",
+   "label": "Image to Video (Audio)",
+   "score_label": "ELO",
+   "lower_is_better": false,
+   "columns": [
+    "rank",
+    "model",
+    "vendor",
+    "score",
+    "ci"
+   ],
+   "count": 41
+  },
+  {
+   "slug": "text-to-speech",
+   "label": "Text to Speech",
+   "score_label": "ELO",
+   "lower_is_better": false,
+   "columns": [
+    "rank",
+    "model",
+    "vendor",
+    "score",
+    "ci"
+   ],
+   "count": 109
+  },
+  {
+   "slug": "speech-to-speech",
+   "label": "Speech to Speech",
+   "score_label": "BBA",
+   "lower_is_better": false,
+   "columns": [
+    "rank",
+    "model",
+    "vendor",
+    "score",
+    "fdb",
+    "tau"
+   ],
+   "count": 44
+  },
+  {
+   "slug": "speech-to-text",
+   "label": "Speech to Text",
+   "score_label": "WER",
+   "lower_is_better": true,
+   "columns": [
+    "rank",
+    "model",
+    "vendor",
+    "wer"
+   ],
+   "count": 76
+  },
+  {
+   "slug": "music-instrumental",
+   "label": "Music (Instrumental)",
+   "score_label": "ELO",
+   "lower_is_better": false,
+   "columns": [
+    "rank",
+    "model",
+    "vendor",
+    "score",
+    "ci"
+   ],
+   "count": 19
+  },
+  {
+   "slug": "music-with-vocals",
+   "label": "Music (Vocals)",
+   "score_label": "ELO",
+   "lower_is_better": false,
+   "columns": [
+    "rank",
+    "model",
+    "vendor",
+    "score",
+    "ci"
+   ],
+   "count": 15
+  }
+ ]
+}

@@ -1,0 +1,461 @@
+{
+ "source": "api",
+ "fetched_at": "2026-12-09T10:27:57Z",
+ "doc": "https://artificialanalysis.ai/data-api",
+ "label": "Speech to Speech",
+ "score_label": "BBA",
+ "lower_is_better": false,
+ "columns": [
+  "rank",
+  "model",
+  "vendor",
+  "score",
+  "fdb",
+  "tau"
+ ],
+ "date": "2026-12-09",
+ "board": "speech-to-speech",
+ "count": 44,
+ "models": [
+  {
+   "model": "ming-3-0-audio-flash",
+   "model_display": "Ming-3.0-audio-flash",
+   "vendor": "ant-group",
+   "score": 0.998,
+   "bba": 0.998,
+   "fdb": null,
+   "tau": null,
+   "rank": 1
+  },
+  {
+   "model": "stepaudio-3-realtime",
+   "model_display": "StepAudio 3 Realtime",
+   "vendor": "stepfun",
+   "score": 0.997,
+   "bba": 0.997,
+   "fdb": 0.989,
+   "tau": null,
+   "rank": 2
+  },
+  {
+   "model": "phonic-1-1-high",
+   "model_display": "Phonic 1.1 (High)",
+   "vendor": "phonic",
+   "score": 0.995,
+   "bba": 0.995,
+   "fdb": null,
+   "tau": 0.871,
+   "rank": 3
+  },
+  {
+   "model": "qwen-audio-3-0-realtime-plus",
+   "model_display": "Qwen Audio 3.0 Realtime Plus",
+   "vendor": "alibaba",
+   "score": 0.992,
+   "bba": 0.992,
+   "fdb": 0.984,
+   "tau": 0.598,
+   "rank": 4
+  },
+  {
+   "model": "phonic-1-high",
+   "model_display": "Phonic 1 (High)",
+   "vendor": "phonic",
+   "score": 0.989,
+   "bba": 0.989,
+   "fdb": null,
+   "tau": 0.856,
+   "rank": 5
+  },
+  {
+   "model": "eleven-realtime-v1-max",
+   "model_display": "Eleven Realtime v1 Max",
+   "vendor": "elevenlabs",
+   "score": 0.988,
+   "bba": 0.988,
+   "fdb": 0.941,
+   "tau": 0.578,
+   "rank": 6
+  },
+  {
+   "model": "qwen-3-5-omni-plus-realtime",
+   "model_display": "Qwen3.5 Omni Plus Realtime",
+   "vendor": "alibaba",
+   "score": 0.987,
+   "bba": 0.987,
+   "fdb": null,
+   "tau": null,
+   "rank": 7
+  },
+  {
+   "model": "grok-voice-3-0",
+   "model_display": "Grok Voice 3.0",
+   "vendor": "spacexai",
+   "score": 0.985,
+   "bba": 0.985,
+   "fdb": 0.97,
+   "tau": 0.669,
+   "rank": 8
+  },
+  {
+   "model": "keen-chatter-high",
+   "model_display": "Gemini 4 Live (High)",
+   "vendor": "google",
+   "score": 0.983,
+   "bba": 0.983,
+   "fdb": 0.945,
+   "tau": 0.796,
+   "rank": 9
+  },
+  {
+   "model": "step-audio-r1-async",
+   "model_display": "Step-Audio R1.1 (Realtime)",
+   "vendor": "stepfun",
+   "score": 0.976,
+   "bba": 0.976,
+   "fdb": null,
+   "tau": null,
+   "rank": 10
+  },
+  {
+   "model": "sov-omni-1-mini",
+   "model_display": "SOV-Omni-1-Mini",
+   "vendor": "salesforce",
+   "score": 0.97,
+   "bba": 0.97,
+   "fdb": null,
+   "tau": 0.449,
+   "rank": 11
+  },
+  {
+   "model": "gemini-3-1-flash-audio-preview-mar-2026-high",
+   "model_display": "Gemini 3.1 Flash Audio Preview (Mar 2026) - High",
+   "vendor": "google",
+   "score": 0.966,
+   "bba": 0.966,
+   "fdb": null,
+   "tau": 0.318,
+   "rank": 12
+  },
+  {
+   "model": "gpt-realtime-2-high",
+   "model_display": "GPT-Realtime-2 High",
+   "vendor": "openai",
+   "score": 0.966,
+   "bba": 0.966,
+   "fdb": 0.953,
+   "tau": 0.34,
+   "rank": 13
+  },
+  {
+   "model": "qwen-audio-3-0-realtime-flash",
+   "model_display": "Qwen Audio 3.0 Realtime Flash",
+   "vendor": "alibaba",
+   "score": 0.961,
+   "bba": 0.961,
+   "fdb": 0.969,
+   "tau": 0.28,
+   "rank": 14
+  },
+  {
+   "model": "gpt-realtime-2-1-high",
+   "model_display": "GPT-Realtime-2.1 High",
+   "vendor": "openai",
+   "score": 0.958,
+   "bba": 0.958,
+   "fdb": 0.957,
+   "tau": 0.358,
+   "rank": 15
+  },
+  {
+   "model": "gpt-realtime-2-medium",
+   "model_display": "GPT-Realtime-2 Medium",
+   "vendor": "openai",
+   "score": 0.933,
+   "bba": 0.933,
+   "fdb": 0.952,
+   "tau": 0.374,
+   "rank": 16
+  },
+  {
+   "model": "walkie-talkie",
+   "model_display": "Gemini 3.8 Live",
+   "vendor": "google",
+   "score": 0.917,
+   "bba": 0.917,
+   "fdb": 0.961,
+   "tau": 0.356,
+   "rank": 17
+  },
+  {
+   "model": "gemini-2-5-flash-native-audio-dialog-thinking",
+   "model_display": "Gemini 2.5 Flash Native Audio Dialog Thinking",
+   "vendor": "google",
+   "score": 0.907,
+   "bba": 0.907,
+   "fdb": null,
+   "tau": null,
+   "rank": 18
+  },
+  {
+   "model": "gpt-live-1-diamond-alpha-astra-medium",
+   "model_display": "GPT-Live-1 (Astra, medium)",
+   "vendor": "openai",
+   "score": 0.901,
+   "bba": 0.901,
+   "fdb": 0.949,
+   "tau": 0.804,
+   "rank": 19
+  },
+  {
+   "model": "gpt-live-1-diamond-alpha-sol-low",
+   "model_display": "GPT-Live-1 (Sol, low)",
+   "vendor": "openai",
+   "score": 0.89,
+   "bba": 0.89,
+   "fdb": 0.973,
+   "tau": 0.747,
+   "rank": 20
+  },
+  {
+   "model": "nova-sonic-2-0",
+   "model_display": "Nova 2.0 Sonic",
+   "vendor": "amazon",
+   "score": 0.881,
+   "bba": 0.881,
+   "fdb": null,
+   "tau": null,
+   "rank": 21
+  },
+  {
+   "model": "gpt-realtime-2-1-minimal",
+   "model_display": "GPT-Realtime-2.1 Minimal",
+   "vendor": "openai",
+   "score": 0.868,
+   "bba": 0.868,
+   "fdb": 0.927,
+   "tau": 0.291,
+   "rank": 22
+  },
+  {
+   "model": "deepslate-opal",
+   "model_display": "Deepslate Opal",
+   "vendor": "deepslate",
+   "score": 0.85,
+   "bba": 0.85,
+   "fdb": 0.857,
+   "tau": 0.175,
+   "rank": 23
+  },
+  {
+   "model": "gpt-realtime-aug-25",
+   "model_display": "GPT Realtime (Aug 2025)",
+   "vendor": "openai",
+   "score": 0.833,
+   "bba": 0.833,
+   "fdb": 0.939,
+   "tau": 0.284,
+   "rank": 24
+  },
+  {
+   "model": "gpt-realtime-1-5",
+   "model_display": "GPT-Realtime-1.5",
+   "vendor": "openai",
+   "score": 0.814,
+   "bba": 0.814,
+   "fdb": 0.957,
+   "tau": 0.3,
+   "rank": 25
+  },
+  {
+   "model": "eleven-realtime-v1-mini",
+   "model_display": "Eleven Realtime v1 Mini",
+   "vendor": "elevenlabs",
+   "score": 0.759,
+   "bba": 0.759,
+   "fdb": 0.958,
+   "tau": 0.538,
+   "rank": 26
+  },
+  {
+   "model": "gpt-realtime-2-1-mini-high",
+   "model_display": "GPT-Realtime-2.1 Mini High",
+   "vendor": "openai",
+   "score": 0.747,
+   "bba": 0.747,
+   "fdb": 0.917,
+   "tau": 0.294,
+   "rank": 27
+  },
+  {
+   "model": "gpt-realtime-2-minimal",
+   "model_display": "GPT-Realtime-2 Minimal",
+   "vendor": "openai",
+   "score": 0.718,
+   "bba": 0.718,
+   "fdb": 0.961,
+   "tau": 0.296,
+   "rank": 28
+  },
+  {
+   "model": "gemini-3-1-flash-audio-preview-mar-2026-minimal",
+   "model_display": "Gemini 3.1 Flash Audio Preview (Mar 2026) - Minimal",
+   "vendor": "google",
+   "score": 0.713,
+   "bba": 0.713,
+   "fdb": null,
+   "tau": 0.227,
+   "rank": 29
+  },
+  {
+   "model": "gpt-4o-mini-realtime-dec-2024",
+   "model_display": "GPT-4o mini Realtime (Dec '24)",
+   "vendor": "openai",
+   "score": 0.689,
+   "bba": 0.689,
+   "fdb": null,
+   "tau": null,
+   "rank": 30
+  },
+  {
+   "model": "gemini-2-5-flash-native-audio-dialog",
+   "model_display": "Gemini 2.5 Flash Native Audio Dialog",
+   "vendor": "google",
+   "score": 0.686,
+   "bba": 0.686,
+   "fdb": null,
+   "tau": null,
+   "rank": 31
+  },
+  {
+   "model": "higgs-realtime",
+   "model_display": "Higgs Realtime",
+   "vendor": "boson-ai",
+   "score": 0.686,
+   "bba": 0.686,
+   "fdb": 0.928,
+   "tau": 0.186,
+   "rank": 32
+  },
+  {
+   "model": "gpt-realtime-mini-oct-25",
+   "model_display": "GPT Realtime Mini (Oct 2025)",
+   "vendor": "openai",
+   "score": 0.636,
+   "bba": 0.636,
+   "fdb": 0.957,
+   "tau": 0.209,
+   "rank": 33
+  },
+  {
+   "model": "gpt-realtime-2-1-mini-minimal",
+   "model_display": "GPT-Realtime-2.1 Mini Minimal",
+   "vendor": "openai",
+   "score": 0.627,
+   "bba": 0.627,
+   "fdb": 0.918,
+   "tau": 0.238,
+   "rank": 34
+  },
+  {
+   "model": "qwen-3-5-omni-flash-realtime",
+   "model_display": "Qwen3.5 Omni Flash Realtime",
+   "vendor": "alibaba",
+   "score": 0.59,
+   "bba": 0.59,
+   "fdb": null,
+   "tau": null,
+   "rank": 35
+  },
+  {
+   "model": "qwen3-omni-30b-a3b-instruct",
+   "model_display": "Qwen3 Omni 30B A3B Instruct",
+   "vendor": "alibaba",
+   "score": 0.587,
+   "bba": 0.587,
+   "fdb": 0.727,
+   "tau": null,
+   "rank": 36
+  },
+  {
+   "model": "raon-speechchat",
+   "model_display": "Raon SpeechChat",
+   "vendor": "krafton",
+   "score": 0.575,
+   "bba": 0.575,
+   "fdb": 0.862,
+   "tau": null,
+   "rank": 37
+  },
+  {
+   "model": "qwen3-omni-30b-a3b-instruct-realtime",
+   "model_display": "Qwen3 Omni 30B A3B Instruct (Realtime)",
+   "vendor": "alibaba",
+   "score": 0.568,
+   "bba": 0.568,
+   "fdb": null,
+   "tau": null,
+   "rank": 38
+  },
+  {
+   "model": "4o-audio-chatcompletions",
+   "model_display": "GPT 4o audio chatcompletions",
+   "vendor": "openai",
+   "score": 0.543,
+   "bba": 0.543,
+   "fdb": null,
+   "tau": null,
+   "rank": 39
+  },
+  {
+   "model": "freeze-omni",
+   "model_display": "Freeze-Omni",
+   "vendor": "vita-mllm",
+   "score": 0.334,
+   "bba": 0.334,
+   "fdb": 0.587,
+   "tau": null,
+   "rank": 40
+  },
+  {
+   "model": "nemotron-voicechat",
+   "model_display": "Nemotron 3 VoiceChat (V1)",
+   "vendor": "nvidia",
+   "score": 0.27,
+   "bba": 0.27,
+   "fdb": 0.529,
+   "tau": null,
+   "rank": 41
+  },
+  {
+   "model": "personaplex-7b-v1",
+   "model_display": "PersonaPlex",
+   "vendor": "nvidia",
+   "score": 0.191,
+   "bba": 0.191,
+   "fdb": 0.91,
+   "tau": null,
+   "rank": 42
+  },
+  {
+   "model": "flm-audio",
+   "model_display": "FLM-Audio",
+   "vendor": "cofe-ai",
+   "score": 0.16,
+   "bba": 0.16,
+   "fdb": 0.62,
+   "tau": null,
+   "rank": 43
+  },
+  {
+   "model": "moshi",
+   "model_display": "Moshi",
+   "vendor": "kyutai",
+   "score": 0.044,
+   "bba": 0.044,
+   "fdb": 0.61,
+   "tau": null,
+   "rank": 44
+  }
+ ]
+}

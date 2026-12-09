@@ -1,0 +1,892 @@
+{
+ "source": "api",
+ "fetched_at": "2026-12-09T10:27:57Z",
+ "doc": "https://artificialanalysis.ai/data-api",
+ "label": "Text to Speech",
+ "score_label": "ELO",
+ "lower_is_better": false,
+ "columns": [
+  "rank",
+  "model",
+  "vendor",
+  "score",
+  "ci"
+ ],
+ "date": "2026-12-09",
+ "board": "text-to-speech",
+ "count": 109,
+ "models": [
+  {
+   "model": "qwen-audio-3-1-tts-plus-provider-voice",
+   "model_display": "Qwen-Audio-3.1-TTS-Plus",
+   "vendor": "alibaba",
+   "score": 1352,
+   "ci": 19,
+   "rank": 1
+  },
+  {
+   "model": "eleven-v4-turbo",
+   "model_display": "Eleven v4 Turbo",
+   "vendor": "elevenlabs",
+   "score": 1343,
+   "ci": 14,
+   "rank": 2
+  },
+  {
+   "model": "eleven-v4",
+   "model_display": "Eleven v4",
+   "vendor": "elevenlabs",
+   "score": 1338,
+   "ci": 14,
+   "rank": 3
+  },
+  {
+   "model": "s3-pro",
+   "model_display": "Fish Audio S3 Pro",
+   "vendor": "fish-audio",
+   "score": 1334,
+   "ci": 20,
+   "rank": 4
+  },
+  {
+   "model": "stepaudio-3-tts",
+   "model_display": "StepAudio 3 TTS",
+   "vendor": "stepfun",
+   "score": 1307,
+   "ci": 16,
+   "rank": 5
+  },
+  {
+   "model": "simba-3-5",
+   "model_display": "Simba 3.5",
+   "vendor": "speechifyai",
+   "score": 1295,
+   "ci": 15,
+   "rank": 6
+  },
+  {
+   "model": "sonic-3-6",
+   "model_display": "Sonic 3.6",
+   "vendor": "cartesia",
+   "score": 1294,
+   "ci": 12,
+   "rank": 7
+  },
+  {
+   "model": "gemini-3-8-flash-tts",
+   "model_display": "Gemini 3.8 Flash TTS",
+   "vendor": "google",
+   "score": 1284,
+   "ci": 12,
+   "rank": 8
+  },
+  {
+   "model": "drama3",
+   "model_display": "Fish Audio Drama 3",
+   "vendor": "fish-audio",
+   "score": 1279,
+   "ci": 15,
+   "rank": 9
+  },
+  {
+   "model": "lightning-v3-1-pro-oct-2026",
+   "model_display": "Lightning V3.1 Pro (Oct 2026)",
+   "vendor": "smallest-ai",
+   "score": 1279,
+   "ci": 13,
+   "rank": 10
+  },
+  {
+   "model": "realtime-tts-2",
+   "model_display": "Realtime TTS-2",
+   "vendor": "inworld",
+   "score": 1273,
+   "ci": 12,
+   "rank": 11
+  },
+  {
+   "model": "gemini-3-8-flash-lite-tts",
+   "model_display": "Gemini 3.8 Flash-Lite TTS",
+   "vendor": "google",
+   "score": 1269,
+   "ci": 12,
+   "rank": 12
+  },
+  {
+   "model": "qwen-audio-3-0-tts-plus",
+   "model_display": "Qwen-Audio-3.0-TTS-Plus",
+   "vendor": "alibaba",
+   "score": 1261,
+   "ci": 12,
+   "rank": 13
+  },
+  {
+   "model": "simba-3-2",
+   "model_display": "Simba 3.2",
+   "vendor": "speechifyai",
+   "score": 1257,
+   "ci": 11,
+   "rank": 14
+  },
+  {
+   "model": "drama3-preview",
+   "model_display": "Fish Audio Drama 3 Preview",
+   "vendor": "fish-audio",
+   "score": 1239,
+   "ci": 12,
+   "rank": 15
+  },
+  {
+   "model": "breeze-tts-2",
+   "model_display": "Breeze TTS 2",
+   "vendor": "breezeblue",
+   "score": 1227,
+   "ci": 12,
+   "rank": 16
+  },
+  {
+   "model": "gemini-3-1-tts",
+   "model_display": "Gemini 3.1 Flash TTS",
+   "vendor": "google",
+   "score": 1219,
+   "ci": 10,
+   "rank": 17
+  },
+  {
+   "model": "mitty",
+   "model_display": "v3 Conversational",
+   "vendor": "elevenlabs",
+   "score": 1218,
+   "ci": 11,
+   "rank": 18
+  },
+  {
+   "model": "st260826",
+   "model_display": "StepAudio 2.5 TTS (Aug 2026)",
+   "vendor": "stepfun",
+   "score": 1215,
+   "ci": 12,
+   "rank": 19
+  },
+  {
+   "model": "realtime-tts-2-flash-research-preview",
+   "model_display": "Realtime TTS-2 Flash",
+   "vendor": "inworld",
+   "score": 1215,
+   "ci": 11,
+   "rank": 20
+  },
+  {
+   "model": "voxtral-3-tts",
+   "model_display": "Voxtral 3 TTS",
+   "vendor": "mistral",
+   "score": 1210,
+   "ci": 12,
+   "rank": 21
+  },
+  {
+   "model": "assemblyai-tts-1",
+   "model_display": "AssemblyAI-TTS-1",
+   "vendor": "assemblyai",
+   "score": 1207,
+   "ci": 14,
+   "rank": 22
+  },
+  {
+   "model": "sonic-3-5",
+   "model_display": "Sonic 3.5",
+   "vendor": "cartesia",
+   "score": 1197,
+   "ci": 10,
+   "rank": 23
+  },
+  {
+   "model": "eleven-v3",
+   "model_display": "Eleven v3",
+   "vendor": "elevenlabs",
+   "score": 1194,
+   "ci": 10,
+   "rank": 24
+  },
+  {
+   "model": "luna-tts",
+   "model_display": "Luna TTS",
+   "vendor": "vui-labs",
+   "score": 1186,
+   "ci": 10,
+   "rank": 25
+  },
+  {
+   "model": "soniox-tts-rt-v2",
+   "model_display": "Soniox TTS Real-Time v2",
+   "vendor": "soniox",
+   "score": 1180,
+   "ci": 10,
+   "rank": 26
+  },
+  {
+   "model": "s2-1-pro-oct-2026",
+   "model_display": "Fish Audio S2.1 Pro (Oct 2026)",
+   "vendor": "fish-audio",
+   "score": 1177,
+   "ci": 12,
+   "rank": 27
+  },
+  {
+   "model": "gradium-tts-oct-2026",
+   "model_display": "Gradium TTS (Oct 2026)",
+   "vendor": "gradium",
+   "score": 1175,
+   "ci": 12,
+   "rank": 28
+  },
+  {
+   "model": "ming-3-0-tts",
+   "model_display": "Ming-3.0-tts",
+   "vendor": "ant-group",
+   "score": 1175,
+   "ci": 12,
+   "rank": 29
+  },
+  {
+   "model": "gradium-tts-sep-2026",
+   "model_display": "Gradium TTS (Sep 2026)",
+   "vendor": "gradium",
+   "score": 1173,
+   "ci": 11,
+   "rank": 30
+  },
+  {
+   "model": "speech-2-8-hd",
+   "model_display": "Speech 2.8 HD",
+   "vendor": "minimax",
+   "score": 1172,
+   "ci": 10,
+   "rank": 31
+  },
+  {
+   "model": "xai-text-to-speech",
+   "model_display": "SpaceXAI TTS",
+   "vendor": "spacexai",
+   "score": 1161,
+   "ci": 12,
+   "rank": 32
+  },
+  {
+   "model": "falcon-2",
+   "model_display": "Falcon 2",
+   "vendor": "murf-ai",
+   "score": 1158,
+   "ci": 11,
+   "rank": 33
+  },
+  {
+   "model": "azure-hd-2-5",
+   "model_display": "Azure HD 2.5",
+   "vendor": "microsoft",
+   "score": 1155,
+   "ci": 10,
+   "rank": 34
+  },
+  {
+   "model": "gradium-tts-beta",
+   "model_display": "Gradium TTS (Aug 2026)",
+   "vendor": "gradium",
+   "score": 1155,
+   "ci": 11,
+   "rank": 35
+  },
+  {
+   "model": "falcon-2.1",
+   "model_display": "Falcon 2.1",
+   "vendor": "murf-ai",
+   "score": 1152,
+   "ci": 14,
+   "rank": 36
+  },
+  {
+   "model": "speech-2-8-turbo",
+   "model_display": "Speech 2.8 Turbo",
+   "vendor": "minimax",
+   "score": 1150,
+   "ci": 10,
+   "rank": 37
+  },
+  {
+   "model": "async-flash-v1-5",
+   "model_display": "Async Flash v1.5",
+   "vendor": "async",
+   "score": 1137,
+   "ci": 11,
+   "rank": 38
+  },
+  {
+   "model": "step-tts-2-mar-2026",
+   "model_display": "Step TTS 2 (Mar 2026)",
+   "vendor": "stepfun",
+   "score": 1136,
+   "ci": 11,
+   "rank": 39
+  },
+  {
+   "model": "async-pro-v1-0",
+   "model_display": "Async Pro v1.0",
+   "vendor": "async",
+   "score": 1134,
+   "ci": 11,
+   "rank": 40
+  },
+  {
+   "model": "pearl-tts-v2-flash",
+   "model_display": "Pearl TTS v2 Flash",
+   "vendor": "nlpearl",
+   "score": 1132,
+   "ci": 16,
+   "rank": 41
+  },
+  {
+   "model": "speech-2.6-turbo",
+   "model_display": "Speech 2.6 Turbo",
+   "vendor": "minimax",
+   "score": 1126,
+   "ci": 10,
+   "rank": 42
+  },
+  {
+   "model": "speech-2.6-hd",
+   "model_display": "Speech 2.6 HD",
+   "vendor": "minimax",
+   "score": 1124,
+   "ci": 10,
+   "rank": 43
+  },
+  {
+   "model": "rime-coda-v2",
+   "model_display": "Coda v2",
+   "vendor": "rime",
+   "score": 1122,
+   "ci": 13,
+   "rank": 44
+  },
+  {
+   "model": "silma-tts-v2",
+   "model_display": "SILMA TTS v2",
+   "vendor": "silma-ai",
+   "score": 1112,
+   "ci": 13,
+   "rank": 45
+  },
+  {
+   "model": "chatterbox-hd",
+   "model_display": "Chatterbox HD",
+   "vendor": "resemble-ai",
+   "score": 1111,
+   "ci": 11,
+   "rank": 46
+  },
+  {
+   "model": "simba-3-0",
+   "model_display": "Simba 3.0",
+   "vendor": "speechifyai",
+   "score": 1110,
+   "ci": 10,
+   "rank": 47
+  },
+  {
+   "model": "tts-1-hd",
+   "model_display": "TTS-1 HD",
+   "vendor": "openai",
+   "score": 1108,
+   "ci": 11,
+   "rank": 48
+  },
+  {
+   "model": "fish-audio-s2-pro",
+   "model_display": "Fish Audio S2 Pro",
+   "vendor": "fish-audio",
+   "score": 1103,
+   "ci": 11,
+   "rank": 49
+  },
+  {
+   "model": "phonon-31m-en",
+   "model_display": "Phonon 31M (English)",
+   "vendor": "gradium",
+   "score": 1103,
+   "ci": 13,
+   "rank": 50
+  },
+  {
+   "model": "speech-02-hd",
+   "model_display": "Speech-02-HD",
+   "vendor": "minimax",
+   "score": 1103,
+   "ci": 10,
+   "rank": 51
+  },
+  {
+   "model": "step-audio-editx-mar-2026",
+   "model_display": "Step Audio EditX (Mar 2026)",
+   "vendor": "stepfun",
+   "score": 1099,
+   "ci": 11,
+   "rank": 52
+  },
+  {
+   "model": "voxtral-tts",
+   "model_display": "Voxtral TTS",
+   "vendor": "mistral",
+   "score": 1096,
+   "ci": 11,
+   "rank": 53
+  },
+  {
+   "model": "turbo-v2-5",
+   "model_display": "Turbo v2.5",
+   "vendor": "elevenlabs",
+   "score": 1093,
+   "ci": 10,
+   "rank": 54
+  },
+  {
+   "model": "openaudio-s1",
+   "model_display": "OpenAudio S1",
+   "vendor": "fish-audio",
+   "score": 1092,
+   "ci": 10,
+   "rank": 55
+  },
+  {
+   "model": "multilingual-v2",
+   "model_display": "Multilingual v2",
+   "vendor": "elevenlabs",
+   "score": 1090,
+   "ci": 10,
+   "rank": 56
+  },
+  {
+   "model": "tts-1",
+   "model_display": "TTS-1",
+   "vendor": "openai",
+   "score": 1088,
+   "ci": 10,
+   "rank": 57
+  },
+  {
+   "model": "speech-2-6",
+   "model_display": "Speech 2.6",
+   "vendor": "hithink",
+   "score": 1087,
+   "ci": 11,
+   "rank": 58
+  },
+  {
+   "model": "speech-02-turbo",
+   "model_display": "Speech-02-Turbo",
+   "vendor": "minimax",
+   "score": 1086,
+   "ci": 11,
+   "rank": 59
+  },
+  {
+   "model": "gemini-2-5-flash-lite",
+   "model_display": "Gemini 2.5 Flash Lite TTS",
+   "vendor": "google",
+   "score": 1085,
+   "ci": 11,
+   "rank": 60
+  },
+  {
+   "model": "studio",
+   "model_display": "Studio",
+   "vendor": "google",
+   "score": 1075,
+   "ci": 11,
+   "rank": 61
+  },
+  {
+   "model": "gemini-2-5-flash-dec-2025",
+   "model_display": "Gemini 2.5 Flash TTS (Dec 2025)",
+   "vendor": "google",
+   "score": 1075,
+   "ci": 11,
+   "rank": 62
+  },
+  {
+   "model": "flash-v2-5",
+   "model_display": "Flash v2.5",
+   "vendor": "elevenlabs",
+   "score": 1074,
+   "ci": 10,
+   "rank": 63
+  },
+  {
+   "model": "t2a-01-hd",
+   "model_display": "T2A-01-HD",
+   "vendor": "minimax",
+   "score": 1073,
+   "ci": 10,
+   "rank": 64
+  },
+  {
+   "model": "gpt-realtime-2",
+   "model_display": "GPT-Realtime-2",
+   "vendor": "openai",
+   "score": 1069,
+   "ci": 11,
+   "rank": 65
+  },
+  {
+   "model": "journey",
+   "model_display": "Journey",
+   "vendor": "google",
+   "score": 1069,
+   "ci": 12,
+   "rank": 66
+  },
+  {
+   "model": "sonic3",
+   "model_display": "Sonic 3",
+   "vendor": "cartesia",
+   "score": 1063,
+   "ci": 11,
+   "rank": 67
+  },
+  {
+   "model": "chirp3-hd",
+   "model_display": "Chirp 3: HD",
+   "vendor": "google",
+   "score": 1062,
+   "ci": 11,
+   "rank": 68
+  },
+  {
+   "model": "polly-generative",
+   "model_display": "Polly Generative",
+   "vendor": "amazon",
+   "score": 1062,
+   "ci": 11,
+   "rank": 69
+  },
+  {
+   "model": "magpie-multilingual-357m-feb-2026",
+   "model_display": "Magpie-Multilingual 357M (Feb 2026)",
+   "vendor": "nvidia",
+   "score": 1059,
+   "ci": 11,
+   "rank": 70
+  },
+  {
+   "model": "ocateve-2",
+   "model_display": "Octave 2",
+   "vendor": "hume-ai",
+   "score": 1058,
+   "ci": 11,
+   "rank": 71
+  },
+  {
+   "model": "kokoro-82m-v1-0",
+   "model_display": "Kokoro 82M v1.0",
+   "vendor": "kokoro",
+   "score": 1058,
+   "ci": 10,
+   "rank": 72
+  },
+  {
+   "model": "maya-2-flash",
+   "model_display": "Maya 2 Flash",
+   "vendor": "maya-research",
+   "score": 1057,
+   "ci": 12,
+   "rank": 73
+  },
+  {
+   "model": "rime-coda",
+   "model_display": "Coda",
+   "vendor": "rime",
+   "score": 1050,
+   "ci": 11,
+   "rank": 74
+  },
+  {
+   "model": "flux-tts",
+   "model_display": "Flux TTS",
+   "vendor": "deepgram",
+   "score": 1050,
+   "ci": 12,
+   "rank": 75
+  },
+  {
+   "model": "maya-1",
+   "model_display": "Maya1",
+   "vendor": "maya-research",
+   "score": 1048,
+   "ci": 11,
+   "rank": 76
+  },
+  {
+   "model": "maya-2-global",
+   "model_display": "Maya 2 Global",
+   "vendor": "maya-research",
+   "score": 1047,
+   "ci": 12,
+   "rank": 77
+  },
+  {
+   "model": "mimo-v2-5-tts",
+   "model_display": "MiMo-V2.5-TTS",
+   "vendor": "xiaomi",
+   "score": 1047,
+   "ci": 12,
+   "rank": 78
+  },
+  {
+   "model": "asyncflow-v2",
+   "model_display": "Async Flash v1.0",
+   "vendor": "async",
+   "score": 1043,
+   "ci": 11,
+   "rank": 79
+  },
+  {
+   "model": "openaudio-s1-mini",
+   "model_display": "OpenAudio S1 Mini",
+   "vendor": "fish-audio",
+   "score": 1043,
+   "ci": 20,
+   "rank": 80
+  },
+  {
+   "model": "octave-tts",
+   "model_display": "Octave TTS",
+   "vendor": "hume-ai",
+   "score": 1038,
+   "ci": 11,
+   "rank": 81
+  },
+  {
+   "model": "gemini-2-5-pro-dec-2025",
+   "model_display": "Gemini 2.5 Pro (Dec 2025)",
+   "vendor": "google",
+   "score": 1037,
+   "ci": 12,
+   "rank": 82
+  },
+  {
+   "model": "bland-0830",
+   "model_display": "Bland Speech v3",
+   "vendor": "bland-ai",
+   "score": 1034,
+   "ci": 12,
+   "rank": 83
+  },
+  {
+   "model": "azure-neural",
+   "model_display": "Azure Neural",
+   "vendor": "microsoft",
+   "score": 1033,
+   "ci": 20,
+   "rank": 84
+  },
+  {
+   "model": "higgs-audio-v3-tts",
+   "model_display": "Higgs Audio V3 TTS",
+   "vendor": "boson-ai",
+   "score": 1032,
+   "ci": 12,
+   "rank": 85
+  },
+  {
+   "model": "lightning-v3-1",
+   "model_display": "Lightning v3.1",
+   "vendor": "smallest-ai",
+   "score": 1029,
+   "ci": 12,
+   "rank": 86
+  },
+  {
+   "model": "polly-long-form",
+   "model_display": "Polly Long-Form",
+   "vendor": "amazon",
+   "score": 1028,
+   "ci": 13,
+   "rank": 87
+  },
+  {
+   "model": "t2a-01-turbo",
+   "model_display": "T2A-01-Turbo",
+   "vendor": "minimax",
+   "score": 1028,
+   "ci": 11,
+   "rank": 88
+  },
+  {
+   "model": "mai-voice-1",
+   "model_display": "MAI-Voice-1",
+   "vendor": "microsoft",
+   "score": 1027,
+   "ci": 12,
+   "rank": 89
+  },
+  {
+   "model": "chatterbox",
+   "model_display": "Chatterbox",
+   "vendor": "resemble-ai",
+   "score": 1022,
+   "ci": 11,
+   "rank": 90
+  },
+  {
+   "model": "raon-speechlm",
+   "model_display": "Raon SpeechLM",
+   "vendor": "krafton",
+   "score": 1005,
+   "ci": 12,
+   "rank": 91
+  },
+  {
+   "model": "zonos-v0-1",
+   "model_display": "Zonos-v0.1",
+   "vendor": "zyphra",
+   "score": 1000,
+   "ci": 0,
+   "rank": 92
+  },
+  {
+   "model": "murf-speech-gen-2",
+   "model_display": "Murf Speech Gen 2",
+   "vendor": "murf-ai",
+   "score": 986,
+   "ci": 12,
+   "rank": 93
+  },
+  {
+   "model": "openvoice-v2",
+   "model_display": "OpenVoice v2",
+   "vendor": "openvoice",
+   "score": 955,
+   "ci": 13,
+   "rank": 94
+  },
+  {
+   "model": "vibe-voice-1-5b",
+   "model_display": "VibeVoice 1.5B",
+   "vendor": "microsoft",
+   "score": 954,
+   "ci": 14,
+   "rank": 95
+  },
+  {
+   "model": "neuphonic",
+   "model_display": "Neuphonic TTS",
+   "vendor": "neuphonic",
+   "score": 942,
+   "ci": 14,
+   "rank": 96
+  },
+  {
+   "model": "qwen3-tts-flash",
+   "model_display": "Qwen3 TTS Flash",
+   "vendor": "alibaba",
+   "score": 941,
+   "ci": 14,
+   "rank": 97
+  },
+  {
+   "model": "kugel-3",
+   "model_display": "Kugel 3",
+   "vendor": "kugelaudio",
+   "score": 932,
+   "ci": 12,
+   "rank": 98
+  },
+  {
+   "model": "qwen3-tts-vc-realtime",
+   "model_display": "Qwen3 TTS",
+   "vendor": "alibaba",
+   "score": 930,
+   "ci": 13,
+   "rank": 99
+  },
+  {
+   "model": "wavenet",
+   "model_display": "WaveNet",
+   "vendor": "google",
+   "score": 916,
+   "ci": 12,
+   "rank": 100
+  },
+  {
+   "model": "xtts-v2",
+   "model_display": "XTTS v2",
+   "vendor": "coqui",
+   "score": 915,
+   "ci": 15,
+   "rank": 101
+  },
+  {
+   "model": "mist-v2",
+   "model_display": "Mist V2",
+   "vendor": "rime",
+   "score": 904,
+   "ci": 15,
+   "rank": 102
+  },
+  {
+   "model": "polly-neural",
+   "model_display": "Polly Neural",
+   "vendor": "amazon",
+   "score": 895,
+   "ci": 14,
+   "rank": 103
+  },
+  {
+   "model": "neural2",
+   "model_display": "Neural2",
+   "vendor": "google",
+   "score": 891,
+   "ci": 13,
+   "rank": 104
+  },
+  {
+   "model": "styletts-2",
+   "model_display": "StyleTTS 2",
+   "vendor": "styletts",
+   "score": 886,
+   "ci": 15,
+   "rank": 105
+  },
+  {
+   "model": "standard",
+   "model_display": "Standard",
+   "vendor": "google",
+   "score": 886,
+   "ci": 13,
+   "rank": 106
+  },
+  {
+   "model": "noiz-tts",
+   "model_display": "Noiz TTS",
+   "vendor": "noiz",
+   "score": 865,
+   "ci": 14,
+   "rank": 107
+  },
+  {
+   "model": "metavoice-v1",
+   "model_display": "MetaVoice v1",
+   "vendor": "metavoice",
+   "score": 843,
+   "ci": 18,
+   "rank": 108
+  },
+  {
+   "model": "polly-standard",
+   "model_display": "Polly Standard",
+   "vendor": "amazon",
+   "score": 830,
+   "ci": 16,
+   "rank": 109
+  }
+ ]
+}

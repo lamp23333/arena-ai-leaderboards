@@ -1,0 +1,627 @@
+{
+ "source": "api",
+ "fetched_at": "2026-12-09T10:27:57Z",
+ "doc": "https://artificialanalysis.ai/data-api",
+ "label": "Speech to Text",
+ "score_label": "WER",
+ "lower_is_better": true,
+ "columns": [
+  "rank",
+  "model",
+  "vendor",
+  "wer"
+ ],
+ "date": "2026-12-09",
+ "board": "speech-to-text",
+ "count": 76,
+ "models": [
+  {
+   "model": "fun-realtime-asr-preview",
+   "model_display": "Fun-Realtime-ASR-preview",
+   "vendor": "alibaba",
+   "score": 0.0173,
+   "wer": 0.0173,
+   "rank": 1
+  },
+  {
+   "model": "scribe-v3-elevenlabs",
+   "model_display": "Scribe v3, ElevenLabs",
+   "vendor": "elevenlabs",
+   "score": 0.0195,
+   "wer": 0.0195,
+   "rank": 2
+  },
+  {
+   "model": "mai-transcribe-2-5",
+   "model_display": "MAI-Transcribe-2.5",
+   "vendor": "microsoft-ai",
+   "score": 0.0195,
+   "wer": 0.0195,
+   "rank": 3
+  },
+  {
+   "model": "xing-audio4-0-asr-preview",
+   "model_display": "Xing-Audio4.0-ASR-Preview",
+   "vendor": "china-telecom-ai",
+   "score": 0.02,
+   "wer": 0.02,
+   "rank": 4
+  },
+  {
+   "model": "mai-transcribe-2",
+   "model_display": "MAI-Transcribe-2",
+   "vendor": "microsoft-ai",
+   "score": 0.0204,
+   "wer": 0.0204,
+   "rank": 5
+  },
+  {
+   "model": "zoom-scribe-v2-1-pro",
+   "model_display": "Zoom Scribe V2.1 Pro",
+   "vendor": "zoom",
+   "score": 0.0206,
+   "wer": 0.0206,
+   "rank": 6
+  },
+  {
+   "model": "voxtral-small-transcribe-3",
+   "model_display": "Voxtral Small Transcribe 3",
+   "vendor": "mistral",
+   "score": 0.0209,
+   "wer": 0.0209,
+   "rank": 7
+  },
+  {
+   "model": "scribe-v2-elevenlabs",
+   "model_display": "Scribe v2, ElevenLabs",
+   "vendor": "elevenlabs",
+   "score": 0.0218,
+   "wer": 0.0218,
+   "rank": 8
+  },
+  {
+   "model": "voxtral-mini-transcribe-3",
+   "model_display": "Voxtral Mini Transcribe 3",
+   "vendor": "mistral",
+   "score": 0.0222,
+   "wer": 0.0222,
+   "rank": 9
+  },
+  {
+   "model": "sov-transcribe-1-salesforce",
+   "model_display": "SOV-Transcribe-1, Salesforce",
+   "vendor": "salesforce",
+   "score": 0.0228,
+   "wer": 0.0228,
+   "rank": 10
+  },
+  {
+   "model": "grok-voice-transcribe-2-0",
+   "model_display": "Grok Voice Transcribe 2.0",
+   "vendor": "spacexai",
+   "score": 0.0229,
+   "wer": 0.0229,
+   "rank": 11
+  },
+  {
+   "model": "mai-transcribe-1-5",
+   "model_display": "MAI-Transcribe-1.5",
+   "vendor": "microsoft-ai",
+   "score": 0.0238,
+   "wer": 0.0238,
+   "rank": 12
+  },
+  {
+   "model": "stepaudio-3-asr",
+   "model_display": "StepAudio 3 ASR",
+   "vendor": "stepfun",
+   "score": 0.025,
+   "wer": 0.025,
+   "rank": 13
+  },
+  {
+   "model": "assemblyai-stt-3-7",
+   "model_display": "AssemblyAI-STT-3.7",
+   "vendor": "assemblyai",
+   "score": 0.0251,
+   "wer": 0.0251,
+   "rank": 14
+  },
+  {
+   "model": "gemini-3-5-transcribe",
+   "model_display": "Gemini 3.5 Transcribe",
+   "vendor": "google",
+   "score": 0.026,
+   "wer": 0.026,
+   "rank": 15
+  },
+  {
+   "model": "azure-ai-speech-llm-11-2026",
+   "model_display": "Azure AI Speech LLM 11-2026",
+   "vendor": "microsoft",
+   "score": 0.0265,
+   "wer": 0.0265,
+   "rank": 16
+  },
+  {
+   "model": "rumble-2",
+   "model_display": "Rumble-2",
+   "vendor": "reson8",
+   "score": 0.0268,
+   "wer": 0.0268,
+   "rank": 17
+  },
+  {
+   "model": "zoom-scribe-v2-pro",
+   "model_display": "Zoom Scribe V2 Pro",
+   "vendor": "zoom",
+   "score": 0.0275,
+   "wer": 0.0275,
+   "rank": 18
+  },
+  {
+   "model": "voxtral-small-mistral",
+   "model_display": "Voxtral Small, Mistral",
+   "vendor": "mistral",
+   "score": 0.0277,
+   "wer": 0.0277,
+   "rank": 19
+  },
+  {
+   "model": "nemotron-3-5-transcribe",
+   "model_display": "Nemotron 3.5 Transcribe",
+   "vendor": "nvidia",
+   "score": 0.0281,
+   "wer": 0.0281,
+   "rank": 20
+  },
+  {
+   "model": "gemini-3-1-pro-preview-high",
+   "model_display": "Gemini 3.1 Pro Preview (High)",
+   "vendor": "google",
+   "score": 0.0282,
+   "wer": 0.0282,
+   "rank": 21
+  },
+  {
+   "model": "gemini-2-5-pro-google",
+   "model_display": "Gemini 2.5 Pro, Google",
+   "vendor": "google",
+   "score": 0.0286,
+   "wer": 0.0286,
+   "rank": 22
+  },
+  {
+   "model": "gemini-3-flash-high-google",
+   "model_display": "Gemini 3 Flash (High), Google",
+   "vendor": "google",
+   "score": 0.0293,
+   "wer": 0.0293,
+   "rank": 23
+  },
+  {
+   "model": "soniox-v6-async",
+   "model_display": "Soniox v6 Async",
+   "vendor": "soniox",
+   "score": 0.0296,
+   "wer": 0.0296,
+   "rank": 24
+  },
+  {
+   "model": "universal-3-5-pro-assemblyai",
+   "model_display": "Universal-3.5 Pro, AssemblyAI",
+   "vendor": "assemblyai",
+   "score": 0.0299,
+   "wer": 0.0299,
+   "rank": 25
+  },
+  {
+   "model": "yoob-asr-pro-v1",
+   "model_display": "Yoob ASR Pro v1",
+   "vendor": "yoob",
+   "score": 0.0304,
+   "wer": 0.0304,
+   "rank": 26
+  },
+  {
+   "model": "universal-3-pro-assemblyai",
+   "model_display": "Universal-3 Pro, AssemblyAI",
+   "vendor": "assemblyai",
+   "score": 0.0312,
+   "wer": 0.0312,
+   "rank": 27
+  },
+  {
+   "model": "solaria-3-gladia",
+   "model_display": "Solaria-3, Gladia",
+   "vendor": "gladia",
+   "score": 0.0323,
+   "wer": 0.0323,
+   "rank": 28
+  },
+  {
+   "model": "gpt-transcribe-openai",
+   "model_display": "GPT Transcribe, OpenAI",
+   "vendor": "openai",
+   "score": 0.0331,
+   "wer": 0.0331,
+   "rank": 29
+  },
+  {
+   "model": "smallest-ai-pulse",
+   "model_display": "Smallest AI Pulse",
+   "vendor": "smallest-ai",
+   "score": 0.0333,
+   "wer": 0.0333,
+   "rank": 30
+  },
+  {
+   "model": "resonant-1",
+   "model_display": "Resonant-1",
+   "vendor": "reson8",
+   "score": 0.0339,
+   "wer": 0.0339,
+   "rank": 31
+  },
+  {
+   "model": "smallest-ai-pulse-pro",
+   "model_display": "Smallest AI Pulse Pro",
+   "vendor": "smallest-ai",
+   "score": 0.0341,
+   "wer": 0.0341,
+   "rank": 32
+  },
+  {
+   "model": "gemini-3-1-flash-lite-preview-minimal",
+   "model_display": "Gemini 3.1 Flash-Lite Preview (Minimal)",
+   "vendor": "google",
+   "score": 0.0343,
+   "wer": 0.0343,
+   "rank": 33
+  },
+  {
+   "model": "inkling-256k-thinking-machines",
+   "model_display": "Inkling (256K), Thinking Machines",
+   "vendor": "thinky",
+   "score": 0.0347,
+   "wer": 0.0347,
+   "rank": 34
+  },
+  {
+   "model": "qwen3-5-omni-plus",
+   "model_display": "Qwen3.5 Omni Plus",
+   "vendor": "alibaba",
+   "score": 0.0355,
+   "wer": 0.0355,
+   "rank": 35
+  },
+  {
+   "model": "gemini-3-1-pro-preview-low",
+   "model_display": "Gemini 3.1 Pro Preview (Low)",
+   "vendor": "google",
+   "score": 0.0358,
+   "wer": 0.0358,
+   "rank": 36
+  },
+  {
+   "model": "voxtral-mini-transcribe-2-mistral",
+   "model_display": "Voxtral Mini Transcribe 2, Mistral",
+   "vendor": "mistral",
+   "score": 0.0359,
+   "wer": 0.0359,
+   "rank": 37
+  },
+  {
+   "model": "soniox-v5-async",
+   "model_display": "Soniox v5 Async",
+   "vendor": "soniox",
+   "score": 0.0381,
+   "wer": 0.0381,
+   "rank": 38
+  },
+  {
+   "model": "universal-assemblyai",
+   "model_display": "Universal, AssemblyAI",
+   "vendor": "assemblyai",
+   "score": 0.0382,
+   "wer": 0.0382,
+   "rank": 39
+  },
+  {
+   "model": "voxtral-mini-transcribe-mistral",
+   "model_display": "Voxtral Mini Transcribe, Mistral",
+   "vendor": "mistral",
+   "score": 0.0384,
+   "wer": 0.0384,
+   "rank": 40
+  },
+  {
+   "model": "inworld-stt-1",
+   "model_display": "Inworld STT 1",
+   "vendor": "inworld",
+   "score": 0.0393,
+   "wer": 0.0393,
+   "rank": 41
+  },
+  {
+   "model": "gpt-4o-transcribe-openai",
+   "model_display": "GPT-4o Transcribe, OpenAI",
+   "vendor": "openai",
+   "score": 0.0396,
+   "wer": 0.0396,
+   "rank": 42
+  },
+  {
+   "model": "speechmatics-enhanced",
+   "model_display": "Speechmatics Enhanced",
+   "vendor": "speechmatics",
+   "score": 0.0405,
+   "wer": 0.0405,
+   "rank": 43
+  },
+  {
+   "model": "whisper-large-v2-openai",
+   "model_display": "Whisper Large v2, OpenAI",
+   "vendor": "openai",
+   "score": 0.0406,
+   "wer": 0.0406,
+   "rank": 44
+  },
+  {
+   "model": "solaria-1-gladia",
+   "model_display": "Solaria-1, Gladia",
+   "vendor": "gladia",
+   "score": 0.0407,
+   "wer": 0.0407,
+   "rank": 45
+  },
+  {
+   "model": "whisper-large-v3-openai",
+   "model_display": "Whisper Large v3, OpenAI",
+   "vendor": "openai",
+   "score": 0.0407,
+   "wer": 0.0407,
+   "rank": 46
+  },
+  {
+   "model": "qwen3-asr-flash-alibaba",
+   "model_display": "Qwen3 ASR Flash, Alibaba",
+   "vendor": "alibaba",
+   "score": 0.0409,
+   "wer": 0.0409,
+   "rank": 47
+  },
+  {
+   "model": "whisperx",
+   "model_display": "WhisperX",
+   "vendor": "openai",
+   "score": 0.0411,
+   "wer": 0.0411,
+   "rank": 48
+  },
+  {
+   "model": "amazon-transcribe",
+   "model_display": "Amazon Transcribe",
+   "vendor": "amazon",
+   "score": 0.0412,
+   "wer": 0.0412,
+   "rank": 49
+  },
+  {
+   "model": "yoob-asr-turbo-v1",
+   "model_display": "Yoob ASR Turbo v1",
+   "vendor": "yoob",
+   "score": 0.0413,
+   "wer": 0.0413,
+   "rank": 50
+  },
+  {
+   "model": "modulate-stt-batch-english-vfast",
+   "model_display": "Modulate STT Batch English VFast",
+   "vendor": "modulate",
+   "score": 0.0423,
+   "wer": 0.0423,
+   "rank": 51
+  },
+  {
+   "model": "canary-qwen-2-5b-nvidia",
+   "model_display": "Canary Qwen 2.5B, NVIDIA",
+   "vendor": "nvidia",
+   "score": 0.0427,
+   "wer": 0.0427,
+   "rank": 52
+  },
+  {
+   "model": "chirp-3-google",
+   "model_display": "Chirp 3, Google",
+   "vendor": "google",
+   "score": 0.0432,
+   "wer": 0.0432,
+   "rank": 53
+  },
+  {
+   "model": "gpt-4o-mini-transcribe-openai",
+   "model_display": "GPT-4o Mini Transcribe, OpenAI",
+   "vendor": "openai",
+   "score": 0.0447,
+   "wer": 0.0447,
+   "rank": 54
+  },
+  {
+   "model": "parakeet-tdt-0-6b-v3-nvidia",
+   "model_display": "Parakeet TDT 0.6B V3, NVIDIA",
+   "vendor": "nvidia",
+   "score": 0.0455,
+   "wer": 0.0455,
+   "rank": 55
+  },
+  {
+   "model": "cohere-transcribe",
+   "model_display": "Cohere Transcribe",
+   "vendor": "cohere",
+   "score": 0.0457,
+   "wer": 0.0457,
+   "rank": 56
+  },
+  {
+   "model": "rime-stt",
+   "model_display": "Rime STT",
+   "vendor": "rime",
+   "score": 0.0458,
+   "wer": 0.0458,
+   "rank": 57
+  },
+  {
+   "model": "whisper-large-v3-turbo-openai",
+   "model_display": "Whisper Large v3 Turbo, OpenAI",
+   "vendor": "openai",
+   "score": 0.0462,
+   "wer": 0.0462,
+   "rank": 58
+  },
+  {
+   "model": "stepaudio-2-5-asr-stepfun",
+   "model_display": "StepAudio 2.5 ASR, StepFun",
+   "vendor": "stepfun",
+   "score": 0.0467,
+   "wer": 0.0467,
+   "rank": 59
+  },
+  {
+   "model": "nova-2-pro-amazon",
+   "model_display": "Nova 2 Pro, Amazon",
+   "vendor": "amazon",
+   "score": 0.0486,
+   "wer": 0.0486,
+   "rank": 60
+  },
+  {
+   "model": "melia",
+   "model_display": "Melia",
+   "vendor": "speechmatics",
+   "score": 0.0487,
+   "wer": 0.0487,
+   "rank": 61
+  },
+  {
+   "model": "speechmatics-standard",
+   "model_display": "Speechmatics Standard",
+   "vendor": "speechmatics",
+   "score": 0.0512,
+   "wer": 0.0512,
+   "rank": 62
+  },
+  {
+   "model": "gemini-2-5-flash-google",
+   "model_display": "Gemini 2.5 Flash, Google",
+   "vendor": "google",
+   "score": 0.0514,
+   "wer": 0.0514,
+   "rank": 63
+  },
+  {
+   "model": "gemini-2-5-lite-google",
+   "model_display": "Gemini 2.5 Lite, Google",
+   "vendor": "google",
+   "score": 0.0517,
+   "wer": 0.0517,
+   "rank": 64
+  },
+  {
+   "model": "nova-3-deepgram",
+   "model_display": "Nova-3, Deepgram",
+   "vendor": "deepgram",
+   "score": 0.0518,
+   "wer": 0.0518,
+   "rank": 65
+  },
+  {
+   "model": "parakeet-rnnt-1-1b-nvidia",
+   "model_display": "Parakeet RNNT 1.1B, NVIDIA",
+   "vendor": "nvidia",
+   "score": 0.0542,
+   "wer": 0.0542,
+   "rank": 66
+  },
+  {
+   "model": "chirp-2-google",
+   "model_display": "Chirp 2, Google",
+   "vendor": "google",
+   "score": 0.0576,
+   "wer": 0.0576,
+   "rank": 67
+  },
+  {
+   "model": "rev-ai",
+   "model_display": "Rev AI",
+   "vendor": "rev-ai",
+   "score": 0.0592,
+   "wer": 0.0592,
+   "rank": 68
+  },
+  {
+   "model": "raon-speech",
+   "model_display": "Raon Speech",
+   "vendor": "krafton",
+   "score": 0.0596,
+   "wer": 0.0596,
+   "rank": 69
+  },
+  {
+   "model": "parakeet-tdt-0-6b-v2-nvidia",
+   "model_display": "Parakeet TDT 0.6B V2, NVIDIA",
+   "vendor": "nvidia",
+   "score": 0.0643,
+   "wer": 0.0643,
+   "rank": 70
+  },
+  {
+   "model": "gradium-speech-to-text",
+   "model_display": "Gradium Speech-to-Text",
+   "vendor": "gradium",
+   "score": 0.0679,
+   "wer": 0.0679,
+   "rank": 71
+  },
+  {
+   "model": "conv-2-0",
+   "model_display": "Conv 2.0",
+   "vendor": "lokutor",
+   "score": 0.0749,
+   "wer": 0.0749,
+   "rank": 72
+  },
+  {
+   "model": "gemma-4-12b-google",
+   "model_display": "Gemma 4 12B, Google",
+   "vendor": "google",
+   "score": 0.0877,
+   "wer": 0.0877,
+   "rank": 73
+  },
+  {
+   "model": "qwen3-omni-alibaba",
+   "model_display": "Qwen3 Omni, Alibaba",
+   "vendor": "alibaba",
+   "score": 0.1057,
+   "wer": 0.1057,
+   "rank": 74
+  },
+  {
+   "model": "qwen3-5-omni-flash",
+   "model_display": "Qwen3.5 Omni Flash",
+   "vendor": "alibaba",
+   "score": 0.1352,
+   "wer": 0.1352,
+   "rank": 75
+  },
+  {
+   "model": "cloud-speech-to-text-chirp-google",
+   "model_display": "Cloud Speech-To-Text (Chirp), Google",
+   "vendor": "google",
+   "score": 0.3121,
+   "wer": 0.3121,
+   "rank": 76
+  }
+ ]
+}

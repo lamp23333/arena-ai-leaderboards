@@ -1,0 +1,140 @@
+{
+ "source": "api",
+ "fetched_at": "2026-12-09T10:27:57Z",
+ "doc": "https://artificialanalysis.ai/data-api",
+ "label": "Music (Vocals)",
+ "score_label": "ELO",
+ "lower_is_better": false,
+ "columns": [
+  "rank",
+  "model",
+  "vendor",
+  "score",
+  "ci"
+ ],
+ "date": "2026-12-09",
+ "board": "music-with-vocals",
+ "count": 15,
+ "models": [
+  {
+   "model": "ace-music-v1",
+   "model_display": "ACE Music v1",
+   "vendor": "ace-studio",
+   "score": 1157,
+   "ci": 17,
+   "rank": 1
+  },
+  {
+   "model": "suno-v6",
+   "model_display": "Suno v6",
+   "vendor": "suno",
+   "score": 1146,
+   "ci": 16,
+   "rank": 2
+  },
+  {
+   "model": "suno-v6-mini",
+   "model_display": "Suno v6-mini",
+   "vendor": "suno",
+   "score": 1138,
+   "ci": 16,
+   "rank": 3
+  },
+  {
+   "model": "mureka-v9-5",
+   "model_display": "Mureka V9.5",
+   "vendor": "mureka",
+   "score": 1106,
+   "ci": 16,
+   "rank": 4
+  },
+  {
+   "model": "migu-music-v1-0",
+   "model_display": "Migu Music v1.0",
+   "vendor": "migu",
+   "score": 1090,
+   "ci": 18,
+   "rank": 5
+  },
+  {
+   "model": "mureka-v9",
+   "model_display": "Mureka V9",
+   "vendor": "mureka",
+   "score": 1062,
+   "ci": 15,
+   "rank": 6
+  },
+  {
+   "model": "lyria-3-5",
+   "model_display": "Lyria 3.5",
+   "vendor": "google",
+   "score": 1055,
+   "ci": 15,
+   "rank": 7
+  },
+  {
+   "model": "lyria-3-pro",
+   "model_display": "Lyria 3 Pro",
+   "vendor": "google",
+   "score": 1051,
+   "ci": 15,
+   "rank": 8
+  },
+  {
+   "model": "eleven-music-v2-5",
+   "model_display": "Eleven Music v2.5",
+   "vendor": "elevenlabs",
+   "score": 1021,
+   "ci": 15,
+   "rank": 9
+  },
+  {
+   "model": "eleven-music-v2",
+   "model_display": "Eleven Music v2",
+   "vendor": "elevenlabs",
+   "score": 1007,
+   "ci": 15,
+   "rank": 10
+  },
+  {
+   "model": "eleven-music",
+   "model_display": "Eleven Music",
+   "vendor": "elevenlabs",
+   "score": 1001,
+   "ci": 15,
+   "rank": 11
+  },
+  {
+   "model": "minimax-music-3-0",
+   "model_display": "MiniMax Music 3.0",
+   "vendor": "minimax",
+   "score": 1000,
+   "ci": 0,
+   "rank": 12
+  },
+  {
+   "model": "minimax-music-2-5",
+   "model_display": "MiniMax Music 2.5+",
+   "vendor": "minimax",
+   "score": 992,
+   "ci": 15,
+   "rank": 13
+  },
+  {
+   "model": "minimax-music-2-6",
+   "model_display": "MiniMax Music 2.6",
+   "vendor": "minimax",
+   "score": 992,
+   "ci": 16,
+   "rank": 14
+  },
+  {
+   "model": "melodia-v3",
+   "model_display": "Melodia v3",
+   "vendor": "sonauto",
+   "score": 967,
+   "ci": 16,
+   "rank": 15
+  }
+ ]
+}

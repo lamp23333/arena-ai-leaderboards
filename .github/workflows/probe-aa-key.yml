@@ -1,0 +1,39 @@
+
+name: probe-aa-key
+on:
+  workflow_dispatch:
+jobs:
+  p:
+    runs-on: ubuntu-latest
+    steps:
+      - name: fetch sitemap
+        run: |
+          UA="Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
+          curl -sS -A "$UA" https://artificialanalysis.ai/sitemap.xml -o sm.xml
+          echo "sitemap bytes: $(wc -c < sm.xml)"
+          grep -o '<loc>[^<]*</loc>' sm.xml | sed 's|</\?loc>||g' > urls.txt
+          echo "total urls: $(wc -l < urls.txt)"
+          echo '--- api-ish ---'
+          grep -Ei 'api|developer|doc|pricing|subscri|key' urls.txt || echo NONE
+      - name: probe pages
+        run: |
+          UA="Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
+          for p in api-reference api developers api-keys pricing docs; do
+            code=$(curl -sS -o page.html -w "%{http_code}" -A "$UA" "https://artificialanalysis.ai/$p")
+            echo "=== /$p -> $code $(wc -c < page.html) bytes"
+            if [ "$code" = "200" ]; then
+              python3 - <<'PY'
+import re
+html = open('page.html', encoding='utf-8', errors='ignore').read()
+text = re.sub(r'<script.*?</script>', ' ', html, flags=re.S)
+text = re.sub(r'<style.*?</style>', ' ', text, flags=re.S)
+text = re.sub(r'<[^>]+>', ' ', text)
+text = re.sub(r'\s+', ' ', text)
+for kw in ['API key','api key','API Key','free tier','Free tier','requests per','Get started','Sign up','sign up','API access','per day','per month','免费']:
+    for m in re.finditer(re.escape(kw), text):
+        s = max(0, m.start()-150)
+        print('  [%s] ...%s...' % (kw, text[s:m.start()+200]))
+        break
+PY
+            fi
+          done

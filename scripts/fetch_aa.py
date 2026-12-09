@@ -197,6 +197,70 @@ def normalize(obj):
     }
 
 
+
+API_INDEX = "artificial_analysis_intelligence_index"
+
+# 官方 API 给的是 creator 全名（如 "Z AI"），映射回数据里的 vendor slug
+CREATOR_MAP = {
+    "z ai": "zai", "z.ai": "zai", "zhipu": "zai", "zhipu ai": "zai",
+    "openai": "openai", "anthropic": "anthropic", "google": "google",
+    "google deepmind": "google", "meta": "meta", "meta ai": "meta",
+    "xai": "xai", "x ai": "xai", "spacex ai": "xai",
+    "mistral": "mistral", "mistral ai": "mistral", "deepseek": "deepseek",
+    "alibaba": "alibaba", "qwen": "alibaba", "alibaba cloud": "alibaba",
+    "moonshot": "moonshot", "moonshot ai": "moonshot", "minimax": "minimax",
+    "bytedance": "bytedance", "tencent": "tencent", "baidu": "baidu",
+    "xiaomi": "xiaomi", "nvidia": "nvidia", "amazon": "amazon",
+    "microsoft": "microsoft", "cohere": "cohere", "allenai": "allenai",
+    "allen institute for ai": "allenai", "ai2": "allenai",
+    "thinking machines": "thinky", "thinking machines lab": "thinky",
+    "inception": "inception-ai", "inception labs": "inception-ai",
+    "nous research": "nousresearch", "liquid ai": "liquid", "liquid": "liquid",
+    "upstage": "upstage", "ai21": "ai21", "ai21 labs": "ai21",
+    "reka": "reka", "reka ai": "reka", "ibm": "ibm", "perplexity": "perplexity",
+}
+
+
+def normalize_api(obj):
+    """官方 /api/v2/language/models/free 的结构：index 在 evaluations 里，
+    price 在 pricing 里，speed 在 performance 里。"""
+    creator = obj.get("model_creator") or {}
+    cname = str(creator.get("name") or "").strip()
+    slug = obj.get("slug") or obj.get("name")
+    if not isinstance(slug, str) or not slug:
+        return None
+    ev = obj.get("evaluations") or {}
+    index = ev.get(API_INDEX)
+    if not isinstance(index, (int, float)):
+        index = deep_get(obj, {API_INDEX})
+    if not isinstance(index, (int, float)):
+        return None
+    pr = obj.get("pricing") or {}
+    perf = obj.get("performance") or {}
+    vendor = CREATOR_MAP.get(cname.lower())
+    if not vendor:
+        vendor = re.sub(r"[^a-z0-9]+", "-", cname.lower()).strip("-")
+    if not vendor:
+        vendor = vendor_of(slug, obj.get("name") or "", obj)
+    pin = pr.get("price_1m_input_tokens")
+    pout = pr.get("price_1m_output_tokens")
+    spd = perf.get("median_output_tokens_per_second")
+    return {
+        "model": slug,
+        "model_display": obj.get("name") or slug,
+        "vendor": vendor,
+        "index": round(float(index), 2),
+        "price_in": round(float(pin), 3) if isinstance(pin, (int, float)) else None,
+        "price_out": round(float(pout), 3) if isinstance(pout, (int, float)) else None,
+        "speed": round(float(spd), 1) if isinstance(spd, (int, float)) else None,
+        "open_weights": None,
+        "release_date": obj.get("release_date"),
+        "context": None,
+        "effort": None,
+        "name_full": obj.get("name"),
+    }
+
+
 def harvest(blob, decoder, seen):
     """Pull models out of the RSC payload.
 
@@ -378,25 +442,40 @@ def collect_from_api(key):
 
 
 def _collect_from_url(url, key):
-    status, body = fetch(url, {"x-api-key": key})
-    text = body.decode("utf-8", "replace")
-    if status != 200:
-        raise RuntimeError("api http " + str(status) + " " + text[:200])
-    payload = json.loads(text)
-    rows = payload.get("data") if isinstance(payload, dict) else payload
-    if not isinstance(rows, list):
-        raise RuntimeError("unexpected api payload keys: " + str(list(payload)[:8]))
-    if rows:
-        print("api sample keys:", list(rows[0])[:20])
+    """官方 API：分页拉全量；字段结构与页面 RSC 不同，用 normalize_api 解析。"""
     out = {}
-    for obj in rows:
-        if isinstance(obj, dict):
-            item = normalize(obj)
+    page = 1
+    total_pages = 1
+    total_bytes = 0
+    while True:
+        sep = "&" if "?" in url else "?"
+        status, body = fetch(url + sep + "page=%d" % page, {"x-api-key": key})
+        text = body.decode("utf-8", "replace")
+        total_bytes += len(body)
+        if status != 200:
+            raise RuntimeError("api http " + str(status) + " " + text[:160])
+        payload = json.loads(text)
+        rows = payload.get("data") if isinstance(payload, dict) else payload
+        if not isinstance(rows, list):
+            raise RuntimeError("unexpected api payload keys: " + str(list(payload)[:8]))
+        if rows and page == 1:
+            print("api sample keys:", list(rows[0])[:20])
+        for obj in rows:
+            if not isinstance(obj, dict):
+                continue
+            item = normalize_api(obj) or normalize(obj)
             if item:
                 out[item["model"]] = item
+        pg = payload.get("pagination") if isinstance(payload, dict) else None
+        total_pages = int((pg or {}).get("total_pages") or 1)
+        if not pg or not pg.get("has_more") or page >= total_pages or page >= 20:
+            break
+        page += 1
     if not out:
         raise RuntimeError("no models parsed from " + url)
-    return list(out.values()), len(text)
+    print("api pages:", total_pages, "| api models:", len(out))
+    return list(out.values()), total_bytes
+
 
 
 def main():

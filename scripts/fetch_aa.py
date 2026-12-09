@@ -483,16 +483,109 @@ def _collect_from_url(url, key):
 
 
 
+
+# ----------------------------------------------------------------
+# 媒体榜（同一个免费 key 可访问的 /free 端点）
+# (api_path, slug, label_en, score_label, lower_is_better)
+MEDIA_BOARDS = [
+    ("text-to-image", "text-to-image", "Text to Image", "ELO", False),
+    ("image-editing", "image-editing", "Image Editing", "ELO", False),
+    ("text-to-video", "text-to-video", "Text to Video", "ELO", False),
+    ("text-to-video-audio", "text-to-video-audio", "Text to Video (Audio)", "ELO", False),
+    ("image-to-video", "image-to-video", "Image to Video", "ELO", False),
+    ("image-to-video-audio", "image-to-video-audio", "Image to Video (Audio)", "ELO", False),
+    ("text-to-speech", "text-to-speech", "Text to Speech", "ELO", False),
+    ("speech-to-speech", "speech-to-speech", "Speech to Speech", "BBA", False),
+    ("speech-to-text", "speech-to-text", "Speech to Text", "WER", True),
+    ("music/instrumental", "music-instrumental", "Music (Instrumental)", "ELO", False),
+    ("music/with-vocals", "music-with-vocals", "Music (Vocals)", "ELO", False),
+]
+
+MEDIA_BASE = "https://artificialanalysis.ai/api/v2/media/%s/models/free"
+
+LANG_COLUMNS = ["rank", "model", "vendor", "score", "price_in", "price_out", "speed"]
+ELO_COLUMNS = ["rank", "model", "vendor", "score", "ci"]
+S2S_COLUMNS = ["rank", "model", "vendor", "score", "fdb", "tau"]
+STT_COLUMNS = ["rank", "model", "vendor", "wer"]
+
+
+def creator_slug(name):
+    key = str(name or "").strip().lower()
+    if not key:
+        return ""
+    mapped = CREATOR_MAP.get(key)
+    if mapped:
+        return mapped
+    return re.sub(r"[^a-z0-9]+", "-", key).strip("-")
+
+
+def collect_media(key, api_path):
+    url = MEDIA_BASE % api_path
+    status, body = fetch(url, {"x-api-key": key})
+    text = body.decode("utf-8", "replace")
+    if status != 200:
+        raise RuntimeError("media http " + str(status) + " " + text[:120])
+    payload = json.loads(text)
+    rows = payload.get("data") if isinstance(payload, dict) else payload
+    if not isinstance(rows, list):
+        raise RuntimeError("unexpected media payload")
+    out = []
+    for obj in rows:
+        if not isinstance(obj, dict):
+            continue
+        name = str(obj.get("name") or "").strip()
+        slug = obj.get("slug") or re.sub(r"[^a-z0-9]+", "-", name.lower()).strip("-")
+        if not slug:
+            continue
+        vendor = creator_slug((obj.get("model_creator") or {}).get("name"))
+        item = {"model": slug, "model_display": name or slug, "vendor": vendor}
+        if api_path == "speech-to-speech":
+            item["score"] = obj.get("bba_score")
+            item["bba"] = obj.get("bba_score")
+            item["fdb"] = obj.get("fdb_score")
+            item["tau"] = obj.get("tau_voice_score")
+        elif api_path == "speech-to-text":
+            item["score"] = obj.get("aa_wer_index")
+            item["wer"] = obj.get("aa_wer_index")
+        else:
+            elo = obj.get("elo")
+            item["score"] = elo if isinstance(elo, (int, float)) else None
+            ci = obj.get("ci_95")
+            item["ci"] = ci if isinstance(ci, (int, float)) else None
+        out.append(item)
+    return out
+
+
+def rank_board(items, lower_is_better):
+    items = [i for i in items if isinstance(i.get("score"), (int, float))]
+    items.sort(key=lambda it: it["score"], reverse=(not lower_is_better))
+    for idx, it in enumerate(items, 1):
+        it["rank"] = idx
+    return items
+
+
+def write_board(root, date, slug, meta, models):
+    payload = dict(meta)
+    payload["date"] = date
+    payload["board"] = slug
+    payload["count"] = len(models)
+    payload["models"] = models
+    folder = os.path.join(root, date)
+    os.makedirs(folder, exist_ok=True)
+    with open(os.path.join(folder, slug + ".json"), "w", encoding="utf-8") as fh:
+        fh.write(json.dumps(payload, ensure_ascii=False, indent=1) + "\n")
+    return payload
+
+
 def main():
     key = (os.environ.get("AA_API_KEY") or "").strip()
-    source = "page"
+    source = "api"
     models = []
     detail = ""
 
     if key:
         try:
             models, detail = collect_from_api(key)
-            source = "api"
         except Exception as exc:
             print("api failed:", type(exc).__name__, str(exc)[:200])
             models = []
@@ -505,32 +598,85 @@ def main():
         print("no models parsed")
         return 1
 
-    models = merge_variants(models)
-    models.sort(key=lambda item: item["index"], reverse=True)
-    for rank, item in enumerate(models, 1):
-        item["rank"] = rank
-
     today = datetime.datetime.utcnow().strftime("%Y-%m-%d")
-    payload = {
-        "date": today,
-        "source": source,
-        "fetched_at": datetime.datetime.utcnow().strftime("%Y-%m-%dT%H:%M:%SZ"),
-        "doc": DOC_URL,
-        "model_count": len(models),
-        "models": models,
-    }
-
+    fetched_at = datetime.datetime.utcnow().strftime("%Y-%m-%dT%H:%M:%SZ")
     os.makedirs(OUT_DIR, exist_ok=True)
-    text = json.dumps(payload, ensure_ascii=False, indent=1) + "\n"
-    with open(os.path.join(OUT_DIR, "latest.json"), "w", encoding="utf-8") as fh:
-        fh.write(text)
-    with open(os.path.join(OUT_DIR, today + ".json"), "w", encoding="utf-8") as fh:
-        fh.write(text)
 
-    print("source:", source, "| models:", len(models), "| payload:", detail)
-    for item in models[:5]:
-        print("  ", item["rank"], item["model_display"], item["vendor"], item["index"])
-    print("wrote", OUT_DIR + "/latest.json")
+    boards = []
+
+    # ---- 语言模型榜 ----
+    models = merge_variants(models)
+    for item in models:
+        item["score"] = item.get("index")
+    models = rank_board(models, False)
+    meta = {
+        "source": source,
+        "fetched_at": fetched_at,
+        "doc": DOC_URL,
+        "label": "Language Models",
+        "score_label": "Index",
+        "lower_is_better": False,
+        "columns": LANG_COLUMNS,
+    }
+    payload = write_board(OUT_DIR, today, "language", meta, models)
+    boards.append({
+        "slug": "language", "label": meta["label"], "score_label": meta["score_label"],
+        "lower_is_better": False, "columns": meta["columns"], "count": payload["count"],
+    })
+    print("board language:", len(models), "models | source", source)
+
+    # 旧格式（兼容历史文件）
+    legacy = {
+        "date": today, "source": source, "fetched_at": fetched_at, "doc": DOC_URL,
+        "model_count": len(models), "models": models,
+    }
+    with open(os.path.join(OUT_DIR, "latest.json"), "w", encoding="utf-8") as fh:
+        fh.write(json.dumps({"date": today, "boards": boards}, ensure_ascii=False, indent=1) + "\n")
+    with open(os.path.join(OUT_DIR, today + ".json"), "w", encoding="utf-8") as fh:
+        fh.write(json.dumps(legacy, ensure_ascii=False, indent=1) + "\n")
+
+    # ---- 媒体榜 ----
+    if key:
+        for api_path, slug, label_en, score_label, lower in MEDIA_BOARDS:
+            try:
+                items = collect_media(key, api_path)
+                items = rank_board(items, lower)
+                if not items:
+                    print("board empty:", slug)
+                    continue
+                if slug == "speech-to-speech":
+                    cols = S2S_COLUMNS
+                elif slug == "speech-to-text":
+                    cols = STT_COLUMNS
+                else:
+                    cols = ELO_COLUMNS
+                meta = {
+                    "source": "api",
+                    "fetched_at": fetched_at,
+                    "doc": DOC_URL,
+                    "label": label_en,
+                    "score_label": score_label,
+                    "lower_is_better": lower,
+                    "columns": cols,
+                }
+                payload = write_board(OUT_DIR, today, slug, meta, items)
+                boards.append({
+                    "slug": slug, "label": label_en, "score_label": score_label,
+                    "lower_is_better": lower, "columns": cols, "count": payload["count"],
+                })
+                print("board %-22s %4d models" % (slug, len(items)))
+            except Exception as exc:
+                print("board failed:", slug, type(exc).__name__, str(exc)[:120])
+
+    # 索引
+    with open(os.path.join(OUT_DIR, "latest.json"), "w", encoding="utf-8") as fh:
+        fh.write(json.dumps({"date": today, "boards": boards}, ensure_ascii=False, indent=1) + "\n")
+    with open(os.path.join(OUT_DIR, today, "_index.json"), "w", encoding="utf-8") as fh:
+        fh.write(json.dumps({"date": today, "boards": boards}, ensure_ascii=False, indent=1) + "\n")
+
+    print("total boards:", len(boards))
+    for b in boards:
+        print("  %-22s %5d  %s" % (b["slug"], b["count"], b["score_label"]))
     return 0
 
 

@@ -177,7 +177,8 @@ def normalize(obj):
         return None
     price_in = pick(obj, "price1mInputTokens", "price_1m_input_tokens", "price_1m_input")
     price_out = pick(obj, "price1mOutputTokens", "price_1m_output_tokens", "price_1m_output")
-    speed = pick(obj, "outputSpeed", "median_output_tokens_per_second", "output_tokens_per_second")
+    speed = pick(obj, "outputSpeed", "mean_output_tokens_per_second",
+                "median_output_tokens_per_second", "output_tokens_per_second")
     effort = pick(obj, "effort")
     if isinstance(effort, dict):
         effort = effort.get("label") or effort.get("slug")
@@ -236,6 +237,8 @@ def normalize_api(obj):
     if not isinstance(index, (int, float)):
         return None
     pr = obj.get("pricing") or {}
+    # 2026-12-10 起 performance 字段停止返回数据，改用 performance_v3
+    perf_v3 = obj.get("performance_v3") or {}
     perf = obj.get("performance") or {}
     vendor = CREATOR_MAP.get(cname.lower())
     if not vendor:
@@ -244,7 +247,9 @@ def normalize_api(obj):
         vendor = vendor_of(slug, obj.get("name") or "", obj)
     pin = pr.get("price_1m_input_tokens")
     pout = pr.get("price_1m_output_tokens")
-    spd = perf.get("median_output_tokens_per_second")
+    spd = perf_v3.get("mean_output_tokens_per_second")
+    if spd is None:
+        spd = perf.get("median_output_tokens_per_second")
     return {
         "model": slug,
         "model_display": obj.get("name") or slug,

@@ -1,0 +1,23 @@
+name: probe-logos2
+on:
+  workflow_dispatch:
+jobs:
+  p:
+    runs-on: ubuntu-latest
+    steps:
+      - name: harvest logo urls
+        run: |
+          UA="Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
+          for d in z.ai x.ai www.shlab.org.cn kandinsky.ai leonardo.ai thinky.ai synlan.com; do
+            code=$(curl -sSL -m 20 -A "$UA" -o page.html -w "%{http_code}" "https://$d" 2>/dev/null || echo ERR)
+            echo "=== $d -> $code $(wc -c < page.html 2>/dev/null) bytes"
+            if [ "$code" = "200" ]; then
+              echo '  -- og image --'
+              grep -oiE '<meta[^>]*property="og:image"[^>]*>' page.html | head -3
+              echo '  -- logo-ish urls --'
+              grep -oiE 'https?://[^"'\''<> ]{0,160}(logo|favicon|icon)[^"'\''<> ]{0,60}' page.html | sort -u | head -12
+              echo '  -- title --'
+              grep -oiE '<title[^>]*>[^<]*' page.html | head -1
+            fi
+            echo
+          done

@@ -1,0 +1,32 @@
+name: probe-g1
+on:
+  workflow_dispatch:
+    inputs:
+      run:
+        default: "1"
+permissions:
+  contents: write
+jobs:
+  p:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: deps
+        run: pip install numpy pillow opencv-python-headless
+      - name: run
+        timeout-minutes: 5
+        run: |
+          echo 'CmltcG9ydCBpbywganNvbiwgb3MsIHNzbCwgdXJsbGliLnJlcXVlc3QKaW1wb3J0IG51bXB5IGFzIG5wCmltcG9ydCBjdjIKZnJvbSBQSUwgaW1wb3J0IEltYWdlCgpVQSA9IHsiVXNlci1BZ2VudCI6ICJNb3ppbGxhLzUuMCAoV2luZG93cyBOVCAxMC4wOyBXaW42NDsgeDY0KSBDaHJvbWUvMTMxLjAgU2FmYXJpLzUzNy4zNiJ9CmN0eCA9IHNzbC5jcmVhdGVfZGVmYXVsdF9jb250ZXh0KCkKY3R4LmNoZWNrX2hvc3RuYW1lID0gRmFsc2UKY3R4LnZlcmlmeV9tb2RlID0gc3NsLkNFUlRfTk9ORQpvcy5tYWtlZGlycygiX2cxIiwgZXhpc3Rfb2s9VHJ1ZSkKCmRlZiBnZXQodSwgdD0yMCk6CiAgICByZXR1cm4gdXJsbGliLnJlcXVlc3QudXJsb3Blbih1cmxsaWIucmVxdWVzdC5SZXF1ZXN0KHUsIGhlYWRlcnM9VUEpLCB0aW1lb3V0PXQsIGNvbnRleHQ9Y3R4KS5yZWFkKCkKCnJhdyA9IGdldCgiaHR0cHM6Ly9nZW5tby5haS9hcHBsZS10b3VjaC1pY29uLnBuZyIsIDIwKQpvcGVuKCJfZzEvZmF2LnBuZyIsICJ3YiIpLndyaXRlKHJhdykKaW0gPSBJbWFnZS5vcGVuKGlvLkJ5dGVzSU8ocmF3KSkuY29udmVydCgiUkdCQSIpClcsIEggPSBpbS5zaXplCnByaW50KCJzaXplIiwgVywgSCkKYXJyID0gbnAuYXJyYXkoaW0pCmFscGhhID0gYXJyWzosIDosIDNdCnByaW50KCJhbHBoYSBtaW4vbWF4L21lYW46ICVkLyVkLyUuMWYiICUgKGFscGhhLm1pbigpLCBhbHBoYS5tYXgoKSwgYWxwaGEubWVhbigpKSkKcHJpbnQoImFscGhhPDI1MCBwaXhlbHM6ICVkIC8gJWQiICUgKChhbHBoYSA8IDI1MCkuc3VtKCksIGFscGhhLnNpemUpKQoKcmdiID0gYXJyWzosIDosIDozXS5hc3R5cGUoaW50KQpyLCBnLCBiID0gcmdiWzosIDosIDBdLCByZ2JbOiwgOiwgMV0sIHJnYls6LCA6LCAyXQoKbWFza3MgPSB7CiAgICAicmVkIjogICAgKChyID4gMTUwKSAmIChnIDwgMTIwKSAmIChiIDwgMTMwKSksCiAgICAieWVsbG93IjogKChyID4gMTcwKSAmIChnID4gMTQwKSAmIChiIDwgMTMwKSksCiAgICAiYmx1ZSI6ICAgKChiID4gMjAwKSAmIChyIDwgMTMwKSAmIChnIDwgMTc1KSksCn0KCm91dCA9IHt9CmZvciBuYW1lLCBtIGluIG1hc2tzLml0ZW1zKCk6CiAgICBtayA9IChtLmFzdHlwZShucC51aW50OCkpICogMjU1CiAgICBpZiBtay5zdW0oKSA9PSAwOgogICAgICAgIHByaW50KG5hbWUsICJlbXB0eSIpOyBjb250aW51ZQogICAgY250cywgXyA9IGN2Mi5maW5kQ29udG91cnMobWssIGN2Mi5SRVRSX0VYVEVSTkFMLCBjdjIuQ0hBSU5fQVBQUk9YX1NJTVBMRSkKICAgIGlmIG5vdCBjbnRzOgogICAgICAgIGNvbnRpbnVlCiAgICBjID0gbWF4KGNudHMsIGtleT1jdjIuY29udG91ckFyZWEpCiAgICBhcmVhID0gY3YyLmNvbnRvdXJBcmVhKGMpCiAgICBwZXJpID0gY3YyLmFyY0xlbmd0aChjLCBUcnVlKQogICAgZm9yIGVwcyBpbiBbMC4wMSwgMC4wMiwgMC4wMywgMC4wNV06CiAgICAgICAgYXAgPSBjdjIuYXBwcm94UG9seURQKGMsIGVwcyAqIHBlcmksIFRydWUpCiAgICAgICAgaWYgbGVuKGFwKSA9PSA0OgogICAgICAgICAgICBicmVhawogICAgcHRzID0gYXAucmVzaGFwZSgtMSwgMikudG9saXN0KCkKICAgIHlzLCB4cyA9IG5wLndoZXJlKG0pCiAgICBiYm94ID0gW2ludCh4cy5taW4oKSksIGludCh5cy5taW4oKSksIGludCh4cy5tYXgoKSksIGludCh5cy5tYXgoKSldCiAgICAjIOivpeiJsuWMuuWfn+W5s+Wdh+minOiJsuOAgeaYr+WQpuWNiumAj+aYjgogICAgc2VsID0gbSAmIChhbHBoYSA+IDEwKQogICAgbWVhbl9jb2wgPSByZ2Jbc2VsXS5tZWFuKGF4aXM9MCkucm91bmQoMSkudG9saXN0KCkgaWYgc2VsLnN1bSgpIGVsc2UgTm9uZQogICAgbWVhbl9hID0gZmxvYXQoYWxwaGFbc2VsXS5tZWFuKCkpIGlmIHNlbC5zdW0oKSBlbHNlIDAKICAgIHByaW50KCIlLTdzIGFyZWE9JS03LjBmIGVwcyh2ZXJ0cyk9JWQgYmJveD0lcyBtZWFuUkdCPSVzIG1lYW5BbHBoYT0lLjFmIiAlICgKICAgICAgICBuYW1lLCBhcmVhLCBsZW4ocHRzKSwgYmJveCwgbWVhbl9jb2wsIG1lYW5fYSkpCiAgICBwcmludCgiICAgICAgICBwdHM9JXMiICUganNvbi5kdW1wcyhwdHMpKQogICAgb3V0W25hbWVdID0geyJhcmVhIjogYXJlYSwgInB0cyI6IHB0cywgImJib3giOiBiYm94LCAibWVhblJHQiI6IG1lYW5fY29sLCAibWVhbkFscGhhIjogbWVhbl9hfQoKIyDog4zmma/ph4fmoLfvvIjlm5vop5LkuK3lv4PvvIkKcHJpbnQoIlxuY29ybmVyIHNhbXBsZXM6IiwgYXJyWzMsIDNdLnRvbGlzdCgpLCBhcnJbMywgVyAtIDRdLnRvbGlzdCgpLCBhcnJbSCAtIDQsIDNdLnRvbGlzdCgpLCBhcnJbSCAtIDQsIFcgLSA0XS50b2xpc3QoKSkKcHJpbnQoImNlbnRlciBwaXhlbDoiLCBhcnJbSCAvLyAyLCBXIC8vIDJdLnRvbGlzdCgpKQpqc29uLmR1bXAob3V0LCBvcGVuKCJfZzEvZ2VvbS5qc29uIiwgInciKSwgZW5zdXJlX2FzY2lpPUZhbHNlLCBpbmRlbnQ9MSkK' | base64 -d > c.py
+          python3 c.py
+      - name: commit
+        if: always()
+        run: |
+          git config user.name bot
+          git config user.email bot@example.com
+          git add _g1 || true
+          git commit -m "probe: genmo geometry" || true
+          git pull --rebase --autostash origin main || true
+          git push origin HEAD:main || true

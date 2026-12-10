@@ -1,6 +1,6 @@
 {
  "source": "api",
- "fetched_at": "2026-12-10T09:44:17Z",
+ "fetched_at": "2026-12-10T16:57:40Z",
  "doc": "https://artificialanalysis.ai/data-api",
  "label": "Text to Speech",
  "score_label": "ELO",
@@ -28,7 +28,7 @@
    "model": "eleven-v4-turbo",
    "model_display": "Eleven v4 Turbo",
    "vendor": "elevenlabs",
-   "score": 1345,
+   "score": 1347,
    "ci": 14,
    "rank": 2
   },
@@ -44,7 +44,7 @@
    "model": "s3-pro",
    "model_display": "Fish Audio S3 Pro",
    "vendor": "fish-audio",
-   "score": 1338,
+   "score": 1337,
    "ci": 19,
    "rank": 4
   },
@@ -57,19 +57,19 @@
    "rank": 5
   },
   {
-   "model": "simba-3-5",
-   "model_display": "Simba 3.5",
-   "vendor": "speechifyai",
-   "score": 1298,
-   "ci": 15,
-   "rank": 6
-  },
-  {
    "model": "sonic-3-6",
    "model_display": "Sonic 3.6",
    "vendor": "cartesia",
    "score": 1296,
    "ci": 12,
+   "rank": 6
+  },
+  {
+   "model": "simba-3-5",
+   "model_display": "Simba 3.5",
+   "vendor": "speechifyai",
+   "score": 1296,
+   "ci": 14,
    "rank": 7
   },
   {
@@ -84,7 +84,7 @@
    "model": "lightning-v3-1-pro-oct-2026",
    "model_display": "Lightning V3.1 Pro (Oct 2026)",
    "vendor": "smallest-ai",
-   "score": 1281,
+   "score": 1282,
    "ci": 13,
    "rank": 9
   },
@@ -100,7 +100,7 @@
    "model": "realtime-tts-2",
    "model_display": "Realtime TTS-2",
    "vendor": "inworld",
-   "score": 1274,
+   "score": 1275,
    "ci": 12,
    "rank": 11
   },
@@ -116,7 +116,7 @@
    "model": "qwen-audio-3-0-tts-plus",
    "model_display": "Qwen-Audio-3.0-TTS-Plus",
    "vendor": "alibaba",
-   "score": 1265,
+   "score": 1266,
    "ci": 12,
    "rank": 13
   },
@@ -124,7 +124,7 @@
    "model": "simba-3-2",
    "model_display": "Simba 3.2",
    "vendor": "speechifyai",
-   "score": 1258,
+   "score": 1257,
    "ci": 11,
    "rank": 14
   },
@@ -172,7 +172,7 @@
    "model": "realtime-tts-2-flash-research-preview",
    "model_display": "Realtime TTS-2 Flash",
    "vendor": "inworld",
-   "score": 1215,
+   "score": 1214,
    "ci": 11,
    "rank": 20
   },
@@ -180,7 +180,7 @@
    "model": "voxtral-3-tts",
    "model_display": "Voxtral 3 TTS",
    "vendor": "mistral",
-   "score": 1213,
+   "score": 1211,
    "ci": 12,
    "rank": 21
   },
@@ -188,9 +188,17 @@
    "model": "assemblyai-tts-1",
    "model_display": "AssemblyAI-TTS-1",
    "vendor": "assemblyai",
-   "score": 1206,
+   "score": 1207,
    "ci": 13,
    "rank": 22
+  },
+  {
+   "model": "eleven-v3",
+   "model_display": "Eleven v3",
+   "vendor": "elevenlabs",
+   "score": 1197,
+   "ci": 10,
+   "rank": 23
   },
   {
    "model": "sonic-3-5",
@@ -198,21 +206,13 @@
    "vendor": "cartesia",
    "score": 1197,
    "ci": 10,
-   "rank": 23
-  },
-  {
-   "model": "eleven-v3",
-   "model_display": "Eleven v3",
-   "vendor": "elevenlabs",
-   "score": 1196,
-   "ci": 10,
    "rank": 24
   },
   {
    "model": "luna-tts",
    "model_display": "Luna TTS",
    "vendor": "vui-labs",
-   "score": 1182,
+   "score": 1183,
    "ci": 10,
    "rank": 25
   },
@@ -260,7 +260,7 @@
    "model": "speech-2-8-hd",
    "model_display": "Speech 2.8 HD",
    "vendor": "minimax",
-   "score": 1172,
+   "score": 1171,
    "ci": 10,
    "rank": 31
   },
@@ -268,15 +268,15 @@
    "model": "xai-text-to-speech",
    "model_display": "SpaceXAI TTS",
    "vendor": "spacexai",
-   "score": 1167,
-   "ci": 12,
+   "score": 1165,
+   "ci": 11,
    "rank": 32
   },
   {
    "model": "azure-hd-2-5",
    "model_display": "Azure HD 2.5",
    "vendor": "microsoft",
-   "score": 1158,
+   "score": 1159,
    "ci": 10,
    "rank": 33
   },
@@ -284,7 +284,7 @@
    "model": "falcon-2",
    "model_display": "Falcon 2",
    "vendor": "murf-ai",
-   "score": 1156,
+   "score": 1157,
    "ci": 11,
    "rank": 34
   },
@@ -316,7 +316,7 @@
    "model": "async-flash-v1-5",
    "model_display": "Async Flash v1.5",
    "vendor": "async",
-   "score": 1136,
+   "score": 1137,
    "ci": 11,
    "rank": 38
   },
@@ -332,7 +332,7 @@
    "model": "async-pro-v1-0",
    "model_display": "Async Pro v1.0",
    "vendor": "async",
-   "score": 1134,
+   "score": 1135,
    "ci": 11,
    "rank": 40
   },
@@ -348,7 +348,7 @@
    "model": "speech-2.6-turbo",
    "model_display": "Speech 2.6 Turbo",
    "vendor": "minimax",
-   "score": 1126,
+   "score": 1127,
    "ci": 10,
    "rank": 42
   },
@@ -356,7 +356,7 @@
    "model": "speech-2.6-hd",
    "model_display": "Speech 2.6 HD",
    "vendor": "minimax",
-   "score": 1124,
+   "score": 1125,
    "ci": 10,
    "rank": 43
   },
@@ -364,7 +364,7 @@
    "model": "rime-coda-v2",
    "model_display": "Coda v2",
    "vendor": "rime",
-   "score": 1123,
+   "score": 1124,
    "ci": 12,
    "rank": 44
   },
@@ -377,19 +377,19 @@
    "rank": 45
   },
   {
+   "model": "chatterbox-hd",
+   "model_display": "Chatterbox HD",
+   "vendor": "resemble-ai",
+   "score": 1111,
+   "ci": 11,
+   "rank": 46
+  },
+  {
    "model": "simba-3-0",
    "model_display": "Simba 3.0",
    "vendor": "speechifyai",
    "score": 1110,
    "ci": 10,
-   "rank": 46
-  },
-  {
-   "model": "chatterbox-hd",
-   "model_display": "Chatterbox HD",
-   "vendor": "resemble-ai",
-   "score": 1110,
-   "ci": 11,
    "rank": 47
   },
   {
@@ -397,7 +397,7 @@
    "model_display": "TTS-1 HD",
    "vendor": "openai",
    "score": 1109,
-   "ci": 11,
+   "ci": 10,
    "rank": 48
   },
   {
@@ -405,7 +405,7 @@
    "model_display": "Phonon 31M (English)",
    "vendor": "gradium",
    "score": 1105,
-   "ci": 13,
+   "ci": 12,
    "rank": 49
   },
   {
@@ -420,7 +420,7 @@
    "model": "speech-02-hd",
    "model_display": "Speech-02-HD",
    "vendor": "minimax",
-   "score": 1102,
+   "score": 1101,
    "ci": 10,
    "rank": 51
   },
@@ -428,7 +428,7 @@
    "model": "step-audio-editx-mar-2026",
    "model_display": "Step Audio EditX (Mar 2026)",
    "vendor": "stepfun",
-   "score": 1099,
+   "score": 1098,
    "ci": 11,
    "rank": 52
   },
@@ -468,30 +468,30 @@
    "model": "tts-1",
    "model_display": "TTS-1",
    "vendor": "openai",
-   "score": 1088,
+   "score": 1089,
    "ci": 10,
    "rank": 57
-  },
-  {
-   "model": "speech-02-turbo",
-   "model_display": "Speech-02-Turbo",
-   "vendor": "minimax",
-   "score": 1087,
-   "ci": 11,
-   "rank": 58
-  },
-  {
-   "model": "speech-2-6",
-   "model_display": "Speech 2.6",
-   "vendor": "hithink",
-   "score": 1086,
-   "ci": 11,
-   "rank": 59
   },
   {
    "model": "gemini-2-5-flash-lite",
    "model_display": "Gemini 2.5 Flash Lite TTS",
    "vendor": "google",
+   "score": 1087,
+   "ci": 11,
+   "rank": 58
+  },
+  {
+   "model": "speech-02-turbo",
+   "model_display": "Speech-02-Turbo",
+   "vendor": "minimax",
+   "score": 1086,
+   "ci": 11,
+   "rank": 59
+  },
+  {
+   "model": "speech-2-6",
+   "model_display": "Speech 2.6",
+   "vendor": "hithink",
    "score": 1086,
    "ci": 11,
    "rank": 60
@@ -500,7 +500,7 @@
    "model": "gemini-2-5-flash-dec-2025",
    "model_display": "Gemini 2.5 Flash TTS (Dec 2025)",
    "vendor": "google",
-   "score": 1075,
+   "score": 1076,
    "ci": 11,
    "rank": 61
   },
@@ -548,7 +548,7 @@
    "model": "polly-generative",
    "model_display": "Polly Generative",
    "vendor": "amazon",
-   "score": 1064,
+   "score": 1063,
    "ci": 11,
    "rank": 67
   },
@@ -580,7 +580,7 @@
    "model": "magpie-multilingual-357m-feb-2026",
    "model_display": "Magpie-Multilingual 357M (Feb 2026)",
    "vendor": "nvidia",
-   "score": 1060,
+   "score": 1059,
    "ci": 11,
    "rank": 71
   },
@@ -588,7 +588,7 @@
    "model": "kokoro-82m-v1-0",
    "model_display": "Kokoro 82M v1.0",
    "vendor": "kokoro",
-   "score": 1058,
+   "score": 1059,
    "ci": 10,
    "rank": 72
   },
@@ -636,7 +636,7 @@
    "model": "maya-1",
    "model_display": "Maya1",
    "vendor": "maya-research",
-   "score": 1048,
+   "score": 1047,
    "ci": 11,
    "rank": 78
   },
@@ -645,7 +645,7 @@
    "model_display": "OpenAudio S1 Mini",
    "vendor": "fish-audio",
    "score": 1043,
-   "ci": 21,
+   "ci": 20,
    "rank": 79
   },
   {
@@ -668,7 +668,7 @@
    "model": "gemini-2-5-pro-dec-2025",
    "model_display": "Gemini 2.5 Pro (Dec 2025)",
    "vendor": "google",
-   "score": 1037,
+   "score": 1036,
    "ci": 12,
    "rank": 82
   },
@@ -681,19 +681,19 @@
    "rank": 83
   },
   {
+   "model": "polly-long-form",
+   "model_display": "Polly Long-Form",
+   "vendor": "amazon",
+   "score": 1034,
+   "ci": 13,
+   "rank": 84
+  },
+  {
    "model": "azure-neural",
    "model_display": "Azure Neural",
    "vendor": "microsoft",
    "score": 1033,
    "ci": 20,
-   "rank": 84
-  },
-  {
-   "model": "polly-long-form",
-   "model_display": "Polly Long-Form",
-   "vendor": "amazon",
-   "score": 1032,
-   "ci": 13,
    "rank": 85
   },
   {
@@ -756,7 +756,7 @@
    "model": "murf-speech-gen-2",
    "model_display": "Murf Speech Gen 2",
    "vendor": "murf-ai",
-   "score": 988,
+   "score": 987,
    "ci": 12,
    "rank": 93
   },
@@ -777,17 +777,17 @@
    "rank": 95
   },
   {
-   "model": "qwen3-tts-flash",
-   "model_display": "Qwen3 TTS Flash",
-   "vendor": "alibaba",
+   "model": "neuphonic",
+   "model_display": "Neuphonic TTS",
+   "vendor": "neuphonic",
    "score": 942,
    "ci": 14,
    "rank": 96
   },
   {
-   "model": "neuphonic",
-   "model_display": "Neuphonic TTS",
-   "vendor": "neuphonic",
+   "model": "qwen3-tts-flash",
+   "model_display": "Qwen3 TTS Flash",
+   "vendor": "alibaba",
    "score": 942,
    "ci": 14,
    "rank": 97

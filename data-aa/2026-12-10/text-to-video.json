@@ -1,6 +1,6 @@
 {
  "source": "api",
- "fetched_at": "2026-12-10T09:44:17Z",
+ "fetched_at": "2026-12-10T16:57:40Z",
  "doc": "https://artificialanalysis.ai/data-api",
  "label": "Text to Video",
  "score_label": "ELO",
@@ -17,17 +17,17 @@
  "count": 44,
  "models": [
   {
-   "model": "magi-2",
-   "model_display": "MAGI-2",
-   "vendor": "sand-ai",
+   "model": "utopai-x",
+   "model_display": "Utopai X",
+   "vendor": "utopai-studios",
    "score": 1144,
    "ci": 14,
    "rank": 1
   },
   {
-   "model": "utopai-x",
-   "model_display": "Utopai X",
-   "vendor": "utopai-studios",
+   "model": "magi-2",
+   "model_display": "MAGI-2",
+   "vendor": "sand-ai",
    "score": 1144,
    "ci": 14,
    "rank": 2
@@ -36,7 +36,7 @@
    "model": "heygen-video-1",
    "model_display": "HeyGen Video 1",
    "vendor": "heygen",
-   "score": 1143,
+   "score": 1144,
    "ci": 13,
    "rank": 3
   },
@@ -44,7 +44,7 @@
    "model": "minimax-h3-max-oct",
    "model_display": "MiniMax H3 Max",
    "vendor": "fal",
-   "score": 1138,
+   "score": 1139,
    "ci": 14,
    "rank": 4
   },
@@ -52,9 +52,17 @@
    "model": "flux-3-max",
    "model_display": "FLUX 3 Max",
    "vendor": "fal",
-   "score": 1137,
+   "score": 1138,
    "ci": 14,
    "rank": 5
+  },
+  {
+   "model": "wan-3-0",
+   "model_display": "Wan 3.0",
+   "vendor": "alibaba",
+   "score": 1137,
+   "ci": 14,
+   "rank": 6
   },
   {
    "model": "hyperflow-h3",
@@ -62,14 +70,6 @@
    "vendor": "video-rebirth",
    "score": 1137,
    "ci": 13,
-   "rank": 6
-  },
-  {
-   "model": "wan-3-0",
-   "model_display": "Wan 3.0",
-   "vendor": "alibaba",
-   "score": 1136,
-   "ci": 14,
    "rank": 7
   },
   {
@@ -84,7 +84,7 @@
    "model": "kling-4-0",
    "model_display": "Kling 4.0",
    "vendor": "klingai",
-   "score": 1117,
+   "score": 1119,
    "ci": 15,
    "rank": 9
   },
@@ -100,15 +100,15 @@
    "model": "gemini-omni-flash-1-2",
    "model_display": "Gemini Omni Flash 1.2",
    "vendor": "google",
-   "score": 1114,
-   "ci": 15,
+   "score": 1113,
+   "ci": 14,
    "rank": 11
   },
   {
    "model": "seedance-2-5-1080p",
    "model_display": "Dreamina Seedance 2.5",
    "vendor": "bytedance-seed",
-   "score": 1107,
+   "score": 1108,
    "ci": 14,
    "rank": 12
   },
@@ -124,9 +124,17 @@
    "model": "skyreels-v4",
    "model_display": "SkyReels V4",
    "vendor": "skywork-ai",
-   "score": 1099,
+   "score": 1100,
    "ci": 13,
    "rank": 14
+  },
+  {
+   "model": "flux-3",
+   "model_display": "FLUX 3",
+   "vendor": "black-forest-labs",
+   "score": 1097,
+   "ci": 14,
+   "rank": 15
   },
   {
    "model": "pika-h3-flex",
@@ -134,21 +142,13 @@
    "vendor": "pika-art",
    "score": 1096,
    "ci": 13,
-   "rank": 15
-  },
-  {
-   "model": "flux-3",
-   "model_display": "FLUX 3",
-   "vendor": "black-forest-labs",
-   "score": 1096,
-   "ci": 14,
    "rank": 16
   },
   {
    "model": "seedance-2-0-1080p",
    "model_display": "Dreamina Seedance 2.0",
    "vendor": "bytedance-seed",
-   "score": 1088,
+   "score": 1089,
    "ci": 14,
    "rank": 17
   },
@@ -156,7 +156,7 @@
    "model": "seedance-2-5-flash",
    "model_display": "Dreamina Seedance 2.5 Flash (720p)",
    "vendor": "bytedance-seed",
-   "score": 1082,
+   "score": 1083,
    "ci": 15,
    "rank": 18
   },
@@ -164,7 +164,7 @@
    "model": "gemini-omni-flash-1-1",
    "model_display": "Gemini Omni Flash 1.1",
    "vendor": "google",
-   "score": 1073,
+   "score": 1074,
    "ci": 13,
    "rank": 19
   },
@@ -172,7 +172,7 @@
    "model": "agnes-video-2-5",
    "model_display": "Agnes-Video-2.5",
    "vendor": "sapiens-ai",
-   "score": 1058,
+   "score": 1059,
    "ci": 14,
    "rank": 20
   },
@@ -180,7 +180,7 @@
    "model": "pixverse-v6-max",
    "model_display": "PixVerse V6 Max",
    "vendor": "pixverse",
-   "score": 1042,
+   "score": 1043,
    "ci": 15,
    "rank": 21
   },
@@ -188,7 +188,7 @@
    "model": "grok-imagine-video-1.5",
    "model_display": "Grok Imagine Video 1.5",
    "vendor": "spacexai",
-   "score": 1041,
+   "score": 1042,
    "ci": 14,
    "rank": 22
   },
@@ -220,7 +220,7 @@
    "model": "magi-2-preview-latest",
    "model_display": "MAGI-2 Preview",
    "vendor": "sand-ai",
-   "score": 1009,
+   "score": 1010,
    "ci": 13,
    "rank": 26
   },
@@ -236,7 +236,7 @@
    "model": "kling-o3-pro",
    "model_display": "Kling 3.0 Omni 1080p (Pro)",
    "vendor": "klingai",
-   "score": 987,
+   "score": 989,
    "ci": 14,
    "rank": 28
   },
@@ -244,7 +244,7 @@
    "model": "pixverse-v6",
    "model_display": "PixVerse V6",
    "vendor": "pixverse",
-   "score": 987,
+   "score": 986,
    "ci": 15,
    "rank": 29
   },
@@ -252,7 +252,7 @@
    "model": "grok-imagine-video-1-5-lite",
    "model_display": "Grok Imagine Video 1.5 Lite",
    "vendor": "spacexai",
-   "score": 974,
+   "score": 973,
    "ci": 14,
    "rank": 30
   },
@@ -260,7 +260,7 @@
    "model": "veo-3-1",
    "model_display": "Veo 3.1",
    "vendor": "google",
-   "score": 957,
+   "score": 956,
    "ci": 14,
    "rank": 31
   },
@@ -276,7 +276,7 @@
    "model": "veo-3-1-lite",
    "model_display": "Veo 3.1 Lite",
    "vendor": "google",
-   "score": 940,
+   "score": 939,
    "ci": 14,
    "rank": 33
   },
@@ -292,7 +292,7 @@
    "model": "ltx-2-5-fast",
    "model_display": "LTX-2.5 Fast",
    "vendor": "lightricks",
-   "score": 923,
+   "score": 924,
    "ci": 14,
    "rank": 35
   },
@@ -340,7 +340,7 @@
    "model": "ltx-2-3-pro",
    "model_display": "LTX-2.3 Pro",
    "vendor": "lightricks",
-   "score": 833,
+   "score": 832,
    "ci": 15,
    "rank": 41
   },
@@ -364,7 +364,7 @@
    "model": "p-video",
    "model_display": "P-Video",
    "vendor": "pruna-ai",
-   "score": 800,
+   "score": 799,
    "ci": 16,
    "rank": 44
   }

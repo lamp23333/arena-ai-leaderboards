@@ -1,6 +1,6 @@
 {
  "source": "api",
- "fetched_at": "2026-12-10T09:44:17Z",
+ "fetched_at": "2026-12-10T16:57:40Z",
  "doc": "https://artificialanalysis.ai/data-api",
  "label": "Music (Instrumental)",
  "score_label": "ELO",
@@ -20,7 +20,7 @@
    "model": "suno-v6",
    "model_display": "Suno v6",
    "vendor": "suno",
-   "score": 1144,
+   "score": 1142,
    "ci": 20,
    "rank": 1
   },
@@ -28,72 +28,72 @@
    "model": "suno-v6-mini",
    "model_display": "Suno v6-mini",
    "vendor": "suno",
-   "score": 1107,
-   "ci": 20,
+   "score": 1108,
+   "ci": 19,
    "rank": 2
   },
   {
    "model": "mureka-v9-5",
    "model_display": "Mureka V9.5",
    "vendor": "mureka",
-   "score": 1082,
-   "ci": 20,
+   "score": 1081,
+   "ci": 19,
    "rank": 3
   },
   {
    "model": "mureka-v9",
    "model_display": "Mureka V9",
    "vendor": "mureka",
-   "score": 1078,
-   "ci": 20,
+   "score": 1077,
+   "ci": 19,
    "rank": 4
   },
   {
    "model": "lyria-3-pro",
    "model_display": "Lyria 3 Pro",
    "vendor": "google",
-   "score": 1074,
-   "ci": 20,
+   "score": 1075,
+   "ci": 19,
    "rank": 5
   },
   {
    "model": "lyria-3-5",
    "model_display": "Lyria 3.5",
    "vendor": "google",
-   "score": 1073,
-   "ci": 20,
+   "score": 1071,
+   "ci": 19,
    "rank": 6
   },
   {
    "model": "eleven-music",
    "model_display": "Eleven Music",
    "vendor": "elevenlabs",
-   "score": 1017,
-   "ci": 20,
+   "score": 1016,
+   "ci": 19,
    "rank": 7
   },
   {
    "model": "eleven-music-v2",
    "model_display": "Eleven Music v2",
    "vendor": "elevenlabs",
-   "score": 1010,
-   "ci": 20,
+   "score": 1007,
+   "ci": 19,
    "rank": 8
   },
   {
    "model": "stable-audio-3-large",
    "model_display": "Stable Audio 3 Large",
    "vendor": "stability-ai",
-   "score": 1009,
-   "ci": 20,
+   "score": 1006,
+   "ci": 19,
    "rank": 9
   },
   {
    "model": "minimax-music-2-5",
    "model_display": "MiniMax Music 2.5+",
    "vendor": "minimax",
-   "score": 1005,
-   "ci": 20,
+   "score": 1003,
+   "ci": 19,
    "rank": 10
   },
   {
@@ -108,32 +108,32 @@
    "model": "minimax-music-2-6",
    "model_display": "MiniMax Music 2.6",
    "vendor": "minimax",
-   "score": 999,
-   "ci": 20,
+   "score": 998,
+   "ci": 19,
    "rank": 12
   },
   {
    "model": "eleven-music-v2-5",
    "model_display": "Eleven Music v2.5",
    "vendor": "elevenlabs",
-   "score": 996,
-   "ci": 20,
+   "score": 997,
+   "ci": 19,
    "rank": 13
   },
   {
    "model": "melodia-v3",
    "model_display": "Melodia v3",
    "vendor": "sonauto",
-   "score": 991,
-   "ci": 20,
+   "score": 989,
+   "ci": 19,
    "rank": 14
   },
   {
    "model": "stable-audio-3-medium",
    "model_display": "Stable Audio 3 Medium",
    "vendor": "stability-ai",
-   "score": 991,
-   "ci": 20,
+   "score": 987,
+   "ci": 19,
    "rank": 15
   },
   {
@@ -141,14 +141,14 @@
    "model_display": "Stable Audio 2.5",
    "vendor": "stability-ai",
    "score": 982,
-   "ci": 20,
+   "ci": 19,
    "rank": 16
   },
   {
    "model": "stable-audio-3-small",
    "model_display": "Stable Audio 3 Small",
    "vendor": "stability-ai",
-   "score": 941,
+   "score": 940,
    "ci": 20,
    "rank": 17
   },
@@ -156,7 +156,7 @@
    "model": "lyria-2",
    "model_display": "Lyria 2",
    "vendor": "google",
-   "score": 924,
+   "score": 920,
    "ci": 20,
    "rank": 18
   },
@@ -164,7 +164,7 @@
    "model": "musicgen",
    "model_display": "MusicGen",
    "vendor": "meta",
-   "score": 863,
+   "score": 862,
    "ci": 21,
    "rank": 19
   }

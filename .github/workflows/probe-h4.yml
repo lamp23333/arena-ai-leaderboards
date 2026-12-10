@@ -1,0 +1,30 @@
+name: probe-h4
+on:
+  workflow_dispatch:
+    inputs:
+      run:
+        default: "1"
+permissions:
+  contents: write
+jobs:
+  p:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: run
+        timeout-minutes: 5
+        run: |
+          echo 'CmltcG9ydCBpbywgb3MsIHJlLCBzc2wsIHVybGxpYi5yZXF1ZXN0CgpVQSA9IHsiVXNlci1BZ2VudCI6ICJNb3ppbGxhLzUuMCAoV2luZG93cyBOVCAxMC4wOyBXaW42NDsgeDY0KSBDaHJvbWUvMTMxLjAgU2FmYXJpLzUzNy4zNiJ9CmN0eCA9IHNzbC5jcmVhdGVfZGVmYXVsdF9jb250ZXh0KCkKY3R4LmNoZWNrX2hvc3RuYW1lID0gRmFsc2UKY3R4LnZlcmlmeV9tb2RlID0gc3NsLkNFUlRfTk9ORQpvcy5tYWtlZGlycygiX2g0IiwgZXhpc3Rfb2s9VHJ1ZSkKCmRlZiBnZXQodSwgdD0xMik6CiAgICByZXR1cm4gdXJsbGliLnJlcXVlc3QudXJsb3Blbih1cmxsaWIucmVxdWVzdC5SZXF1ZXN0KHUsIGhlYWRlcnM9VUEpLCB0aW1lb3V0PXQsIGNvbnRleHQ9Y3R4KS5yZWFkKCkKCmRlZiBhYnN1KGgsIGhvc3QpOgogICAgaWYgaC5zdGFydHN3aXRoKCIvLyIpOiByZXR1cm4gImh0dHBzOiIgKyBoCiAgICBpZiBoLnN0YXJ0c3dpdGgoIi8iKTogcmV0dXJuICJodHRwczovLyIgKyBob3N0ICsgaAogICAgaWYgaC5zdGFydHN3aXRoKCJodHRwIik6IHJldHVybiBoCiAgICByZXR1cm4gImh0dHBzOi8vIiArIGhvc3QgKyAiLyIgKyBoCgpmb3IgdmVuZG9yLCBob3N0cyBpbiBbKCJhaTIxIiwgWyJ3d3cuYWkyMS5jb20iLCAiYWkyMS5jb20iXSksICgicmltZSIsIFsicmltZS5haSJdKV06CiAgICBodG1sID0gIiIKICAgIGhvc3QgPSBob3N0c1swXQogICAgZm9yIGggaW4gaG9zdHM6CiAgICAgICAgdHJ5OgogICAgICAgICAgICBodG1sID0gZ2V0KCJodHRwczovLyIgKyBoICsgIi8iLCAxOCkuZGVjb2RlKCJ1dGYtOCIsICJyZXBsYWNlIikKICAgICAgICAgICAgaG9zdCA9IGgKICAgICAgICAgICAgYnJlYWsKICAgICAgICBleGNlcHQgRXhjZXB0aW9uIGFzIGU6CiAgICAgICAgICAgIHByaW50KHZlbmRvciwgImZhaWwiLCBoLCB0eXBlKGUpLl9fbmFtZV9fKQogICAgaWYgbm90IGh0bWw6CiAgICAgICAgY29udGludWUKICAgIHByaW50KCIjIyMgJXMgKCVzKSBodG1sPSVkQiIgJSAodmVuZG9yLCBob3N0LCBsZW4oaHRtbCkpKQogICAgc3ZncyA9IFtdCiAgICBmb3IgbSBpbiByZS5maW5kaXRlcihyIihbXlwiJ1xzPl0rXC5zdmcoPzpcP1teXCInXHM+XSopPykiLCBodG1sKToKICAgICAgICBzdmdzLmFwcGVuZChhYnN1KG0uZ3JvdXAoMSksIGhvc3QpKQogICAgc2VlbiA9IFtdCiAgICBmb3IgdSBpbiBzdmdzOgogICAgICAgIGlmIHUgbm90IGluIHNlZW46CiAgICAgICAgICAgIHNlZW4uYXBwZW5kKHUpCiAgICBwcmludCgiICBzdmcgdXJsczoiLCBsZW4oc2VlbikpCiAgICBzYXZlZCA9IDAKICAgIGZvciB1IGluIHNlZW46CiAgICAgICAgbG93ID0gdS5sb3dlcigpCiAgICAgICAgaWYgYW55KGIgaW4gbG93IGZvciBiIGluIFsnYXBwLXN0b3JlJywgJ2dvb2dsZS1wbGF5JywgJ2ZhY2Vib29rJywgJ3R3aXR0ZXInLCAnbGlua2VkaW4nLCAnZ2l0aHViJywgJ3lvdXR1YmUnLCAnYXBwbGUnLCAnYW5kcm9pZCddKToKICAgICAgICAgICAgY29udGludWUKICAgICAgICB0cnk6CiAgICAgICAgICAgIGIgPSBnZXQodSwgOCkKICAgICAgICBleGNlcHQgRXhjZXB0aW9uOgogICAgICAgICAgICBjb250aW51ZQogICAgICAgIGlmIGxlbihiKSA8IDE1MCBvciBsZW4oYikgPiAzMDAwMDAgb3IgYiI8c3ZnIiBub3QgaW4gYls6NDAwXToKICAgICAgICAgICAgY29udGludWUKICAgICAgICB0ID0gYi5kZWNvZGUoInV0Zi04IiwgInJlcGxhY2UiKQogICAgICAgIG5hbWUgPSAiJXMtJWQuc3ZnIiAlICh2ZW5kb3IsIHNhdmVkKQogICAgICAgIG9wZW4oIl9oNC8iICsgbmFtZSwgIndiIikud3JpdGUoYikKICAgICAgICBwcmludCgiICAlLTE4cyAlNmRCIHZiPSUtMTRzIHBhdGhzPSUtM2Qgc3Ryb2tlPSUtMmQgICVzIiAlICgKICAgICAgICAgICAgbmFtZSwgbGVuKGIpLCAocmUuc2VhcmNoKHIndmlld0JveD0iKFteIl0rKSInLCB0KSBvciBbTm9uZSwgIiJdKVsxXVs6MTRdLAogICAgICAgICAgICBsZW4ocmUuZmluZGFsbChyIjxwYXRoIiwgdCkpLCB0LmNvdW50KCJzdHJva2U9IiksIHVbLTcwOl0pKQogICAgICAgIHNhdmVkICs9IDEKICAgICAgICBpZiBzYXZlZCA+PSA4OgogICAgICAgICAgICBicmVhawogICAgcHJpbnQoIiAgc2F2ZWQ6Iiwgc2F2ZWQpCg==' | base64 -d > c.py
+          python3 c.py
+      - name: commit
+        if: always()
+        run: |
+          git config user.name bot
+          git config user.email bot@example.com
+          git add _h4 || true
+          git commit -m "probe: h4 ai21 rime" || true
+          git pull --rebase --autostash origin main || true
+          git push origin HEAD:main || true

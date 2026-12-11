@@ -1,6 +1,6 @@
 {
  "source": "api",
- "fetched_at": "2026-12-11T05:56:54Z",
+ "fetched_at": "2026-12-11T18:20:43Z",
  "doc": "https://artificialanalysis.ai/data-api",
  "label": "Text to Speech",
  "score_label": "ELO",
@@ -28,7 +28,7 @@
    "model": "eleven-v4-turbo",
    "model_display": "Eleven v4 Turbo",
    "vendor": "elevenlabs",
-   "score": 1347,
+   "score": 1346,
    "ci": 14,
    "rank": 2
   },
@@ -116,7 +116,7 @@
    "model": "qwen-audio-3-0-tts-plus",
    "model_display": "Qwen-Audio-3.0-TTS-Plus",
    "vendor": "alibaba",
-   "score": 1266,
+   "score": 1265,
    "ci": 12,
    "rank": 13
   },
@@ -300,7 +300,7 @@
    "model": "falcon-2.1",
    "model_display": "Falcon 2.1",
    "vendor": "murf-ai",
-   "score": 1152,
+   "score": 1153,
    "ci": 14,
    "rank": 36
   },
@@ -340,7 +340,7 @@
    "model": "pearl-tts-v2-flash",
    "model_display": "Pearl TTS v2 Flash",
    "vendor": "nlpearl",
-   "score": 1130,
+   "score": 1131,
    "ci": 15,
    "rank": 41
   },
@@ -476,7 +476,7 @@
    "model": "gemini-2-5-flash-lite",
    "model_display": "Gemini 2.5 Flash Lite TTS",
    "vendor": "google",
-   "score": 1086,
+   "score": 1087,
    "ci": 11,
    "rank": 58
   },
@@ -529,19 +529,19 @@
    "rank": 64
   },
   {
-   "model": "gpt-realtime-2",
-   "model_display": "GPT-Realtime-2",
-   "vendor": "openai",
-   "score": 1069,
-   "ci": 11,
-   "rank": 65
-  },
-  {
    "model": "journey",
    "model_display": "Journey",
    "vendor": "google",
    "score": 1069,
    "ci": 12,
+   "rank": 65
+  },
+  {
+   "model": "gpt-realtime-2",
+   "model_display": "GPT-Realtime-2",
+   "vendor": "openai",
+   "score": 1069,
+   "ci": 11,
    "rank": 66
   },
   {
@@ -652,7 +652,7 @@
    "model": "asyncflow-v2",
    "model_display": "Async Flash v1.0",
    "vendor": "async",
-   "score": 1042,
+   "score": 1041,
    "ci": 11,
    "rank": 80
   },

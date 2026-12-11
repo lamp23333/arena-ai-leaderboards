@@ -1,25 +1,25 @@
 # LMArena leaderboards — auto-generated overview
 
-Source: [lmarena-ai/leaderboard-dataset](https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset) · fetched at `2026-12-10T15:57:38.640730+00:00`
+Source: [lmarena-ai/leaderboard-dataset](https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset) · fetched at `2026-12-11T05:56:57.255015+00:00`
 
 Data files: `data/<date>/<slug>.json` (overall) and `data/<date>/all/<slug>.json` (every category).
 
 ## agent
 
-publish date `2026-12-09` · 75 rows · categories: overall
+publish date `2026-12-10` · 75 rows · categories: overall
 
 | # | model | vendor | score | ±ci | votes |
 |---|---|---|---|---|---|
-| 1 | claude-fable-5-2-max | anthropic | 0.33 | 0.03 | 527315 |
-| 2 | claude-opus-5-5-max | anthropic | 0.26 | 0.03 | 408061 |
-| 3 | gemini-4-carbon-high | google | 0.21 | 0.01 | 1291077 |
-| 4 | gemini-4-neon-xhigh | google | 0.21 | 0.02 | 295328 |
-| 5 | claude-sonnet-5-5-max | anthropic | 0.18 | 0.04 | 207845 |
-| 6 | claude-opus-5-5-high | anthropic | 0.18 | 0.02 | 1056835 |
-| 7 | claude-fable-5-1-max | anthropic | 0.17 | 0.03 | 245054 |
-| 8 | gpt-6-astra-max | openai | 0.17 | 0.03 | 143703 |
-| 9 | gemini-4-hydrogen-xhigh | google | 0.17 | 0.02 | 387698 |
-| 10 | gpt-6-1-sol-max | openai | 0.14 | 0.02 | 501595 |
+| 1 | claude-fable-5-2-max | anthropic | 0.33 | 0.03 | 527744 |
+| 2 | claude-opus-5-5-max | anthropic | 0.26 | 0.03 | 408629 |
+| 3 | gemini-4-carbon-high | google | 0.21 | 0.01 | 1290966 |
+| 4 | gemini-4-neon-xhigh | google | 0.21 | 0.02 | 295337 |
+| 5 | claude-sonnet-5-5-max | anthropic | 0.18 | 0.04 | 208045 |
+| 6 | claude-opus-5-5-high | anthropic | 0.18 | 0.02 | 1058323 |
+| 7 | claude-fable-5-1-max | anthropic | 0.17 | 0.03 | 245884 |
+| 8 | gpt-6-astra-max | openai | 0.17 | 0.03 | 143965 |
+| 9 | gemini-4-hydrogen-xhigh | google | 0.17 | 0.02 | 387707 |
+| 10 | gpt-6-1-sol-max | openai | 0.14 | 0.02 | 502995 |
 
 ## agent-bash-recovery-steps
 
@@ -40,122 +40,122 @@ publish date `2026-10-08` · 52 rows · categories: overall
 
 ## agent-bash-reliability
 
-publish date `2026-12-09` · 75 rows · categories: overall
+publish date `2026-12-10` · 75 rows · categories: overall
 
 | # | model | vendor | score | ±ci | votes |
 |---|---|---|---|---|---|
-| 1 | claude-sonnet-5-high | anthropic | 0.13 | 0.01 | 297534 |
-| 2 | claude-opus-5-5-max | anthropic | 0.13 | 0.0 | 348710 |
-| 3 | gpt-6-1-terra-max | openai | 0.13 | 0.0 | 1244404 |
-| 4 | claude-fable-5-2-max | anthropic | 0.12 | 0.0 | 462267 |
-| 5 | claude-sonnet-5-5-max | anthropic | 0.12 | 0.01 | 182249 |
-| 6 | gpt-6-1-terra-medium | openai | 0.11 | 0.0 | 1753486 |
-| 7 | claude-opus-5-5-high | anthropic | 0.1 | 0.0 | 767619 |
-| 8 | gpt-5-6-sol-xhigh | openai | 0.1 | 0.01 | 273256 |
-| 9 | gpt-6-sol-max | openai | 0.09 | 0.0 | 314686 |
-| 10 | grok-4-6-xhigh | xai | 0.09 | 0.01 | 89639 |
+| 1 | claude-sonnet-5-high | anthropic | 0.13 | 0.01 | 298140 |
+| 2 | claude-opus-5-5-max | anthropic | 0.13 | 0.0 | 349141 |
+| 3 | gpt-6-1-terra-max | openai | 0.13 | 0.0 | 1249867 |
+| 4 | claude-fable-5-2-max | anthropic | 0.12 | 0.0 | 462601 |
+| 5 | claude-sonnet-5-5-max | anthropic | 0.12 | 0.01 | 182407 |
+| 6 | gpt-6-1-terra-medium | openai | 0.11 | 0.0 | 1766639 |
+| 7 | claude-opus-5-5-high | anthropic | 0.1 | 0.0 | 768634 |
+| 8 | gpt-5-6-sol-xhigh | openai | 0.1 | 0.01 | 273363 |
+| 9 | gpt-6-sol-max | openai | 0.09 | 0.01 | 316140 |
+| 10 | grok-4-6-xhigh | xai | 0.09 | 0.01 | 89921 |
 
 ## agent-capability
 
-publish date `2026-12-09` · 300 rows · categories: chat, code, overall, work
+publish date `2026-12-10` · 300 rows · categories: chat, code, overall, work
 
 | # | model | vendor | score | ±ci | votes |
 |---|---|---|---|---|---|
-| 1 | claude-fable-5-2-max | anthropic | 1431.62 | - | 12780 |
-| 2 | claude-opus-5-5-max | anthropic | 1357.58 | - | 10608 |
-| 3 | gemini-4-carbon-high | google | 1311.38 | - | 60843 |
-| 4 | gemini-4-neon-xhigh | google | 1310.11 | - | 12813 |
-| 5 | claude-sonnet-5-5-max | anthropic | 1286.3 | - | 6484 |
-| 6 | claude-opus-5-5-high | anthropic | 1282.34 | - | 19242 |
-| 7 | claude-fable-5-1-max | anthropic | 1274.59 | - | 11865 |
-| 8 | gpt-6-astra-max | openai | 1272.84 | - | 12201 |
-| 9 | gemini-4-hydrogen-xhigh | google | 1269.3 | - | 15947 |
-| 10 | gpt-6-1-sol-max | openai | 1237.35 | - | 26092 |
+| 1 | claude-fable-5-2-max | anthropic | 1432.66 | - | 12785 |
+| 2 | claude-opus-5-5-max | anthropic | 1361.47 | - | 10621 |
+| 3 | gemini-4-carbon-high | google | 1311.57 | - | 60837 |
+| 4 | gemini-4-neon-xhigh | google | 1310.46 | - | 12812 |
+| 5 | claude-sonnet-5-5-max | anthropic | 1285.75 | - | 6490 |
+| 6 | claude-opus-5-5-high | anthropic | 1282.99 | - | 19262 |
+| 7 | claude-fable-5-1-max | anthropic | 1272.62 | - | 11875 |
+| 8 | gpt-6-astra-max | openai | 1270.37 | - | 12207 |
+| 9 | gemini-4-hydrogen-xhigh | google | 1269.5 | - | 15948 |
+| 10 | gpt-6-1-sol-max | openai | 1236.9 | - | 26117 |
 
 ## agent-praise-complaint
 
-publish date `2026-12-09` · 75 rows · categories: overall
+publish date `2026-12-10` · 75 rows · categories: overall
 
 | # | model | vendor | score | ±ci | votes |
 |---|---|---|---|---|---|
 | 1 | claude-fable-5-2-max | anthropic | 0.65 | 0.1 | 1911 |
-| 2 | claude-opus-5-5-max | anthropic | 0.45 | 0.08 | 2302 |
-| 3 | gemini-4-carbon-high | google | 0.42 | 0.03 | 18373 |
+| 2 | claude-opus-5-5-max | anthropic | 0.46 | 0.08 | 2307 |
+| 3 | gemini-4-carbon-high | google | 0.42 | 0.03 | 18370 |
 | 4 | gemini-4-neon-xhigh | google | 0.42 | 0.05 | 3729 |
 | 5 | gemini-4-hydrogen-xhigh | google | 0.34 | 0.05 | 4318 |
-| 6 | claude-sonnet-5-5-max | anthropic | 0.32 | 0.11 | 1057 |
-| 7 | claude-opus-5-5-high | anthropic | 0.31 | 0.04 | 9042 |
-| 8 | claude-fable-5-1-max | anthropic | 0.28 | 0.08 | 3583 |
-| 9 | gpt-6-astra-max | openai | 0.28 | 0.07 | 2931 |
-| 10 | gemini-4-argon-high | google | 0.24 | 0.03 | 14381 |
+| 6 | claude-sonnet-5-5-max | anthropic | 0.32 | 0.11 | 1058 |
+| 7 | claude-opus-5-5-high | anthropic | 0.31 | 0.04 | 9059 |
+| 8 | claude-fable-5-1-max | anthropic | 0.28 | 0.08 | 3585 |
+| 9 | gpt-6-astra-max | openai | 0.27 | 0.07 | 2934 |
+| 10 | gemini-4-argon-high | google | 0.24 | 0.03 | 14400 |
 
 ## agent-steerability
 
-publish date `2026-12-09` · 75 rows · categories: overall
+publish date `2026-12-10` · 75 rows · categories: overall
 
 | # | model | vendor | score | ±ci | votes |
 |---|---|---|---|---|---|
-| 1 | claude-fable-5-2-max | anthropic | 0.22 | 0.02 | 56793 |
-| 2 | claude-opus-5-5-max | anthropic | 0.19 | 0.02 | 51528 |
-| 3 | gemini-4-carbon-high | google | 0.16 | 0.01 | 389160 |
-| 4 | gemini-4-neon-xhigh | google | 0.16 | 0.01 | 98782 |
-| 5 | claude-opus-5-5-high | anthropic | 0.14 | 0.01 | 262633 |
-| 6 | claude-sonnet-5-5-max | anthropic | 0.14 | 0.02 | 21934 |
-| 7 | claude-fable-5-1-max | anthropic | 0.13 | 0.02 | 82495 |
-| 8 | gemini-4-hydrogen-xhigh | google | 0.13 | 0.01 | 103705 |
-| 9 | gpt-6-1-terra-max | openai | 0.12 | 0.01 | 281417 |
-| 10 | gpt-6-astra-max | openai | 0.12 | 0.02 | 58408 |
+| 1 | claude-fable-5-2-max | anthropic | 0.22 | 0.02 | 56887 |
+| 2 | claude-opus-5-5-max | anthropic | 0.19 | 0.02 | 51651 |
+| 3 | gemini-4-carbon-high | google | 0.16 | 0.01 | 389118 |
+| 4 | gemini-4-neon-xhigh | google | 0.16 | 0.01 | 98793 |
+| 5 | claude-opus-5-5-high | anthropic | 0.14 | 0.01 | 263064 |
+| 6 | claude-sonnet-5-5-max | anthropic | 0.14 | 0.02 | 21973 |
+| 7 | claude-fable-5-1-max | anthropic | 0.13 | 0.02 | 82524 |
+| 8 | gemini-4-hydrogen-xhigh | google | 0.13 | 0.01 | 103713 |
+| 9 | gpt-6-astra-max | openai | 0.12 | 0.02 | 58516 |
+| 10 | gpt-6-1-terra-max | openai | 0.12 | 0.01 | 282316 |
 
 ## agent-task-outcome
 
-publish date `2026-12-09` · 300 rows · categories: chat, code, overall, work
+publish date `2026-12-10` · 300 rows · categories: chat, code, overall, work
 
 | # | model | vendor | score | ±ci | votes |
 |---|---|---|---|---|---|
-| 1 | claude-fable-5-2-max | anthropic | 1538.99 | - | 5708 |
-| 2 | claude-opus-5-5-max | anthropic | 1426.12 | - | 5194 |
-| 3 | gemini-4-neon-xhigh | google | 1406.11 | - | 7419 |
-| 4 | gemini-4-carbon-high | google | 1405.63 | - | 36304 |
-| 5 | gemini-4-hydrogen-xhigh | google | 1346.68 | - | 9345 |
-| 6 | gpt-6-astra-max | openai | 1329.55 | - | 7250 |
-| 7 | claude-sonnet-5-5-max | anthropic | 1327.81 | - | 2702 |
-| 8 | claude-opus-5-5-high | anthropic | 1322.16 | - | 11768 |
-| 9 | claude-fable-5-1-max | anthropic | 1318.24 | - | 6791 |
-| 10 | gemini-4-argon-high | google | 1292.52 | - | 26483 |
+| 1 | claude-fable-5-2-max | anthropic | 1540.86 | - | 5710 |
+| 2 | claude-opus-5-5-max | anthropic | 1432.84 | - | 5200 |
+| 3 | gemini-4-neon-xhigh | google | 1406.8 | - | 7418 |
+| 4 | gemini-4-carbon-high | google | 1406.03 | - | 36297 |
+| 5 | gemini-4-hydrogen-xhigh | google | 1347.07 | - | 9345 |
+| 6 | claude-sonnet-5-5-max | anthropic | 1327.09 | - | 2705 |
+| 7 | gpt-6-astra-max | openai | 1325.35 | - | 7255 |
+| 8 | claude-opus-5-5-high | anthropic | 1324.1 | - | 11781 |
+| 9 | claude-fable-5-1-max | anthropic | 1314.62 | - | 6795 |
+| 10 | gemini-4-argon-high | google | 1291.13 | - | 26504 |
 
 ## agent-task-outcome-explicit
 
-publish date `2026-12-09` · 75 rows · categories: overall
+publish date `2026-12-10` · 75 rows · categories: overall
 
 | # | model | vendor | score | ±ci | votes |
 |---|---|---|---|---|---|
-| 1 | claude-fable-5-2-max | anthropic | 0.22 | 0.03 | 6344 |
-| 2 | claude-opus-5-5-max | anthropic | 0.19 | 0.03 | 5521 |
-| 3 | gemini-4-neon-xhigh | google | 0.18 | 0.02 | 8786 |
-| 4 | gemini-4-carbon-high | google | 0.18 | 0.01 | 41639 |
-| 5 | gpt-6-astra-max | openai | 0.17 | 0.03 | 7277 |
-| 6 | gemini-4-hydrogen-xhigh | google | 0.15 | 0.02 | 10735 |
-| 7 | claude-fable-5-1-max | anthropic | 0.15 | 0.04 | 8063 |
-| 8 | gemini-4-argon-high | google | 0.13 | 0.02 | 30687 |
-| 9 | claude-opus-5-5-high | anthropic | 0.13 | 0.02 | 17541 |
-| 10 | claude-sonnet-5-5-max | anthropic | 0.13 | 0.06 | 2605 |
+| 1 | claude-fable-5-2-max | anthropic | 0.22 | 0.03 | 6345 |
+| 2 | claude-opus-5-5-max | anthropic | 0.19 | 0.03 | 5530 |
+| 3 | gemini-4-neon-xhigh | google | 0.18 | 0.02 | 8784 |
+| 4 | gemini-4-carbon-high | google | 0.18 | 0.01 | 41631 |
+| 5 | gpt-6-astra-max | openai | 0.17 | 0.04 | 7282 |
+| 6 | gemini-4-hydrogen-xhigh | google | 0.15 | 0.02 | 10734 |
+| 7 | claude-fable-5-1-max | anthropic | 0.14 | 0.04 | 8066 |
+| 8 | gemini-4-argon-high | google | 0.13 | 0.02 | 30714 |
+| 9 | claude-sonnet-5-5-max | anthropic | 0.13 | 0.06 | 2607 |
+| 10 | claude-opus-5-5-high | anthropic | 0.13 | 0.02 | 17566 |
 
 ## agent-tool-efficiency
 
-publish date `2026-12-08` · 300 rows · categories: chat, code, overall, work
+publish date `2026-12-10` · 300 rows · categories: chat, code, overall, work
 
 | # | model | vendor | score | ±ci | votes |
 |---|---|---|---|---|---|
-| 1 | claude-sonnet-5-high | anthropic | 1240.61 | - | 2903 |
-| 2 | claude-opus-5-5-max | anthropic | 1237.02 | - | 3660 |
-| 3 | claude-fable-5-2-max | anthropic | 1227.53 | - | 3122 |
-| 4 | gpt-6-1-terra-max | openai | 1226.64 | - | 9369 |
-| 5 | claude-sonnet-5-5-max | anthropic | 1225.48 | - | 2219 |
-| 6 | gpt-6-1-terra-medium | openai | 1208.34 | - | 19627 |
-| 7 | claude-opus-5-5-high | anthropic | 1207.97 | - | 6327 |
-| 8 | gpt-5-6-sol-xhigh | openai | 1201.01 | - | 3538 |
-| 9 | gpt-6-sol-max | openai | 1196.87 | - | 3655 |
-| 10 | claude-fable-5-1-max | anthropic | 1194.82 | - | 1338 |
+| 1 | claude-sonnet-5-high | anthropic | 1238.99 | - | 3063 |
+| 2 | claude-opus-5-5-max | anthropic | 1237.21 | - | 3875 |
+| 3 | gpt-6-1-terra-max | openai | 1229.24 | - | 11524 |
+| 4 | claude-fable-5-2-max | anthropic | 1227.2 | - | 4322 |
+| 5 | claude-sonnet-5-5-max | anthropic | 1223.53 | - | 2318 |
+| 6 | gpt-6-1-terra-medium | openai | 1209.39 | - | 26636 |
+| 7 | claude-opus-5-5-high | anthropic | 1208.12 | - | 6514 |
+| 8 | gpt-5-6-sol-xhigh | openai | 1200.49 | - | 3707 |
+| 9 | gpt-6-sol-max | openai | 1198.4 | - | 3898 |
+| 10 | grok-4-6-xhigh | xai | 1196.92 | - | 1988 |
 
 ## agent-tool-hallucination
 
@@ -431,18 +431,18 @@ publish date `2026-11-25` · 1176 rows · categories: captioning, chinese, creat
 
 ## webdev
 
-publish date `2026-12-08` · 718 rows · categories: image_to_webdev, overall, webdev, webdev-html, webdev-react
+publish date `2026-12-10` · 722 rows · categories: image_to_webdev, overall, webdev, webdev-html, webdev-react
 
 | # | model | vendor | score | ±ci | votes |
 |---|---|---|---|---|---|
-| 1 | claude-fable-5-2-xhigh | anthropic | 1817.23 | 13.41 | 2856 |
-| 2 | claude-opus-5-5-max | anthropic | 1817.02 | 9.99 | 5914 |
-| 3 | claude-sonnet-5-5-xhigh | anthropic | 1771.99 | 8.61 | 7945 |
-| 4 | gpt-6-2-astra-max | openai | 1769.34 | 11.77 | 3447 |
-| 5 | gpt-6-astra-max | openai | 1764.41 | 7.72 | 10559 |
-| 6 | gemini-4-neon-xhigh | google | 1758.86 | 10.77 | 3933 |
-| 7 | gemini-4-carbon-high | google | 1758.06 | 10.8 | 4255 |
-| 8 | gpt-6-2-sol-max | openai | 1752.86 | 11.66 | 3481 |
-| 9 | gpt-6-1-sol-max | openai | 1747.17 | 8.59 | 7556 |
-| 10 | qwen4-max-xhigh | alibaba | 1743.92 | 14.07 | 2188 |
+| 1 | claude-opus-5-5-max | anthropic | 1817.36 | 9.77 | 6167 |
+| 2 | claude-fable-5-2-xhigh | anthropic | 1815.49 | 12.87 | 3113 |
+| 3 | gpt-6-2-astra-max | openai | 1772.24 | 11.31 | 3787 |
+| 4 | claude-sonnet-5-5-xhigh | anthropic | 1771.63 | 8.46 | 8278 |
+| 5 | gpt-6-astra-max | openai | 1764.68 | 7.61 | 10857 |
+| 6 | gemini-4-neon-xhigh | google | 1761.01 | 10.3 | 4311 |
+| 7 | gemini-4-carbon-high | google | 1758.33 | 10.38 | 4592 |
+| 8 | gpt-6-2-sol-max | openai | 1752.62 | 11.18 | 3830 |
+| 9 | gpt-6-1-sol-max | openai | 1748.28 | 8.41 | 7897 |
+| 10 | claude-fable-5-1-max | anthropic | 1742.45 | 7.19 | 11903 |
 

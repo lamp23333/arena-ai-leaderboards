@@ -1,5 +1,5 @@
 {
- "date": "2026-12-10",
+ "date": "2026-12-11",
  "boards": [
   {
    "slug": "language",
@@ -29,7 +29,7 @@
     "score",
     "ci"
    ],
-   "count": 121
+   "count": 87
   },
   {
    "slug": "image-editing",
@@ -43,7 +43,7 @@
     "score",
     "ci"
    ],
-   "count": 90
+   "count": 62
   },
   {
    "slug": "text-to-video",
@@ -113,7 +113,7 @@
     "score",
     "ci"
    ],
-   "count": 109
+   "count": 110
   },
   {
    "slug": "speech-to-speech",
@@ -141,7 +141,7 @@
     "vendor",
     "wer"
    ],
-   "count": 76
+   "count": 77
   },
   {
    "slug": "music-instrumental",

@@ -1,0 +1,716 @@
+{
+ "source": "api",
+ "fetched_at": "2026-12-11T05:56:54Z",
+ "doc": "https://artificialanalysis.ai/data-api",
+ "label": "Text to Image",
+ "score_label": "ELO",
+ "lower_is_better": false,
+ "columns": [
+  "rank",
+  "model",
+  "vendor",
+  "score",
+  "ci"
+ ],
+ "date": "2026-12-11",
+ "board": "text-to-image",
+ "count": 87,
+ "models": [
+  {
+   "model": "gpt-image-2-6-sunburst",
+   "model_display": "GPT Image 2.6 Sunburst (max)",
+   "vendor": "openai",
+   "score": 1266,
+   "ci": 13,
+   "rank": 1
+  },
+  {
+   "model": "gpt-image-2-6-flare",
+   "model_display": "GPT Image 2.6 Flare (max)",
+   "vendor": "openai",
+   "score": 1228,
+   "ci": 11,
+   "rank": 2
+  },
+  {
+   "model": "gpt-image-2-5-sunburst",
+   "model_display": "GPT Image 2.5 Sunburst (max)",
+   "vendor": "openai",
+   "score": 1227,
+   "ci": 10,
+   "rank": 3
+  },
+  {
+   "model": "gpt-image-2-5-flare",
+   "model_display": "GPT Image 2.5 Flare (max)",
+   "vendor": "openai",
+   "score": 1213,
+   "ci": 10,
+   "rank": 4
+  },
+  {
+   "model": "nano-banana-3",
+   "model_display": "Nano Banana 3",
+   "vendor": "google",
+   "score": 1212,
+   "ci": 14,
+   "rank": 5
+  },
+  {
+   "model": "mai-image-2-7",
+   "model_display": "MAI-Image-2.7",
+   "vendor": "microsoft-ai",
+   "score": 1206,
+   "ci": 12,
+   "rank": 6
+  },
+  {
+   "model": "gpt-image-2",
+   "model_display": "GPT Image 2 (high)",
+   "vendor": "openai",
+   "score": 1198,
+   "ci": 11,
+   "rank": 7
+  },
+  {
+   "model": "flux-3-1-image-fast",
+   "model_display": "FLUX 3.1 Image (Fast)",
+   "vendor": "black-forest-labs",
+   "score": 1186,
+   "ci": 12,
+   "rank": 8
+  },
+  {
+   "model": "flux-3-1-image-quality",
+   "model_display": "FLUX 3.1 Image (Quality)",
+   "vendor": "black-forest-labs",
+   "score": 1183,
+   "ci": 12,
+   "rank": 9
+  },
+  {
+   "model": "kling-image-4-0",
+   "model_display": "Kling Image 4.0",
+   "vendor": "klingai",
+   "score": 1177,
+   "ci": 12,
+   "rank": 10
+  },
+  {
+   "model": "nano-banana-2-1",
+   "model_display": "Nano Banana 2.1",
+   "vendor": "google",
+   "score": 1171,
+   "ci": 11,
+   "rank": 11
+  },
+  {
+   "model": "mai-image-2-6",
+   "model_display": "MAI-Image-2.6",
+   "vendor": "microsoft-ai",
+   "score": 1167,
+   "ci": 11,
+   "rank": 12
+  },
+  {
+   "model": "grok-imagine-image-2-0",
+   "model_display": "Grok Imagine Image 2.0",
+   "vendor": "spacexai",
+   "score": 1167,
+   "ci": 11,
+   "rank": 13
+  },
+  {
+   "model": "mai-image-2-7-flash",
+   "model_display": "MAI-Image-2.7-Flash",
+   "vendor": "microsoft-ai",
+   "score": 1161,
+   "ci": 12,
+   "rank": 14
+  },
+  {
+   "model": "canva-craft",
+   "model_display": "Canva Craft",
+   "vendor": "canva",
+   "score": 1154,
+   "ci": 12,
+   "rank": 15
+  },
+  {
+   "model": "nano-banana-2",
+   "model_display": "Nano Banana 2 (Gemini 3.1 Flash Image)",
+   "vendor": "google",
+   "score": 1145,
+   "ci": 10,
+   "rank": 16
+  },
+  {
+   "model": "seedream-5-5",
+   "model_display": "Seedream 5.5",
+   "vendor": "bytedance-seed",
+   "score": 1133,
+   "ci": 12,
+   "rank": 17
+  },
+  {
+   "model": "muse-image-1.0",
+   "model_display": "Muse Image",
+   "vendor": "meta",
+   "score": 1126,
+   "ci": 11,
+   "rank": 18
+  },
+  {
+   "model": "mai-image-2-6-flash",
+   "model_display": "MAI-Image-2.6-Flash",
+   "vendor": "microsoft-ai",
+   "score": 1122,
+   "ci": 11,
+   "rank": 19
+  },
+  {
+   "model": "mai-image-2-5",
+   "model_display": "MAI-Image-2.5",
+   "vendor": "microsoft-ai",
+   "score": 1117,
+   "ci": 10,
+   "rank": 20
+  },
+  {
+   "model": "gemini_nano-banana-pro",
+   "model_display": "Nano Banana Pro (Gemini 3 Pro Image)",
+   "vendor": "google",
+   "score": 1117,
+   "ci": 10,
+   "rank": 21
+  },
+  {
+   "model": "flux-3-image",
+   "model_display": "FLUX 3 Image",
+   "vendor": "black-forest-labs",
+   "score": 1116,
+   "ci": 11,
+   "rank": 22
+  },
+  {
+   "model": "mai-image-2-5-pro",
+   "model_display": "MAI-Image-2.5-Pro",
+   "vendor": "microsoft-ai",
+   "score": 1114,
+   "ci": 9,
+   "rank": 23
+  },
+  {
+   "model": "nano-banana-2-lite",
+   "model_display": "Nano Banana 2 Lite (Gemini 3.1 Flash Lite Image)",
+   "vendor": "google",
+   "score": 1108,
+   "ci": 10,
+   "rank": 24
+  },
+  {
+   "model": "seedream-5-0-pro",
+   "model_display": "Seedream 5.0 Pro",
+   "vendor": "bytedance-seed",
+   "score": 1102,
+   "ci": 10,
+   "rank": 25
+  },
+  {
+   "model": "ming-image-0-2-design",
+   "model_display": "Ming-Image-0.2-Design",
+   "vendor": "inclusionai",
+   "score": 1094,
+   "ci": 12,
+   "rank": 26
+  },
+  {
+   "model": "qwen-image-3-0-pro",
+   "model_display": "Qwen-Image-3.0-Pro",
+   "vendor": "alibaba",
+   "score": 1091,
+   "ci": 11,
+   "rank": 27
+  },
+  {
+   "model": "qwen-image-3-0",
+   "model_display": "Qwen-Image-3.0",
+   "vendor": "alibaba",
+   "score": 1076,
+   "ci": 11,
+   "rank": 28
+  },
+  {
+   "model": "minimax-h3-image-highspeed",
+   "model_display": "H3-Image Highspeed",
+   "vendor": "minimax",
+   "score": 1069,
+   "ci": 13,
+   "rank": 29
+  },
+  {
+   "model": "minimax-h3-image",
+   "model_display": "H3-Image",
+   "vendor": "minimax",
+   "score": 1065,
+   "ci": 13,
+   "rank": 30
+  },
+  {
+   "model": "qwen-image-2-1-pro",
+   "model_display": "Qwen-Image-2.1-Pro",
+   "vendor": "alibaba",
+   "score": 1057,
+   "ci": 11,
+   "rank": 31
+  },
+  {
+   "model": "grok-imagine-image-quality",
+   "model_display": "grok-imagine-image-quality",
+   "vendor": "spacexai",
+   "score": 1050,
+   "ci": 9,
+   "rank": 32
+  },
+  {
+   "model": "qwen-image-2-1",
+   "model_display": "Qwen-Image-2.1",
+   "vendor": "alibaba",
+   "score": 1046,
+   "ci": 11,
+   "rank": 33
+  },
+  {
+   "model": "flux-3-image-klein",
+   "model_display": "FLUX 3 Image Klein",
+   "vendor": "black-forest-labs",
+   "score": 1038,
+   "ci": 11,
+   "rank": 34
+  },
+  {
+   "model": "mai-image-2-5-flash",
+   "model_display": "MAI-Image-2.5-Flash",
+   "vendor": "microsoft-ai",
+   "score": 1036,
+   "ci": 11,
+   "rank": 35
+  },
+  {
+   "model": "fibo-2-0",
+   "model_display": "Fibo 2.0",
+   "vendor": "bria",
+   "score": 1035,
+   "ci": 11,
+   "rank": 36
+  },
+  {
+   "model": "krea-2-large",
+   "model_display": "Krea 2 Large",
+   "vendor": "krea",
+   "score": 1034,
+   "ci": 9,
+   "rank": 37
+  },
+  {
+   "model": "qwen-image-2-0-pro-alibaba-cloud-may-2026",
+   "model_display": "Qwen Image 2.0 Pro (2026-04-22)",
+   "vendor": "alibaba",
+   "score": 1031,
+   "ci": 11,
+   "rank": 38
+  },
+  {
+   "model": "seedream-4-5",
+   "model_display": "Seedream 4.5",
+   "vendor": "bytedance-seed",
+   "score": 1030,
+   "ci": 11,
+   "rank": 39
+  },
+  {
+   "model": "recraft-v4-1-utility",
+   "model_display": "Recraft V4.1 Utility",
+   "vendor": "recraft",
+   "score": 1026,
+   "ci": 10,
+   "rank": 40
+  },
+  {
+   "model": "luma-uni-1-max",
+   "model_display": "Luma UNI 1 Max",
+   "vendor": "luma-labs",
+   "score": 1026,
+   "ci": 11,
+   "rank": 41
+  },
+  {
+   "model": "qwen-image-2-1-turbo",
+   "model_display": "Qwen-Image-2.1-Turbo",
+   "vendor": "alibaba",
+   "score": 1026,
+   "ci": 11,
+   "rank": 42
+  },
+  {
+   "model": "wan_wan-2-6",
+   "model_display": "Wan 2.6 Image",
+   "vendor": "alibaba",
+   "score": 1025,
+   "ci": 11,
+   "rank": 43
+  },
+  {
+   "model": "flux_flux-2--flex",
+   "model_display": "FLUX.2 [flex]",
+   "vendor": "black-forest-labs",
+   "score": 1024,
+   "ci": 11,
+   "rank": 44
+  },
+  {
+   "model": "ideogram-v4-quality",
+   "model_display": "Ideogram 4.0 (Quality)",
+   "vendor": "ideogram",
+   "score": 1024,
+   "ci": 10,
+   "rank": 45
+  },
+  {
+   "model": "grok-imagine-image",
+   "model_display": "grok-imagine-image",
+   "vendor": "spacexai",
+   "score": 1022,
+   "ci": 11,
+   "rank": 46
+  },
+  {
+   "model": "hidream-o1-image-1-5",
+   "model_display": "HiDream-O1-Image-1.5",
+   "vendor": "hidream",
+   "score": 1021,
+   "ci": 10,
+   "rank": 47
+  },
+  {
+   "model": "recraft-v4-1-utility-pro",
+   "model_display": "Recraft V4.1 Utility Pro",
+   "vendor": "recraft",
+   "score": 1019,
+   "ci": 9,
+   "rank": 48
+  },
+  {
+   "model": "black_forest_labs_flux-2-max",
+   "model_display": "FLUX.2 [max]",
+   "vendor": "black-forest-labs",
+   "score": 1018,
+   "ci": 10,
+   "rank": 49
+  },
+  {
+   "model": "krea-2-medium-turbo",
+   "model_display": "Krea 2 Medium Turbo",
+   "vendor": "krea",
+   "score": 1018,
+   "ci": 11,
+   "rank": 50
+  },
+  {
+   "model": "seedream-5-0-lite",
+   "model_display": "Seedream 5.0 Lite",
+   "vendor": "bytedance-seed",
+   "score": 1017,
+   "ci": 11,
+   "rank": 51
+  },
+  {
+   "model": "wan_wan-2-6-text-to-image-v2",
+   "model_display": "Wan2.6 Text to Image",
+   "vendor": "alibaba",
+   "score": 1016,
+   "ci": 11,
+   "rank": 52
+  },
+  {
+   "model": "ideogram-v4-5-high",
+   "model_display": "Ideogram 4.5 (High)",
+   "vendor": "ideogram",
+   "score": 1015,
+   "ci": 13,
+   "rank": 53
+  },
+  {
+   "model": "krea-2-medium",
+   "model_display": "Krea 2 Medium",
+   "vendor": "krea",
+   "score": 1013,
+   "ci": 9,
+   "rank": 54
+  },
+  {
+   "model": "flux_flux-2--pro",
+   "model_display": "FLUX.2 [pro]",
+   "vendor": "black-forest-labs",
+   "score": 1002,
+   "ci": 10,
+   "rank": 55
+  },
+  {
+   "model": "ideogram-v4",
+   "model_display": "Ideogram 4.0",
+   "vendor": "ideogram",
+   "score": 1001,
+   "ci": 10,
+   "rank": 56
+  },
+  {
+   "model": "flux_flux-2--dev",
+   "model_display": "FLUX.2 [dev]",
+   "vendor": "black-forest-labs",
+   "score": 1000,
+   "ci": 0,
+   "rank": 57
+  },
+  {
+   "model": "ming-image-0-1-design",
+   "model_display": "Ming-Image-0.1-Design",
+   "vendor": "inclusionai",
+   "score": 1000,
+   "ci": 9,
+   "rank": 58
+  },
+  {
+   "model": "luma-uni-1",
+   "model_display": "Luma UNI 1",
+   "vendor": "luma-labs",
+   "score": 997,
+   "ci": 11,
+   "rank": 59
+  },
+  {
+   "model": "fal_flux-2-dev-turbo",
+   "model_display": "FLUX.2 [dev] Turbo",
+   "vendor": "fal",
+   "score": 996,
+   "ci": 11,
+   "rank": 60
+  },
+  {
+   "model": "cosmos3-super-text2image-agentic",
+   "model_display": "Cosmos3-Super-Text2Image (agentic)",
+   "vendor": "nvidia",
+   "score": 995,
+   "ci": 9,
+   "rank": 61
+  },
+  {
+   "model": "p-image-ideogram-very-high",
+   "model_display": "P-Image-Ideogram (Very High)",
+   "vendor": "pruna-ai",
+   "score": 993,
+   "ci": 13,
+   "rank": 62
+  },
+  {
+   "model": "p-image-ideogram-high",
+   "model_display": "P-Image-Ideogram (High)",
+   "vendor": "pruna-ai",
+   "score": 993,
+   "ci": 12,
+   "rank": 63
+  },
+  {
+   "model": "wan-2-7",
+   "model_display": "Wan 2.7",
+   "vendor": "alibaba",
+   "score": 991,
+   "ci": 11,
+   "rank": 64
+  },
+  {
+   "model": "qwen-image-2-0-alibaba-cloud-may-2026",
+   "model_display": "Qwen Image 2.0 (2026-03-03)",
+   "vendor": "alibaba",
+   "score": 988,
+   "ci": 14,
+   "rank": 65
+  },
+  {
+   "model": "google_gemini-2-5-flash",
+   "model_display": "Nano Banana (Gemini 2.5 Flash Image)",
+   "vendor": "google",
+   "score": 987,
+   "ci": 11,
+   "rank": 66
+  },
+  {
+   "model": "cosmos3-super-text2image",
+   "model_display": "Cosmos3-Super-Text2Image",
+   "vendor": "nvidia",
+   "score": 985,
+   "ci": 10,
+   "rank": 67
+  },
+  {
+   "model": "ideogram-v4-fast-quality",
+   "model_display": "Ideogram 4.0 Fast (Quality)",
+   "vendor": "fal",
+   "score": 984,
+   "ci": 11,
+   "rank": 68
+  },
+  {
+   "model": "ideogram-v4-instant",
+   "model_display": "Ideogram 4.0 Instant",
+   "vendor": "fal",
+   "score": 983,
+   "ci": 11,
+   "rank": 69
+  },
+  {
+   "model": "ideogram-4-6",
+   "model_display": "Ideogram 4.6 (High)",
+   "vendor": "ideogram",
+   "score": 982,
+   "ci": 12,
+   "rank": 70
+  },
+  {
+   "model": "wan-2-7-pro",
+   "model_display": "Wan 2.7 Pro",
+   "vendor": "alibaba",
+   "score": 982,
+   "ci": 11,
+   "rank": 71
+  },
+  {
+   "model": "fal_flux-2-dev-flash",
+   "model_display": "FLUX.2 [dev] Flash",
+   "vendor": "fal",
+   "score": 981,
+   "ci": 11,
+   "rank": 72
+  },
+  {
+   "model": "hidream-o1-image",
+   "model_display": "HiDream-O1-Image",
+   "vendor": "hidream",
+   "score": 979,
+   "ci": 10,
+   "rank": 73
+  },
+  {
+   "model": "p-image-ideogram-medium",
+   "model_display": "P-Image-Ideogram (Medium)",
+   "vendor": "pruna-ai",
+   "score": 974,
+   "ci": 12,
+   "rank": 74
+  },
+  {
+   "model": "cosmos3-super-text2image-4step",
+   "model_display": "Cosmos3-Super-Text2Image-4Step",
+   "vendor": "nvidia",
+   "score": 971,
+   "ci": 10,
+   "rank": 75
+  },
+  {
+   "model": "hunyuanimage-3-5-preview",
+   "model_display": "HunyuanImage 3.5 (Preview)",
+   "vendor": "tencent",
+   "score": 969,
+   "ci": 11,
+   "rank": 76
+  },
+  {
+   "model": "ideogram-v4-fast",
+   "model_display": "Ideogram 4.0 Fast",
+   "vendor": "fal",
+   "score": 964,
+   "ci": 11,
+   "rank": 77
+  },
+  {
+   "model": "p-image-ideogram-low",
+   "model_display": "P-Image-Ideogram (Low)",
+   "vendor": "pruna-ai",
+   "score": 963,
+   "ci": 12,
+   "rank": 78
+  },
+  {
+   "model": "recraft-v4-1-flash",
+   "model_display": "Recraft V4.1 Flash",
+   "vendor": "recraft",
+   "score": 947,
+   "ci": 11,
+   "rank": 79
+  },
+  {
+   "model": "alibaba_z-image-turbo",
+   "model_display": "Z-Image Turbo",
+   "vendor": "alibaba",
+   "score": 935,
+   "ci": 10,
+   "rank": 80
+  },
+  {
+   "model": "flux_flux-2-klein-9b",
+   "model_display": "FLUX.2 [klein] 9B",
+   "vendor": "black-forest-labs",
+   "score": 930,
+   "ci": 10,
+   "rank": 81
+  },
+  {
+   "model": "p-image-ideogram-very-low",
+   "model_display": "P-Image-Ideogram (Very Low)",
+   "vendor": "pruna-ai",
+   "score": 914,
+   "ci": 13,
+   "rank": 82
+  },
+  {
+   "model": "qwen-image",
+   "model_display": "Qwen Image",
+   "vendor": "alibaba",
+   "score": 911,
+   "ci": 15,
+   "rank": 83
+  },
+  {
+   "model": "adm-3-cloud-image",
+   "model_display": "ADM 3 Cloud (Image)",
+   "vendor": "apple",
+   "score": 910,
+   "ci": 14,
+   "rank": 84
+  },
+  {
+   "model": "flux_flux-2-klein-4b",
+   "model_display": "FLUX.2 [klein] 4B",
+   "vendor": "black-forest-labs",
+   "score": 836,
+   "ci": 12,
+   "rank": 85
+  },
+  {
+   "model": "flux-1-dev",
+   "model_display": "FLUX.1 [dev]",
+   "vendor": "black-forest-labs",
+   "score": 809,
+   "ci": 27,
+   "rank": 86
+  },
+  {
+   "model": "flux-1-schnell",
+   "model_display": "FLUX.1 [schnell]",
+   "vendor": "black-forest-labs",
+   "score": 743,
+   "ci": 18,
+   "rank": 87
+  }
+ ]
+}

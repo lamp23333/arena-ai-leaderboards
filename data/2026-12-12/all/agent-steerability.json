@@ -2,7 +2,7 @@
   "meta": {
     "leaderboard": "agent-steerability",
     "source_url": "https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset",
-    "fetched_at": "2026-12-12T14:52:09.906011+00:00",
+    "fetched_at": "2026-12-12T16:02:02.892225+00:00",
     "last_updated": "2026-12-10",
     "rows": 75,
     "categories": [

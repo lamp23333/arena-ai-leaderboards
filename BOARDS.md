@@ -1,6 +1,6 @@
 # LMArena leaderboards — auto-generated overview
 
-Source: [lmarena-ai/leaderboard-dataset](https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset) · fetched at `2026-12-13T14:58:19.354399+00:00`
+Source: [lmarena-ai/leaderboard-dataset](https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset) · fetched at `2026-12-14T14:17:58.264717+00:00`
 
 Data files: `data/<date>/<slug>.json` (overall) and `data/<date>/all/<slug>.json` (every category).
 
@@ -431,18 +431,18 @@ publish date `2026-11-25` · 1176 rows · categories: captioning, chinese, creat
 
 ## webdev
 
-publish date `2026-12-10` · 722 rows · categories: image_to_webdev, overall, webdev, webdev-html, webdev-react
+publish date `2026-12-13` · 729 rows · categories: image_to_webdev, overall, webdev, webdev-html, webdev-react
 
 | # | model | vendor | score | ±ci | votes |
 |---|---|---|---|---|---|
-| 1 | claude-opus-5-5-max | anthropic | 1817.36 | 9.77 | 6167 |
-| 2 | claude-fable-5-2-xhigh | anthropic | 1815.49 | 12.87 | 3113 |
-| 3 | gpt-6-2-astra-max | openai | 1772.24 | 11.31 | 3787 |
-| 4 | claude-sonnet-5-5-xhigh | anthropic | 1771.63 | 8.46 | 8278 |
-| 5 | gpt-6-astra-max | openai | 1764.68 | 7.61 | 10857 |
-| 6 | gemini-4-neon-xhigh | google | 1761.01 | 10.3 | 4311 |
-| 7 | gemini-4-carbon-high | google | 1758.33 | 10.38 | 4592 |
-| 8 | gpt-6-2-sol-max | openai | 1752.62 | 11.18 | 3830 |
-| 9 | gpt-6-1-sol-max | openai | 1748.28 | 8.41 | 7897 |
-| 10 | claude-fable-5-1-max | anthropic | 1742.45 | 7.19 | 11903 |
+| 1 | gpt-6-3-astra-max | openai | 1951.28 | 21.81 | 1576 |
+| 2 | claude-opus-5-5-max | anthropic | 1817.67 | 9.69 | 6292 |
+| 3 | claude-fable-5-2-xhigh | anthropic | 1816.7 | 12.61 | 3259 |
+| 4 | gpt-6-2-astra-max | openai | 1774.0 | 11.04 | 4001 |
+| 5 | claude-sonnet-5-5-xhigh | anthropic | 1770.99 | 8.38 | 8432 |
+| 6 | gpt-6-astra-max | openai | 1765.23 | 7.56 | 10981 |
+| 7 | gemini-4-carbon-high | google | 1759.15 | 10.28 | 4719 |
+| 8 | gemini-4-neon-xhigh | google | 1757.01 | 9.96 | 4572 |
+| 9 | gpt-6-2-sol-max | openai | 1753.91 | 10.99 | 4016 |
+| 10 | gpt-6-1-sol-max | openai | 1749.1 | 8.35 | 8041 |
 

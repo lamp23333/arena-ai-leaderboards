@@ -1,6 +1,6 @@
 {
  "source": "api",
- "fetched_at": "2026-12-14T14:17:55Z",
+ "fetched_at": "2026-12-14T17:38:30Z",
  "doc": "https://artificialanalysis.ai/data-api",
  "label": "Speech to Speech",
  "score_label": "BBA",
@@ -15,7 +15,7 @@
  ],
  "date": "2026-12-14",
  "board": "speech-to-speech",
- "count": 44,
+ "count": 45,
  "models": [
   {
    "model": "ming-3-0-audio-flash",
@@ -38,6 +38,16 @@
    "rank": 2
   },
   {
+   "model": "fish-audio-realtime-1-mini",
+   "model_display": "Realtime1-Mini",
+   "vendor": "fish-audio",
+   "score": 0.997,
+   "bba": 0.997,
+   "fdb": null,
+   "tau": 0.807,
+   "rank": 3
+  },
+  {
    "model": "phonic-1-1-high",
    "model_display": "Phonic 1.1 (High)",
    "vendor": "phonic",
@@ -45,7 +55,7 @@
    "bba": 0.995,
    "fdb": null,
    "tau": 0.871,
-   "rank": 3
+   "rank": 4
   },
   {
    "model": "qwen-audio-3-0-realtime-plus",
@@ -55,7 +65,7 @@
    "bba": 0.992,
    "fdb": 0.984,
    "tau": 0.598,
-   "rank": 4
+   "rank": 5
   },
   {
    "model": "phonic-1-high",
@@ -65,7 +75,7 @@
    "bba": 0.989,
    "fdb": null,
    "tau": 0.856,
-   "rank": 5
+   "rank": 6
   },
   {
    "model": "eleven-realtime-v1-max",
@@ -75,7 +85,7 @@
    "bba": 0.988,
    "fdb": 0.941,
    "tau": 0.578,
-   "rank": 6
+   "rank": 7
   },
   {
    "model": "qwen-3-5-omni-plus-realtime",
@@ -85,7 +95,7 @@
    "bba": 0.987,
    "fdb": null,
    "tau": null,
-   "rank": 7
+   "rank": 8
   },
   {
    "model": "grok-voice-3-0",
@@ -95,7 +105,7 @@
    "bba": 0.985,
    "fdb": 0.97,
    "tau": 0.669,
-   "rank": 8
+   "rank": 9
   },
   {
    "model": "keen-chatter-high",
@@ -105,7 +115,7 @@
    "bba": 0.979,
    "fdb": 0.956,
    "tau": 0.793,
-   "rank": 9
+   "rank": 10
   },
   {
    "model": "step-audio-r1-async",
@@ -115,7 +125,7 @@
    "bba": 0.976,
    "fdb": null,
    "tau": null,
-   "rank": 10
+   "rank": 11
   },
   {
    "model": "sov-omni-1-mini",
@@ -125,7 +135,7 @@
    "bba": 0.97,
    "fdb": null,
    "tau": 0.449,
-   "rank": 11
+   "rank": 12
   },
   {
    "model": "gemini-3-1-flash-audio-preview-mar-2026-high",
@@ -135,7 +145,7 @@
    "bba": 0.966,
    "fdb": null,
    "tau": 0.318,
-   "rank": 12
+   "rank": 13
   },
   {
    "model": "gpt-realtime-2-high",
@@ -145,7 +155,7 @@
    "bba": 0.966,
    "fdb": 0.953,
    "tau": 0.34,
-   "rank": 13
+   "rank": 14
   },
   {
    "model": "qwen-audio-3-0-realtime-flash",
@@ -155,7 +165,7 @@
    "bba": 0.961,
    "fdb": 0.969,
    "tau": 0.28,
-   "rank": 14
+   "rank": 15
   },
   {
    "model": "gpt-realtime-2-1-high",
@@ -165,7 +175,7 @@
    "bba": 0.958,
    "fdb": 0.957,
    "tau": 0.358,
-   "rank": 15
+   "rank": 16
   },
   {
    "model": "gpt-realtime-2-medium",
@@ -175,7 +185,7 @@
    "bba": 0.933,
    "fdb": 0.952,
    "tau": 0.374,
-   "rank": 16
+   "rank": 17
   },
   {
    "model": "walkie-talkie",
@@ -185,7 +195,7 @@
    "bba": 0.917,
    "fdb": 0.961,
    "tau": 0.356,
-   "rank": 17
+   "rank": 18
   },
   {
    "model": "gemini-2-5-flash-native-audio-dialog-thinking",
@@ -195,7 +205,7 @@
    "bba": 0.907,
    "fdb": null,
    "tau": null,
-   "rank": 18
+   "rank": 19
   },
   {
    "model": "gpt-live-1-diamond-alpha-astra-medium",
@@ -205,7 +215,7 @@
    "bba": 0.901,
    "fdb": 0.949,
    "tau": 0.804,
-   "rank": 19
+   "rank": 20
   },
   {
    "model": "gpt-live-1-diamond-alpha-sol-low",
@@ -215,7 +225,7 @@
    "bba": 0.89,
    "fdb": 0.973,
    "tau": 0.747,
-   "rank": 20
+   "rank": 21
   },
   {
    "model": "nova-sonic-2-0",
@@ -225,7 +235,7 @@
    "bba": 0.881,
    "fdb": null,
    "tau": null,
-   "rank": 21
+   "rank": 22
   },
   {
    "model": "gpt-realtime-2-1-minimal",
@@ -235,7 +245,7 @@
    "bba": 0.868,
    "fdb": 0.927,
    "tau": 0.291,
-   "rank": 22
+   "rank": 23
   },
   {
    "model": "deepslate-opal",
@@ -245,7 +255,7 @@
    "bba": 0.85,
    "fdb": 0.857,
    "tau": 0.175,
-   "rank": 23
+   "rank": 24
   },
   {
    "model": "gpt-realtime-aug-25",
@@ -255,7 +265,7 @@
    "bba": 0.833,
    "fdb": 0.939,
    "tau": 0.284,
-   "rank": 24
+   "rank": 25
   },
   {
    "model": "gpt-realtime-1-5",
@@ -265,7 +275,7 @@
    "bba": 0.814,
    "fdb": 0.957,
    "tau": 0.3,
-   "rank": 25
+   "rank": 26
   },
   {
    "model": "eleven-realtime-v1-mini",
@@ -275,7 +285,7 @@
    "bba": 0.759,
    "fdb": 0.958,
    "tau": 0.538,
-   "rank": 26
+   "rank": 27
   },
   {
    "model": "gpt-realtime-2-1-mini-high",
@@ -285,7 +295,7 @@
    "bba": 0.747,
    "fdb": 0.917,
    "tau": 0.294,
-   "rank": 27
+   "rank": 28
   },
   {
    "model": "gpt-realtime-2-minimal",
@@ -295,7 +305,7 @@
    "bba": 0.718,
    "fdb": 0.961,
    "tau": 0.296,
-   "rank": 28
+   "rank": 29
   },
   {
    "model": "gemini-3-1-flash-audio-preview-mar-2026-minimal",
@@ -305,7 +315,7 @@
    "bba": 0.713,
    "fdb": null,
    "tau": 0.227,
-   "rank": 29
+   "rank": 30
   },
   {
    "model": "gpt-4o-mini-realtime-dec-2024",
@@ -315,7 +325,7 @@
    "bba": 0.689,
    "fdb": null,
    "tau": null,
-   "rank": 30
+   "rank": 31
   },
   {
    "model": "gemini-2-5-flash-native-audio-dialog",
@@ -325,7 +335,7 @@
    "bba": 0.686,
    "fdb": null,
    "tau": null,
-   "rank": 31
+   "rank": 32
   },
   {
    "model": "higgs-realtime",
@@ -335,7 +345,7 @@
    "bba": 0.686,
    "fdb": 0.928,
    "tau": 0.186,
-   "rank": 32
+   "rank": 33
   },
   {
    "model": "gpt-realtime-mini-oct-25",
@@ -345,7 +355,7 @@
    "bba": 0.636,
    "fdb": 0.957,
    "tau": 0.209,
-   "rank": 33
+   "rank": 34
   },
   {
    "model": "gpt-realtime-2-1-mini-minimal",
@@ -355,7 +365,7 @@
    "bba": 0.627,
    "fdb": 0.918,
    "tau": 0.238,
-   "rank": 34
+   "rank": 35
   },
   {
    "model": "qwen-3-5-omni-flash-realtime",
@@ -365,7 +375,7 @@
    "bba": 0.59,
    "fdb": null,
    "tau": null,
-   "rank": 35
+   "rank": 36
   },
   {
    "model": "qwen3-omni-30b-a3b-instruct",
@@ -375,7 +385,7 @@
    "bba": 0.587,
    "fdb": 0.727,
    "tau": null,
-   "rank": 36
+   "rank": 37
   },
   {
    "model": "raon-speechchat",
@@ -385,7 +395,7 @@
    "bba": 0.575,
    "fdb": 0.862,
    "tau": null,
-   "rank": 37
+   "rank": 38
   },
   {
    "model": "qwen3-omni-30b-a3b-instruct-realtime",
@@ -395,7 +405,7 @@
    "bba": 0.568,
    "fdb": null,
    "tau": null,
-   "rank": 38
+   "rank": 39
   },
   {
    "model": "4o-audio-chatcompletions",
@@ -405,7 +415,7 @@
    "bba": 0.543,
    "fdb": null,
    "tau": null,
-   "rank": 39
+   "rank": 40
   },
   {
    "model": "freeze-omni",
@@ -415,7 +425,7 @@
    "bba": 0.334,
    "fdb": 0.587,
    "tau": null,
-   "rank": 40
+   "rank": 41
   },
   {
    "model": "nemotron-voicechat",
@@ -425,7 +435,7 @@
    "bba": 0.27,
    "fdb": 0.529,
    "tau": null,
-   "rank": 41
+   "rank": 42
   },
   {
    "model": "personaplex-7b-v1",
@@ -435,7 +445,7 @@
    "bba": 0.191,
    "fdb": 0.91,
    "tau": null,
-   "rank": 42
+   "rank": 43
   },
   {
    "model": "flm-audio",
@@ -445,7 +455,7 @@
    "bba": 0.16,
    "fdb": 0.62,
    "tau": null,
-   "rank": 43
+   "rank": 44
   },
   {
    "model": "moshi",
@@ -455,7 +465,7 @@
    "bba": 0.044,
    "fdb": 0.61,
    "tau": null,
-   "rank": 44
+   "rank": 45
   }
  ]
 }

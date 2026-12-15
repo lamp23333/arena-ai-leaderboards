@@ -1,5 +1,5 @@
 {
- "date": "2026-12-14",
+ "date": "2026-12-15",
  "boards": [
   {
    "slug": "language",
@@ -15,7 +15,7 @@
     "price_out",
     "speed"
    ],
-   "count": 187
+   "count": 188
   },
   {
    "slug": "text-to-image",
@@ -71,7 +71,7 @@
     "score",
     "ci"
    ],
-   "count": 42
+   "count": 43
   },
   {
    "slug": "image-to-video",
@@ -85,7 +85,7 @@
     "score",
     "ci"
    ],
-   "count": 48
+   "count": 49
   },
   {
    "slug": "image-to-video-audio",
@@ -99,7 +99,7 @@
     "score",
     "ci"
    ],
-   "count": 43
+   "count": 45
   },
   {
    "slug": "text-to-speech",

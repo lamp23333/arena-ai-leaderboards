@@ -1,5 +1,5 @@
 {
- "date": "2026-12-16",
+ "date": "2026-12-17",
  "boards": [
   {
    "slug": "language",
@@ -29,7 +29,7 @@
     "score",
     "ci"
    ],
-   "count": 87
+   "count": 86
   },
   {
    "slug": "image-editing",
@@ -43,7 +43,7 @@
     "score",
     "ci"
    ],
-   "count": 62
+   "count": 61
   },
   {
    "slug": "text-to-video",
@@ -57,7 +57,7 @@
     "score",
     "ci"
    ],
-   "count": 46
+   "count": 47
   },
   {
    "slug": "text-to-video-audio",
@@ -71,7 +71,7 @@
     "score",
     "ci"
    ],
-   "count": 43
+   "count": 44
   },
   {
    "slug": "image-to-video",
@@ -85,7 +85,7 @@
     "score",
     "ci"
    ],
-   "count": 49
+   "count": 50
   },
   {
    "slug": "image-to-video-audio",
@@ -99,7 +99,7 @@
     "score",
     "ci"
    ],
-   "count": 45
+   "count": 46
   },
   {
    "slug": "text-to-speech",
@@ -128,7 +128,7 @@
     "fdb",
     "tau"
    ],
-   "count": 45
+   "count": 47
   },
   {
    "slug": "speech-to-text",

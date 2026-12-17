@@ -141,7 +141,7 @@
     "vendor",
     "wer"
    ],
-   "count": 77
+   "count": 68
   },
   {
    "slug": "music-instrumental",
@@ -155,7 +155,7 @@
     "score",
     "ci"
    ],
-   "count": 19
+   "count": 20
   },
   {
    "slug": "music-with-vocals",
@@ -169,7 +169,7 @@
     "score",
     "ci"
    ],
-   "count": 15
+   "count": 16
   }
  ]
 }

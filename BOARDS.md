@@ -1,6 +1,6 @@
 # LMArena leaderboards — auto-generated overview
 
-Source: [lmarena-ai/leaderboard-dataset](https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset) · fetched at `2026-12-17T00:11:59.982035+00:00`
+Source: [lmarena-ai/leaderboard-dataset](https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset) · fetched at `2026-12-17T07:43:06.899169+00:00`
 
 Data files: `data/<date>/<slug>.json` (overall) and `data/<date>/all/<slug>.json` (every category).
 
@@ -210,37 +210,37 @@ publish date `2026-11-30` · 48 rows · categories: overall
 
 ## image-edit
 
-publish date `2026-12-08` · 168 rows · categories: agentic, multi_image_edit, multi_image_edit_agentic, overall
+publish date `2026-12-16` · 174 rows · categories: agentic, multi_image_edit, multi_image_edit_agentic, overall
 
 | # | model | vendor | score | ±ci | votes |
 |---|---|---|---|---|---|
-| 1 | gpt-image-2-5-sunburst | openai | 1518.41 | 3.95 | 193821 |
-| 2 | gpt-image-2-5-flare | openai | 1485.3 | 3.78 | 190947 |
-| 3 | gpt-image-2-6-sunburst-medium | openai | 1481.01 | 5.14 | 72344 |
-| 4 | gemini-nano-banana-3 | google | 1480.44 | 10.49 | 3471 |
-| 5 | mai-image-2-7 | microsoft-ai | 1473.61 | 6.2 | 29775 |
-| 6 | gpt-image-2-medium | openai | 1460.8 | 2.77 | 415723 |
-| 7 | gpt-image-2-6-flare-medium | openai | 1458.41 | 5.02 | 71728 |
-| 8 | grok-imagine-image-2-0 | xai | 1438.1 | 5.77 | 33785 |
-| 9 | mai-image-2-6 | microsoft-ai | 1427.17 | 4.71 | 82527 |
-| 10 | grok-imagine-image-2-0-20260801 | xai | 1419.14 | 3.6 | 200899 |
+| 1 | gpt-image-2-5-sunburst | openai | 1518.41 | 4.01 | 211894 |
+| 2 | gpt-image-2-5-flare | openai | 1485.3 | 3.85 | 208900 |
+| 3 | gpt-image-2-6-sunburst-medium | openai | 1480.19 | 5.2 | 90496 |
+| 4 | mai-image-2-7 | microsoft-ai | 1475.22 | 6.19 | 37877 |
+| 5 | gemini-nano-banana-3 | google | 1470.55 | 7.43 | 23013 |
+| 6 | gpt-image-2-medium | openai | 1460.24 | 2.81 | 426604 |
+| 7 | muse-image-2 | meta | 1459.06 | 7.03 | 10485 |
+| 8 | gpt-image-2-6-flare-medium | openai | 1454.78 | 5.14 | 89526 |
+| 9 | grok-imagine-image-2-0 | xai | 1438.43 | 5.78 | 33755 |
+| 10 | mai-image-2-6 | microsoft-ai | 1427.25 | 4.71 | 82419 |
 
 ## image-to-video
 
-publish date `2026-11-30` · 51 rows · categories: overall
+publish date `2026-12-16` · 52 rows · categories: overall
 
 | # | model | vendor | score | ±ci | votes |
 |---|---|---|---|---|---|
-| 1 | gemini-omni-1-2-flash | google | 1510.33 | 6.32 | 69629 |
-| 2 | kling-4-0-20261103 | kling | 1497.85 | 19.81 | 1380 |
-| 3 | minimax-h3 | minimax | 1495.43 | 5.29 | 152480 |
-| 4 | dreamina-seedance-2-5-720p | bytedance | 1495.14 | 7.0 | 53624 |
-| 5 | gemini-omni-1-1-flash | google | 1487.7 | 11.05 | 3721 |
-| 6 | wan-3-0 | alibaba | 1482.74 | 10.8 | 3440 |
-| 7 | dreamina-seedance-2-0-720p | bytedance | 1478.88 | 6.72 | 158884 |
-| 8 | skyreels-v4 | skyreel | 1477.48 | 15.71 | 1539 |
-| 9 | gemini-omni-flash | google | 1466.13 | 5.41 | 158868 |
-| 10 | hidream-o1-video-1-0 | hidream | 1456.65 | 9.31 | 29590 |
+| 1 | muse-video-2 | meta | 1580.35 | 17.8 | 2245 |
+| 2 | gemini-omni-1-2-flash | google | 1507.66 | 9.01 | 129827 |
+| 3 | kling-4-0-20261103 | kling | 1496.57 | 19.31 | 1376 |
+| 4 | minimax-h3 | minimax | 1493.39 | 8.05 | 177479 |
+| 5 | dreamina-seedance-2-5-720p | bytedance | 1489.05 | 10.85 | 61728 |
+| 6 | gemini-omni-1-1-flash | google | 1488.34 | 11.05 | 3713 |
+| 7 | wan-3-0 | alibaba | 1482.61 | 10.82 | 3434 |
+| 8 | dreamina-seedance-2-0-720p | bytedance | 1482.31 | 7.59 | 163694 |
+| 9 | skyreels-v4 | skyreel | 1477.46 | 15.74 | 1539 |
+| 10 | gemini-omni-flash | google | 1468.87 | 7.35 | 176638 |
 
 ## search
 
@@ -346,54 +346,54 @@ publish date `2026-12-15` · 11389 rows · categories: chinese, coding, creative
 
 ## text-to-image
 
-publish date `2026-12-08` · 770 rows · categories: 3d_modeling, agentic, art, cartoon, chinese, commercial_design, english, overall, photorealistic, portraits, russian, text_rendering
+publish date `2026-12-16` · 779 rows · categories: 3d_modeling, agentic, art, cartoon, chinese, commercial_design, english, overall, photorealistic, portraits, russian, text_rendering
 
 | # | model | vendor | score | ±ci | votes |
 |---|---|---|---|---|---|
-| 1 | gpt-image-2-5-sunburst | openai | 1428.95 | 4.36 | 92974 |
-| 2 | gpt-image-2-6-sunburst-medium | openai | 1415.49 | 6.39 | 23370 |
-| 3 | gpt-image-2-5-flare | openai | 1398.8 | 4.29 | 91690 |
-| 4 | gpt-image-2-medium | openai | 1380.78 | 3.55 | 122180 |
-| 5 | mai-image-2-7 | microsoft-ai | 1377.01 | 9.92 | 4680 |
-| 6 | gpt-image-2-6-flare-medium | openai | 1374.8 | 6.28 | 23187 |
-| 7 | gemini-nano-banana-3 | google | 1355.55 | 13.29 | 2341 |
-| 8 | mai-image-2-6 | microsoft-ai | 1328.73 | 4.92 | 43505 |
-| 9 | grok-imagine-image-2-0 | xai | 1317.33 | 7.46 | 9894 |
-| 10 | gemini-nano-banana-2-1 | google | 1304.95 | 4.48 | 66384 |
+| 1 | gpt-image-2-5-sunburst | openai | 1428.46 | 4.23 | 106442 |
+| 2 | gpt-image-2-6-sunburst-medium | openai | 1415.38 | 6.45 | 27810 |
+| 3 | gpt-image-2-5-flare | openai | 1399.23 | 4.14 | 105176 |
+| 4 | gpt-image-2-medium | openai | 1380.28 | 3.54 | 124549 |
+| 5 | mai-image-2-7 | microsoft-ai | 1377.54 | 9.22 | 6846 |
+| 6 | gpt-image-2-6-flare-medium | openai | 1375.79 | 6.31 | 27625 |
+| 7 | muse-image-2 | meta | 1367.51 | 8.45 | 7059 |
+| 8 | gemini-nano-banana-3 | google | 1340.87 | 9.49 | 9072 |
+| 9 | mai-image-2-6 | microsoft-ai | 1328.73 | 4.92 | 43415 |
+| 10 | grok-imagine-image-2-0 | xai | 1317.76 | 7.47 | 9871 |
 
 ## text-to-video
 
-publish date `2026-11-30` · 51 rows · categories: overall
+publish date `2026-12-16` · 52 rows · categories: overall
 
 | # | model | vendor | score | ±ci | votes |
 |---|---|---|---|---|---|
-| 1 | gemini-omni-1-2-flash | google | 1540.65 | 8.37 | 32626 |
-| 2 | gemini-omni-1-1-flash | google | 1513.59 | 15.34 | 1786 |
-| 3 | gemini-omni-flash | google | 1510.82 | 7.98 | 57873 |
-| 4 | kling-4-0-20261103 | kling | 1505.43 | 16.33 | 1366 |
-| 5 | grok-imagine-video-1-5 | xai | 1487.38 | 18.56 | 1248 |
-| 6 | dreamina-seedance-2-5-720p | bytedance | 1487.01 | 7.5 | 35571 |
-| 7 | dreamina-seedance-2-0-720p | bytedance | 1479.8 | 7.39 | 81098 |
-| 8 | wan-3-0 | alibaba | 1476.36 | 11.54 | 3057 |
-| 9 | muse-video | meta | 1458.3 | 14.63 | 2223 |
-| 10 | skyreels-v4 | skyreel | 1457.77 | 18.34 | 1055 |
+| 1 | muse-video-2 | meta | 1594.82 | 31.78 | 1285 |
+| 2 | gemini-omni-1-2-flash | google | 1539.42 | 8.94 | 57301 |
+| 3 | gemini-omni-1-1-flash | google | 1513.28 | 15.34 | 1787 |
+| 4 | gemini-omni-flash | google | 1511.34 | 8.06 | 66087 |
+| 5 | kling-4-0-20261103 | kling | 1507.18 | 16.44 | 1353 |
+| 6 | grok-imagine-video-1-5 | xai | 1487.53 | 18.46 | 1249 |
+| 7 | dreamina-seedance-2-5-720p | bytedance | 1485.74 | 8.34 | 43039 |
+| 8 | dreamina-seedance-2-0-720p | bytedance | 1479.61 | 7.32 | 85381 |
+| 9 | wan-3-0 | alibaba | 1476.33 | 11.55 | 3055 |
+| 10 | skyreels-v4 | skyreel | 1457.71 | 18.34 | 1057 |
 
 ## video-edit
 
-publish date `2026-11-10` · 12 rows · categories: overall
+publish date `2026-12-16` · 13 rows · categories: overall
 
 | # | model | vendor | score | ±ci | votes |
 |---|---|---|---|---|---|
-| 1 | wan-3-0 | alibaba | 1423.68 | 13.81 | 2062 |
-| 2 | dreamina-seedance-2-5-720p | bytedance | 1418.78 | 12.06 | 5227 |
-| 3 | gemini-omni-1-2-flash | google | 1395.64 | 16.45 | 1167 |
-| 4 | gemini-omni-flash | google | 1380.47 | 11.55 | 5052 |
-| 5 | minimax-h3 | minimax | 1378.41 | 9.51 | 8385 |
-| 6 | dreamina-seedance-2-0-720p | bytedance | 1368.04 | 10.72 | 7388 |
-| 7 | skyreels-v4 | skyreel | 1363.52 | 21.0 | 697 |
-| 8 | happyhorse-1-0 | aorizon | 1305.69 | 13.46 | 3253 |
-| 9 | kling-o3-pro | kling | 1265.68 | 8.36 | 14611 |
-| 10 | grok-imagine-video | xai | 1249.84 | 9.12 | 18726 |
+| 1 | muse-video-2 | meta | 1450.87 | 21.48 | 842 |
+| 2 | wan-3-0 | alibaba | 1424.36 | 13.89 | 2057 |
+| 3 | dreamina-seedance-2-5-720p | bytedance | 1412.94 | 11.11 | 8154 |
+| 4 | gemini-omni-1-2-flash | google | 1390.68 | 11.89 | 4946 |
+| 5 | minimax-h3 | minimax | 1389.95 | 9.24 | 13158 |
+| 6 | gemini-omni-flash | google | 1383.75 | 11.27 | 7372 |
+| 7 | skyreels-v4 | skyreel | 1363.05 | 21.1 | 698 |
+| 8 | dreamina-seedance-2-0-720p | bytedance | 1362.92 | 10.48 | 9338 |
+| 9 | happyhorse-1-0 | aorizon | 1305.29 | 13.53 | 3253 |
+| 10 | kling-o3-pro | kling | 1269.37 | 7.81 | 19044 |
 
 ## vision
 

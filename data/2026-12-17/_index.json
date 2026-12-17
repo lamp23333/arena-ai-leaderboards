@@ -1,6 +1,6 @@
 {
   "date": "2026-12-17",
-  "fetched_at": "2026-12-17T00:11:59.982035+00:00",
+  "fetched_at": "2026-12-17T07:43:06.899169+00:00",
   "leaderboards": {
     "agent": {
       "model_count": 77,
@@ -120,10 +120,10 @@
       ]
     },
     "image-edit": {
-      "model_count": 66,
-      "rows": 168,
+      "model_count": 67,
+      "rows": 174,
       "categories": 4,
-      "publish_date": "2026-12-08",
+      "publish_date": "2026-12-16",
       "category_list": [
         "agentic",
         "multi_image_edit",
@@ -132,10 +132,10 @@
       ]
     },
     "image-to-video": {
-      "model_count": 51,
-      "rows": 51,
+      "model_count": 52,
+      "rows": 52,
       "categories": 1,
-      "publish_date": "2026-11-30",
+      "publish_date": "2026-12-16",
       "category_list": [
         "overall"
       ]
@@ -279,10 +279,10 @@
       ]
     },
     "text-to-image": {
-      "model_count": 89,
-      "rows": 770,
+      "model_count": 90,
+      "rows": 779,
       "categories": 12,
-      "publish_date": "2026-12-08",
+      "publish_date": "2026-12-16",
       "category_list": [
         "3d_modeling",
         "agentic",
@@ -299,19 +299,19 @@
       ]
     },
     "text-to-video": {
-      "model_count": 51,
-      "rows": 51,
+      "model_count": 52,
+      "rows": 52,
       "categories": 1,
-      "publish_date": "2026-11-30",
+      "publish_date": "2026-12-16",
       "category_list": [
         "overall"
       ]
     },
     "video-edit": {
-      "model_count": 12,
-      "rows": 12,
+      "model_count": 13,
+      "rows": 13,
       "categories": 1,
-      "publish_date": "2026-11-10",
+      "publish_date": "2026-12-16",
       "category_list": [
         "overall"
       ]

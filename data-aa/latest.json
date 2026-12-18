@@ -1,5 +1,5 @@
 {
- "date": "2026-12-17",
+ "date": "2026-12-18",
  "boards": [
   {
    "slug": "language",
@@ -15,7 +15,7 @@
     "price_out",
     "speed"
    ],
-   "count": 189
+   "count": 191
   },
   {
    "slug": "text-to-image",
@@ -128,7 +128,7 @@
     "fdb",
     "tau"
    ],
-   "count": 47
+   "count": 50
   },
   {
    "slug": "speech-to-text",

@@ -1,12 +1,12 @@
 {
   "date": "2026-12-18",
-  "fetched_at": "2026-12-18T00:41:27.528705+00:00",
+  "fetched_at": "2026-12-18T07:07:15.221955+00:00",
   "leaderboards": {
     "agent": {
-      "model_count": 77,
-      "rows": 77,
+      "model_count": 75,
+      "rows": 75,
       "categories": 1,
-      "publish_date": "2026-12-15",
+      "publish_date": "2026-12-17",
       "category_list": [
         "overall"
       ]
@@ -30,10 +30,10 @@
       ]
     },
     "agent-capability": {
-      "model_count": 77,
-      "rows": 308,
+      "model_count": 75,
+      "rows": 294,
       "categories": 4,
-      "publish_date": "2026-12-15",
+      "publish_date": "2026-12-17",
       "category_list": [
         "chat",
         "code",
@@ -42,28 +42,28 @@
       ]
     },
     "agent-praise-complaint": {
-      "model_count": 77,
-      "rows": 77,
+      "model_count": 79,
+      "rows": 79,
       "categories": 1,
-      "publish_date": "2026-12-15",
+      "publish_date": "2026-12-17",
       "category_list": [
         "overall"
       ]
     },
     "agent-steerability": {
-      "model_count": 77,
-      "rows": 77,
+      "model_count": 79,
+      "rows": 79,
       "categories": 1,
-      "publish_date": "2026-12-15",
+      "publish_date": "2026-12-17",
       "category_list": [
         "overall"
       ]
     },
     "agent-task-outcome": {
-      "model_count": 77,
-      "rows": 308,
+      "model_count": 79,
+      "rows": 316,
       "categories": 4,
-      "publish_date": "2026-12-15",
+      "publish_date": "2026-12-17",
       "category_list": [
         "chat",
         "code",
@@ -72,19 +72,19 @@
       ]
     },
     "agent-task-outcome-explicit": {
-      "model_count": 77,
-      "rows": 77,
+      "model_count": 79,
+      "rows": 79,
       "categories": 1,
-      "publish_date": "2026-12-15",
+      "publish_date": "2026-12-17",
       "category_list": [
         "overall"
       ]
     },
     "agent-tool-efficiency": {
-      "model_count": 77,
-      "rows": 308,
+      "model_count": 75,
+      "rows": 290,
       "categories": 4,
-      "publish_date": "2026-12-15",
+      "publish_date": "2026-12-17",
       "category_list": [
         "chat",
         "code",

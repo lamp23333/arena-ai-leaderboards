@@ -15,7 +15,7 @@
     "price_out",
     "speed"
    ],
-   "count": 191
+   "count": 192
   },
   {
    "slug": "text-to-image",
@@ -113,7 +113,7 @@
     "score",
     "ci"
    ],
-   "count": 110
+   "count": 111
   },
   {
    "slug": "speech-to-speech",
@@ -155,7 +155,7 @@
     "score",
     "ci"
    ],
-   "count": 20
+   "count": 19
   },
   {
    "slug": "music-with-vocals",
@@ -169,7 +169,7 @@
     "score",
     "ci"
    ],
-   "count": 16
+   "count": 15
   }
  ]
 }

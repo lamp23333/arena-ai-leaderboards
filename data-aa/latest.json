@@ -1,5 +1,5 @@
 {
- "date": "2026-12-18",
+ "date": "2026-12-19",
  "boards": [
   {
    "slug": "language",
@@ -15,7 +15,7 @@
     "price_out",
     "speed"
    ],
-   "count": 192
+   "count": 96
   },
   {
    "slug": "text-to-image",
@@ -128,7 +128,7 @@
     "fdb",
     "tau"
    ],
-   "count": 50
+   "count": 51
   },
   {
    "slug": "speech-to-text",
@@ -155,7 +155,7 @@
     "score",
     "ci"
    ],
-   "count": 19
+   "count": 20
   },
   {
    "slug": "music-with-vocals",
@@ -169,7 +169,7 @@
     "score",
     "ci"
    ],
-   "count": 15
+   "count": 16
   }
  ]
 }

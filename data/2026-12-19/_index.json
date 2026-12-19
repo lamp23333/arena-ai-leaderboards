@@ -1,6 +1,6 @@
 {
   "date": "2026-12-19",
-  "fetched_at": "2026-12-19T05:20:55.984794+00:00",
+  "fetched_at": "2026-12-19T06:53:42.925989+00:00",
   "leaderboards": {
     "agent": {
       "model_count": 75,
@@ -72,10 +72,10 @@
       ]
     },
     "agent-task-outcome-explicit": {
-      "model_count": 79,
-      "rows": 79,
+      "model_count": 82,
+      "rows": 82,
       "categories": 1,
-      "publish_date": "2026-12-17",
+      "publish_date": "2026-12-18",
       "category_list": [
         "overall"
       ]

@@ -1,6 +1,6 @@
 # LMArena leaderboards — auto-generated overview
 
-Source: [lmarena-ai/leaderboard-dataset](https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset) · fetched at `2026-12-19T05:20:55.984794+00:00`
+Source: [lmarena-ai/leaderboard-dataset](https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset) · fetched at `2026-12-19T06:53:42.925989+00:00`
 
 Data files: `data/<date>/<slug>.json` (overall) and `data/<date>/all/<slug>.json` (every category).
 
@@ -125,20 +125,20 @@ publish date `2026-12-17` · 316 rows · categories: chat, code, overall, work
 
 ## agent-task-outcome-explicit
 
-publish date `2026-12-17` · 79 rows · categories: overall
+publish date `2026-12-18` · 82 rows · categories: overall
 
 | # | model | vendor | score | ±ci | votes |
 |---|---|---|---|---|---|
-| 1 | gpt-6-3-astra-max | openai | 0.23 | 0.03 | 3477 |
-| 2 | claude-fable-5-2-max | anthropic | 0.22 | 0.02 | 6270 |
-| 3 | gemini-4-neon-xhigh | google | 0.2 | 0.02 | 8848 |
-| 4 | claude-opus-5-5-max | anthropic | 0.2 | 0.03 | 5313 |
-| 5 | gemini-4-carbon-high | google | 0.18 | 0.01 | 39382 |
-| 6 | gpt-6-astra-max | openai | 0.16 | 0.04 | 7188 |
-| 7 | gemini-4-hydrogen-xhigh | google | 0.15 | 0.02 | 10434 |
-| 8 | claude-fable-5-1-max | anthropic | 0.14 | 0.04 | 7337 |
-| 9 | gpt-6-3-astra-medium | openai | 0.14 | 0.04 | 3387 |
-| 10 | minimax-m4 | minimax | 0.13 | 0.02 | 7908 |
+| 1 | gpt-6-3-astra-max | openai | 0.24 | 0.03 | 3474 |
+| 2 | claude-fable-5-2-max | anthropic | 0.22 | 0.02 | 6275 |
+| 3 | gemini-4-neon-xhigh | google | 0.2 | 0.02 | 8875 |
+| 4 | claude-opus-5-5-max | anthropic | 0.2 | 0.03 | 5320 |
+| 5 | gemini-4-carbon-high | google | 0.18 | 0.01 | 39336 |
+| 6 | gpt-6-astra-max | openai | 0.17 | 0.04 | 7205 |
+| 7 | gemini-helium-xhigh | google | 0.16 | 0.03 | 4205 |
+| 8 | gemini-4-hydrogen-xhigh | google | 0.15 | 0.02 | 10426 |
+| 9 | claude-sonnet-5-5-max | anthropic | 0.14 | 0.05 | 2570 |
+| 10 | claude-fable-5-1-max | anthropic | 0.14 | 0.04 | 7350 |
 
 ## agent-tool-efficiency
 

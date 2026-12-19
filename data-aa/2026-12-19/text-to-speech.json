@@ -1,6 +1,6 @@
 {
  "source": "api",
- "fetched_at": "2026-12-19T05:20:54Z",
+ "fetched_at": "2026-12-19T08:01:57Z",
  "doc": "https://artificialanalysis.ai/data-api",
  "label": "Text to Speech",
  "score_label": "ELO",
@@ -14,7 +14,7 @@
  ],
  "date": "2026-12-19",
  "board": "text-to-speech",
- "count": 111,
+ "count": 112,
  "models": [
   {
    "model": "qwen-audio-3-1-tts-plus-provider-voice",
@@ -377,12 +377,20 @@
    "rank": 45
   },
   {
+   "model": "assemblyai-tts-1-1",
+   "model_display": "AssemblyAI-TTS-1.1",
+   "vendor": "assemblyai",
+   "score": 1115,
+   "ci": 14,
+   "rank": 46
+  },
+  {
    "model": "silma-tts-v2",
    "model_display": "SILMA TTS v2",
    "vendor": "silma-ai",
    "score": 1115,
    "ci": 12,
-   "rank": 46
+   "rank": 47
   },
   {
    "model": "chatterbox-hd",
@@ -390,7 +398,7 @@
    "vendor": "resemble-ai",
    "score": 1109,
    "ci": 11,
-   "rank": 47
+   "rank": 48
   },
   {
    "model": "tts-1-hd",
@@ -398,7 +406,7 @@
    "vendor": "openai",
    "score": 1109,
    "ci": 10,
-   "rank": 48
+   "rank": 49
   },
   {
    "model": "simba-3-0",
@@ -406,7 +414,7 @@
    "vendor": "speechifyai",
    "score": 1109,
    "ci": 10,
-   "rank": 49
+   "rank": 50
   },
   {
    "model": "phonon-31m-en",
@@ -414,7 +422,7 @@
    "vendor": "gradium",
    "score": 1105,
    "ci": 12,
-   "rank": 50
+   "rank": 51
   },
   {
    "model": "fish-audio-s2-pro",
@@ -422,7 +430,7 @@
    "vendor": "fish-audio",
    "score": 1100,
    "ci": 11,
-   "rank": 51
+   "rank": 52
   },
   {
    "model": "speech-02-hd",
@@ -430,7 +438,7 @@
    "vendor": "minimax",
    "score": 1099,
    "ci": 10,
-   "rank": 52
+   "rank": 53
   },
   {
    "model": "step-audio-editx-mar-2026",
@@ -438,7 +446,7 @@
    "vendor": "stepfun",
    "score": 1098,
    "ci": 11,
-   "rank": 53
+   "rank": 54
   },
   {
    "model": "voxtral-tts",
@@ -446,7 +454,7 @@
    "vendor": "mistral",
    "score": 1096,
    "ci": 11,
-   "rank": 54
+   "rank": 55
   },
   {
    "model": "turbo-v2-5",
@@ -454,7 +462,7 @@
    "vendor": "elevenlabs",
    "score": 1093,
    "ci": 10,
-   "rank": 55
+   "rank": 56
   },
   {
    "model": "openaudio-s1",
@@ -462,7 +470,7 @@
    "vendor": "fish-audio",
    "score": 1092,
    "ci": 10,
-   "rank": 56
+   "rank": 57
   },
   {
    "model": "multilingual-v2",
@@ -470,7 +478,7 @@
    "vendor": "elevenlabs",
    "score": 1091,
    "ci": 10,
-   "rank": 57
+   "rank": 58
   },
   {
    "model": "tts-1",
@@ -478,7 +486,7 @@
    "vendor": "openai",
    "score": 1089,
    "ci": 10,
-   "rank": 58
+   "rank": 59
   },
   {
    "model": "gemini-2-5-flash-lite",
@@ -486,7 +494,7 @@
    "vendor": "google",
    "score": 1088,
    "ci": 11,
-   "rank": 59
+   "rank": 60
   },
   {
    "model": "speech-2-6",
@@ -494,7 +502,7 @@
    "vendor": "hithink",
    "score": 1086,
    "ci": 11,
-   "rank": 60
+   "rank": 61
   },
   {
    "model": "speech-02-turbo",
@@ -502,7 +510,7 @@
    "vendor": "minimax",
    "score": 1086,
    "ci": 11,
-   "rank": 61
+   "rank": 62
   },
   {
    "model": "gemini-2-5-flash-dec-2025",
@@ -510,7 +518,7 @@
    "vendor": "google",
    "score": 1077,
    "ci": 11,
-   "rank": 62
+   "rank": 63
   },
   {
    "model": "studio",
@@ -518,7 +526,7 @@
    "vendor": "google",
    "score": 1075,
    "ci": 11,
-   "rank": 63
+   "rank": 64
   },
   {
    "model": "flash-v2-5",
@@ -526,7 +534,7 @@
    "vendor": "elevenlabs",
    "score": 1074,
    "ci": 10,
-   "rank": 64
+   "rank": 65
   },
   {
    "model": "t2a-01-hd",
@@ -534,7 +542,7 @@
    "vendor": "minimax",
    "score": 1072,
    "ci": 10,
-   "rank": 65
+   "rank": 66
   },
   {
    "model": "gpt-realtime-2",
@@ -542,7 +550,7 @@
    "vendor": "openai",
    "score": 1070,
    "ci": 11,
-   "rank": 66
+   "rank": 67
   },
   {
    "model": "journey",
@@ -550,7 +558,7 @@
    "vendor": "google",
    "score": 1068,
    "ci": 12,
-   "rank": 67
+   "rank": 68
   },
   {
    "model": "polly-generative",
@@ -558,7 +566,7 @@
    "vendor": "amazon",
    "score": 1063,
    "ci": 11,
-   "rank": 68
+   "rank": 69
   },
   {
    "model": "sonic3",
@@ -566,7 +574,7 @@
    "vendor": "cartesia",
    "score": 1062,
    "ci": 11,
-   "rank": 69
+   "rank": 70
   },
   {
    "model": "chirp3-hd",
@@ -574,7 +582,7 @@
    "vendor": "google",
    "score": 1062,
    "ci": 11,
-   "rank": 70
+   "rank": 71
   },
   {
    "model": "magpie-multilingual-357m-feb-2026",
@@ -582,7 +590,7 @@
    "vendor": "nvidia",
    "score": 1061,
    "ci": 11,
-   "rank": 71
+   "rank": 72
   },
   {
    "model": "ocateve-2",
@@ -590,7 +598,7 @@
    "vendor": "hume-ai",
    "score": 1060,
    "ci": 11,
-   "rank": 72
+   "rank": 73
   },
   {
    "model": "kokoro-82m-v1-0",
@@ -598,7 +606,7 @@
    "vendor": "kokoro",
    "score": 1060,
    "ci": 10,
-   "rank": 73
+   "rank": 74
   },
   {
    "model": "maya-2-flash",
@@ -606,7 +614,7 @@
    "vendor": "maya-research",
    "score": 1052,
    "ci": 12,
-   "rank": 74
+   "rank": 75
   },
   {
    "model": "mimo-v2-5-tts",
@@ -614,7 +622,7 @@
    "vendor": "xiaomi",
    "score": 1051,
    "ci": 11,
-   "rank": 75
+   "rank": 76
   },
   {
    "model": "maya-2-global",
@@ -622,7 +630,7 @@
    "vendor": "maya-research",
    "score": 1049,
    "ci": 12,
-   "rank": 76
+   "rank": 77
   },
   {
    "model": "rime-coda",
@@ -630,7 +638,7 @@
    "vendor": "rime",
    "score": 1048,
    "ci": 11,
-   "rank": 77
+   "rank": 78
   },
   {
    "model": "maya-1",
@@ -638,7 +646,7 @@
    "vendor": "maya-research",
    "score": 1047,
    "ci": 11,
-   "rank": 78
+   "rank": 79
   },
   {
    "model": "flux-tts",
@@ -646,7 +654,7 @@
    "vendor": "deepgram",
    "score": 1046,
    "ci": 12,
-   "rank": 79
+   "rank": 80
   },
   {
    "model": "openaudio-s1-mini",
@@ -654,7 +662,7 @@
    "vendor": "fish-audio",
    "score": 1043,
    "ci": 20,
-   "rank": 80
+   "rank": 81
   },
   {
    "model": "asyncflow-v2",
@@ -662,7 +670,7 @@
    "vendor": "async",
    "score": 1041,
    "ci": 11,
-   "rank": 81
+   "rank": 82
   },
   {
    "model": "octave-tts",
@@ -670,7 +678,7 @@
    "vendor": "hume-ai",
    "score": 1039,
    "ci": 11,
-   "rank": 82
+   "rank": 83
   },
   {
    "model": "gemini-2-5-pro-dec-2025",
@@ -678,7 +686,7 @@
    "vendor": "google",
    "score": 1038,
    "ci": 12,
-   "rank": 83
+   "rank": 84
   },
   {
    "model": "lightning-v3-1",
@@ -686,7 +694,7 @@
    "vendor": "smallest-ai",
    "score": 1034,
    "ci": 11,
-   "rank": 84
+   "rank": 85
   },
   {
    "model": "polly-long-form",
@@ -694,7 +702,7 @@
    "vendor": "amazon",
    "score": 1034,
    "ci": 13,
-   "rank": 85
+   "rank": 86
   },
   {
    "model": "azure-neural",
@@ -702,7 +710,7 @@
    "vendor": "microsoft",
    "score": 1033,
    "ci": 20,
-   "rank": 86
+   "rank": 87
   },
   {
    "model": "higgs-audio-v3-tts",
@@ -710,7 +718,7 @@
    "vendor": "boson-ai",
    "score": 1030,
    "ci": 12,
-   "rank": 87
+   "rank": 88
   },
   {
    "model": "bland-0830",
@@ -718,7 +726,7 @@
    "vendor": "bland-ai",
    "score": 1029,
    "ci": 11,
-   "rank": 88
+   "rank": 89
   },
   {
    "model": "t2a-01-turbo",
@@ -726,7 +734,7 @@
    "vendor": "minimax",
    "score": 1029,
    "ci": 11,
-   "rank": 89
+   "rank": 90
   },
   {
    "model": "mai-voice-1",
@@ -734,7 +742,7 @@
    "vendor": "microsoft",
    "score": 1028,
    "ci": 12,
-   "rank": 90
+   "rank": 91
   },
   {
    "model": "chatterbox",
@@ -742,7 +750,7 @@
    "vendor": "resemble-ai",
    "score": 1021,
    "ci": 11,
-   "rank": 91
+   "rank": 92
   },
   {
    "model": "raon-speechlm",
@@ -750,7 +758,7 @@
    "vendor": "krafton",
    "score": 1005,
    "ci": 12,
-   "rank": 92
+   "rank": 93
   },
   {
    "model": "zonos-v0-1",
@@ -758,7 +766,7 @@
    "vendor": "zyphra",
    "score": 1000,
    "ci": 0,
-   "rank": 93
+   "rank": 94
   },
   {
    "model": "murf-speech-gen-2",
@@ -766,7 +774,7 @@
    "vendor": "murf-ai",
    "score": 988,
    "ci": 12,
-   "rank": 94
+   "rank": 95
   },
   {
    "model": "vibe-voice-1-5b",
@@ -774,7 +782,7 @@
    "vendor": "microsoft",
    "score": 957,
    "ci": 14,
-   "rank": 95
+   "rank": 96
   },
   {
    "model": "openvoice-v2",
@@ -782,7 +790,7 @@
    "vendor": "openvoice",
    "score": 955,
    "ci": 13,
-   "rank": 96
+   "rank": 97
   },
   {
    "model": "qwen3-tts-flash",
@@ -790,7 +798,7 @@
    "vendor": "alibaba",
    "score": 942,
    "ci": 14,
-   "rank": 97
+   "rank": 98
   },
   {
    "model": "neuphonic",
@@ -798,7 +806,7 @@
    "vendor": "neuphonic",
    "score": 940,
    "ci": 14,
-   "rank": 98
+   "rank": 99
   },
   {
    "model": "kugel-3",
@@ -806,7 +814,7 @@
    "vendor": "kugelaudio",
    "score": 932,
    "ci": 12,
-   "rank": 99
+   "rank": 100
   },
   {
    "model": "qwen3-tts-vc-realtime",
@@ -814,7 +822,7 @@
    "vendor": "alibaba",
    "score": 928,
    "ci": 13,
-   "rank": 100
+   "rank": 101
   },
   {
    "model": "wavenet",
@@ -822,7 +830,7 @@
    "vendor": "google",
    "score": 916,
    "ci": 12,
-   "rank": 101
+   "rank": 102
   },
   {
    "model": "xtts-v2",
@@ -830,7 +838,7 @@
    "vendor": "coqui",
    "score": 914,
    "ci": 15,
-   "rank": 102
+   "rank": 103
   },
   {
    "model": "mist-v2",
@@ -838,7 +846,7 @@
    "vendor": "rime",
    "score": 904,
    "ci": 14,
-   "rank": 103
+   "rank": 104
   },
   {
    "model": "polly-neural",
@@ -846,7 +854,7 @@
    "vendor": "amazon",
    "score": 898,
    "ci": 14,
-   "rank": 104
+   "rank": 105
   },
   {
    "model": "neural2",
@@ -854,7 +862,7 @@
    "vendor": "google",
    "score": 891,
    "ci": 12,
-   "rank": 105
+   "rank": 106
   },
   {
    "model": "standard",
@@ -862,7 +870,7 @@
    "vendor": "google",
    "score": 885,
    "ci": 12,
-   "rank": 106
+   "rank": 107
   },
   {
    "model": "styletts-2",
@@ -870,7 +878,7 @@
    "vendor": "styletts",
    "score": 884,
    "ci": 15,
-   "rank": 107
+   "rank": 108
   },
   {
    "model": "noiz-tts",
@@ -878,7 +886,7 @@
    "vendor": "noiz",
    "score": 860,
    "ci": 14,
-   "rank": 108
+   "rank": 109
   },
   {
    "model": "airy-tts",
@@ -886,7 +894,7 @@
    "vendor": "airy",
    "score": 852,
    "ci": 19,
-   "rank": 109
+   "rank": 110
   },
   {
    "model": "metavoice-v1",
@@ -894,7 +902,7 @@
    "vendor": "metavoice",
    "score": 839,
    "ci": 18,
-   "rank": 110
+   "rank": 111
   },
   {
    "model": "polly-standard",
@@ -902,7 +910,7 @@
    "vendor": "amazon",
    "score": 826,
    "ci": 16,
-   "rank": 111
+   "rank": 112
   }
  ]
 }

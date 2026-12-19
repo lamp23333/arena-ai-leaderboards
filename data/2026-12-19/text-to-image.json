@@ -1,0 +1,911 @@
+{
+  "meta": {
+    "leaderboard": "text-to-image",
+    "source_url": "https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset",
+    "fetched_at": "2026-12-19T05:20:55.984794+00:00",
+    "last_updated": "2026-12-16",
+    "model_count": 90
+  },
+  "models": [
+    {
+      "rank": 1,
+      "model": "gpt-image-2-5-sunburst",
+      "model_display": "GPT-Image-2.5 Sunburst",
+      "vendor": "openai",
+      "license": "proprietary",
+      "score": 1428.4616976296531,
+      "ci": 4.2266,
+      "votes": 106442
+    },
+    {
+      "rank": 2,
+      "model": "gpt-image-2-6-sunburst-medium",
+      "model_display": "GPT-Image-2.6 Sunburst (Medium)",
+      "vendor": "openai",
+      "license": "proprietary",
+      "score": 1415.376967352213,
+      "ci": 6.4506,
+      "votes": 27810
+    },
+    {
+      "rank": 3,
+      "model": "gpt-image-2-5-flare",
+      "model_display": "GPT-Image-2.5 Flare",
+      "vendor": "openai",
+      "license": "proprietary",
+      "score": 1399.2304939011674,
+      "ci": 4.1396,
+      "votes": 105176
+    },
+    {
+      "rank": 4,
+      "model": "gpt-image-2-medium",
+      "model_display": "GPT-Image-2 (Medium)",
+      "vendor": "openai",
+      "license": "proprietary",
+      "score": 1380.2843889907688,
+      "ci": 3.542,
+      "votes": 124549
+    },
+    {
+      "rank": 5,
+      "model": "mai-image-2-7",
+      "model_display": "MAI-Image-2.7",
+      "vendor": "microsoft-ai",
+      "license": "proprietary",
+      "score": 1377.543207588139,
+      "ci": 9.2154,
+      "votes": 6846
+    },
+    {
+      "rank": 6,
+      "model": "gpt-image-2-6-flare-medium",
+      "model_display": "GPT-Image-2.6 Flare (Medium)",
+      "vendor": "openai",
+      "license": "proprietary",
+      "score": 1375.7949485537533,
+      "ci": 6.312,
+      "votes": 27625
+    },
+    {
+      "rank": 7,
+      "model": "muse-image-2",
+      "model_display": "Muse Image 2",
+      "vendor": "meta",
+      "license": "proprietary",
+      "score": 1367.5079681187242,
+      "ci": 8.4516,
+      "votes": 7059
+    },
+    {
+      "rank": 8,
+      "model": "gemini-nano-banana-3",
+      "model_display": "Gemini Nano Banana 3",
+      "vendor": "google",
+      "license": "proprietary",
+      "score": 1340.867685258869,
+      "ci": 9.4947,
+      "votes": 9072
+    },
+    {
+      "rank": 9,
+      "model": "mai-image-2-6",
+      "model_display": "MAI-Image-2.6",
+      "vendor": "microsoft-ai",
+      "license": "proprietary",
+      "score": 1328.7318402704348,
+      "ci": 4.9198,
+      "votes": 43415
+    },
+    {
+      "rank": 10,
+      "model": "grok-imagine-image-2-0",
+      "model_display": "Grok Imagine Image 2.0",
+      "vendor": "xai",
+      "license": "proprietary",
+      "score": 1317.7641980002215,
+      "ci": 7.469,
+      "votes": 9871
+    },
+    {
+      "rank": 11,
+      "model": "gemini-nano-banana-2-1",
+      "model_display": "Gemini Nano Banana 2.1",
+      "vendor": "google",
+      "license": "proprietary",
+      "score": 1303.4117255368365,
+      "ci": 4.3479,
+      "votes": 79986
+    },
+    {
+      "rank": 12,
+      "model": "reve-2-1",
+      "model_display": "Reve 2.1",
+      "vendor": "reve",
+      "license": "proprietary",
+      "score": 1301.514859131346,
+      "ci": 7.6228,
+      "votes": 7902
+    },
+    {
+      "rank": 13,
+      "model": "seedream-5-5",
+      "model_display": "Seedream 5.5",
+      "vendor": "bytedance",
+      "license": "proprietary",
+      "score": 1293.6294439881171,
+      "ci": 6.7656,
+      "votes": 19252
+    },
+    {
+      "rank": 14,
+      "model": "grok-imagine-image-2-0-20260801",
+      "model_display": "Grok Imagine Image 2.0 (20260801)",
+      "vendor": "xai",
+      "license": "proprietary",
+      "score": 1288.3688588794732,
+      "ci": 4.4796,
+      "votes": 58658
+    },
+    {
+      "rank": 15,
+      "model": "reve-2-0",
+      "model_display": "Reve 2.0",
+      "vendor": "reve",
+      "license": "proprietary",
+      "score": 1268.0810947410869,
+      "ci": 6.249,
+      "votes": 15238
+    },
+    {
+      "rank": 16,
+      "model": "muse-image",
+      "model_display": "Muse Image",
+      "vendor": "meta",
+      "license": "proprietary",
+      "score": 1264.792552433479,
+      "ci": 4.0725,
+      "votes": 75738
+    },
+    {
+      "rank": 17,
+      "model": "gemini-3-1-flash-image-nano-banana-2-web-search",
+      "model_display": "Gemini 3.1 Flash Image (nano-banana-2, Web Search)",
+      "vendor": "google",
+      "license": "proprietary",
+      "score": 1256.0467667888863,
+      "ci": 3.5227,
+      "votes": 103849
+    },
+    {
+      "rank": 18,
+      "model": "qwen-image-3-0-pro",
+      "model_display": "Qwen-Image-3.0-Pro",
+      "vendor": "alibaba",
+      "license": "proprietary",
+      "score": 1253.4530904778815,
+      "ci": 6.6098,
+      "votes": 10910
+    },
+    {
+      "rank": 19,
+      "model": "mai-image-2-5",
+      "model_display": "MAI-Image-2.5",
+      "vendor": "microsoft-ai",
+      "license": "proprietary",
+      "score": 1252.5116555147663,
+      "ci": 4.2489,
+      "votes": 58898
+    },
+    {
+      "rank": 20,
+      "model": "gemini-3-1-flash-lite-image-nano-banana-2-lite",
+      "model_display": "Gemini 3.1 Flash-Lite Image (nano-banana-2-lite)",
+      "vendor": "google",
+      "license": "proprietary",
+      "score": 1249.3044771773714,
+      "ci": 6.0856,
+      "votes": 17117
+    },
+    {
+      "rank": 21,
+      "model": "seedream-5-0-pro",
+      "model_display": "Seedream 5.0 Pro",
+      "vendor": "bytedance",
+      "license": "proprietary",
+      "score": 1246.7356328131602,
+      "ci": 3.4926,
+      "votes": 132100
+    },
+    {
+      "rank": 22,
+      "model": "gemini-3-pro-image-nano-banana-pro-2k",
+      "model_display": "Gemini 3 Pro Image (nano-banana-pro, 2K)",
+      "vendor": "google",
+      "license": "proprietary",
+      "score": 1245.8089830200504,
+      "ci": 3.0427,
+      "votes": 184417
+    },
+    {
+      "rank": 23,
+      "model": "gpt-image-1-5-high-fidelity",
+      "model_display": "GPT-Image-1.5 (High Fidelity)",
+      "vendor": "openai",
+      "license": "proprietary",
+      "score": 1235.8873518639953,
+      "ci": 3.0838,
+      "votes": 168892
+    },
+    {
+      "rank": 24,
+      "model": "gemini-3-pro-image-preview-nano-banana-pro",
+      "model_display": "Gemini 3 Pro Image Preview (nano-banana-pro)",
+      "vendor": "google",
+      "license": "proprietary",
+      "score": 1231.068788566652,
+      "ci": 4.9487,
+      "votes": 83682
+    },
+    {
+      "rank": 25,
+      "model": "qwen-image-2-1",
+      "model_display": "Qwen-Image-2.1",
+      "vendor": "alibaba",
+      "license": "open",
+      "score": 1226.624907411393,
+      "ci": 6.3486,
+      "votes": 17742
+    },
+    {
+      "rank": 26,
+      "model": "minimax-h3-image",
+      "model_display": "MiniMax H3-Image",
+      "vendor": "minimax",
+      "license": "open",
+      "score": 1199.7044553130213,
+      "ci": 10.6156,
+      "votes": 3295
+    },
+    {
+      "rank": 27,
+      "model": "ideogram-4-0-quality",
+      "model_display": "Ideogram 4.0 (Quality)",
+      "vendor": "ideogram",
+      "license": "open",
+      "score": 1196.4340866221091,
+      "ci": 3.3939,
+      "votes": 101340
+    },
+    {
+      "rank": 28,
+      "model": "qwen-image-2-0-pro-2026-06-22",
+      "model_display": "Qwen-Image-2.0-Pro (2026-06-22)",
+      "vendor": "alibaba",
+      "license": "proprietary",
+      "score": 1190.4770478674036,
+      "ci": 5.9464,
+      "votes": 12619
+    },
+    {
+      "rank": 29,
+      "model": "uni-1-1-max",
+      "model_display": "UNI-1.1 Max",
+      "vendor": "luma-ai",
+      "license": "proprietary",
+      "score": 1187.7994417449213,
+      "ci": 6.2249,
+      "votes": 13666
+    },
+    {
+      "rank": 30,
+      "model": "mai-image-2",
+      "model_display": "MAI-Image-2",
+      "vendor": "microsoft-ai",
+      "license": "proprietary",
+      "score": 1182.9677514309756,
+      "ci": 4.6058,
+      "votes": 50225
+    },
+    {
+      "rank": 31,
+      "model": "uni-1-1",
+      "model_display": "UNI-1.1",
+      "vendor": "luma-ai",
+      "license": "proprietary",
+      "score": 1180.9879050393433,
+      "ci": 3.8204,
+      "votes": 74499
+    },
+    {
+      "rank": 32,
+      "model": "recraft-v4-1-utility-pro",
+      "model_display": "Recraft V4.1 Utility Pro",
+      "vendor": "recraft",
+      "license": "proprietary",
+      "score": 1169.7791598226743,
+      "ci": 11.1636,
+      "votes": 2544
+    },
+    {
+      "rank": 33,
+      "model": "grok-imagine-image",
+      "model_display": "Grok Imagine Image",
+      "vendor": "xai",
+      "license": "proprietary",
+      "score": 1168.826434644176,
+      "ci": 2.515,
+      "votes": 321288
+    },
+    {
+      "rank": 34,
+      "model": "cosmos3-super-text2image-agentic",
+      "model_display": "Cosmos3-Super-Text2Image (Agentic)",
+      "vendor": "nvidia",
+      "license": "open",
+      "score": 1164.549689882557,
+      "ci": 7.1945,
+      "votes": 10100
+    },
+    {
+      "rank": 35,
+      "model": "flux-2-max",
+      "model_display": "FLUX.2 [max]",
+      "vendor": "bfl",
+      "license": "proprietary",
+      "score": 1161.0145527991947,
+      "ci": 3.5721,
+      "votes": 120119
+    },
+    {
+      "rank": 36,
+      "model": "grok-imagine-image-pro",
+      "model_display": "Grok Imagine Image Pro",
+      "vendor": "xai",
+      "license": "proprietary",
+      "score": 1160.1253394475852,
+      "ci": 3.8273,
+      "votes": 96629
+    },
+    {
+      "rank": 37,
+      "model": "flux-2-flex",
+      "model_display": "FLUX.2 [flex]",
+      "vendor": "bfl",
+      "license": "proprietary",
+      "score": 1156.5028758546173,
+      "ci": 3.4416,
+      "votes": 152523
+    },
+    {
+      "rank": 38,
+      "model": "reve-v1-5",
+      "model_display": "Reve v1.5",
+      "vendor": "reve",
+      "license": "proprietary",
+      "score": 1153.776724995227,
+      "ci": 4.3013,
+      "votes": 38365
+    },
+    {
+      "rank": 39,
+      "model": "flux-2-pro",
+      "model_display": "FLUX.2 [pro]",
+      "vendor": "bfl",
+      "license": "proprietary",
+      "score": 1152.5717444588001,
+      "ci": 2.8811,
+      "votes": 218419
+    },
+    {
+      "rank": 40,
+      "model": "hunyuanimage-3-0",
+      "model_display": "HunyuanImage 3.0",
+      "vendor": "tencent",
+      "license": "open",
+      "score": 1151.5495150279637,
+      "ci": 3.3801,
+      "votes": 174886
+    },
+    {
+      "rank": 41,
+      "model": "cosmos3-super-text2image",
+      "model_display": "Cosmos3-Super-Text2Image",
+      "vendor": "nvidia",
+      "license": "open",
+      "score": 1148.7859292129003,
+      "ci": 6.014,
+      "votes": 17379
+    },
+    {
+      "rank": 42,
+      "model": "gemini-2-5-flash-image-preview-nano-banana",
+      "model_display": "Gemini 2.5 Flash Image Preview (nano-banana)",
+      "vendor": "google",
+      "license": "proprietary",
+      "score": 1148.12002791333,
+      "ci": 2.4468,
+      "votes": 892666
+    },
+    {
+      "rank": 43,
+      "model": "seedream-4-5",
+      "model_display": "Seedream 4.5",
+      "vendor": "bytedance",
+      "license": "proprietary",
+      "score": 1147.5695707219595,
+      "ci": 2.6051,
+      "votes": 311298
+    },
+    {
+      "rank": 44,
+      "model": "imagen-4-ultra-generate-001",
+      "model_display": "Imagen 4 Ultra (generate-001)",
+      "vendor": "google",
+      "license": "proprietary",
+      "score": 1145.7698892141577,
+      "ci": 4.3521,
+      "votes": 385422
+    },
+    {
+      "rank": 45,
+      "model": "flux-2-dev",
+      "model_display": "FLUX.2 [dev]",
+      "vendor": "bfl",
+      "license": "open",
+      "score": 1144.814044781119,
+      "ci": 4.1953,
+      "votes": 75507
+    },
+    {
+      "rank": 46,
+      "model": "seedream-5-0-lite",
+      "model_display": "Seedream 5.0 Lite",
+      "vendor": "bytedance",
+      "license": "proprietary",
+      "score": 1142.1244459229354,
+      "ci": 2.9534,
+      "votes": 168670
+    },
+    {
+      "rank": 47,
+      "model": "wan-2-6",
+      "model_display": "Wan 2.6",
+      "vendor": "alibaba",
+      "license": "proprietary",
+      "score": 1138.662744071552,
+      "ci": 2.6844,
+      "votes": 258950
+    },
+    {
+      "rank": 48,
+      "model": "seedream-4-0-2k",
+      "model_display": "Seedream 4.0 (2K)",
+      "vendor": "bytedance",
+      "license": "proprietary",
+      "score": 1138.4632903323372,
+      "ci": 6.6018,
+      "votes": 12256
+    },
+    {
+      "rank": 49,
+      "model": "recraft-v4-1-pro",
+      "model_display": "Recraft V4.1 Pro",
+      "vendor": "recraft",
+      "license": "proprietary",
+      "score": 1131.1720003132643,
+      "ci": 10.6041,
+      "votes": 2724
+    },
+    {
+      "rank": 50,
+      "model": "krea-2-medium",
+      "model_display": "Krea 2 Medium",
+      "vendor": "krea",
+      "license": "proprietary",
+      "score": 1130.9422360938547,
+      "ci": 3.6303,
+      "votes": 100247
+    },
+    {
+      "rank": 51,
+      "model": "imagen-4-generate-001",
+      "model_display": "Imagen 4 (generate-001)",
+      "vendor": "google",
+      "license": "proprietary",
+      "score": 1127.6478414424225,
+      "ci": 2.7926,
+      "votes": 532438
+    },
+    {
+      "rank": 52,
+      "model": "qwen-image-2512",
+      "model_display": "Qwen-Image (2512)",
+      "vendor": "alibaba",
+      "license": "open",
+      "score": 1124.1391980175385,
+      "ci": 3.5099,
+      "votes": 94998
+    },
+    {
+      "rank": 53,
+      "model": "recraft-v4",
+      "model_display": "Recraft V4",
+      "vendor": "recraft",
+      "license": "proprietary",
+      "score": 1117.0191609033322,
+      "ci": 2.9738,
+      "votes": 178276
+    },
+    {
+      "rank": 54,
+      "model": "wan-2-5-preview",
+      "model_display": "Wan 2.5 Preview",
+      "vendor": "alibaba",
+      "license": "proprietary",
+      "score": 1116.9896395660137,
+      "ci": 2.8116,
+      "votes": 283164
+    },
+    {
+      "rank": 55,
+      "model": "seedream-4-0-fal",
+      "model_display": "Seedream 4.0 (fal)",
+      "vendor": "bytedance",
+      "license": "proprietary",
+      "score": 1115.7443971733717,
+      "ci": 6.5614,
+      "votes": 11694
+    },
+    {
+      "rank": 56,
+      "model": "gpt-image-1",
+      "model_display": "GPT-Image-1",
+      "vendor": "openai",
+      "license": "proprietary",
+      "score": 1114.8071015164542,
+      "ci": 3.2195,
+      "votes": 265532
+    },
+    {
+      "rank": 57,
+      "model": "krea-2-turbo",
+      "model_display": "Krea 2 Turbo",
+      "vendor": "krea",
+      "license": "open",
+      "score": 1114.7623590583437,
+      "ci": 4.3533,
+      "votes": 63369
+    },
+    {
+      "rank": 58,
+      "model": "hidream-o1-image",
+      "model_display": "HiDream-O1-Image",
+      "vendor": "hidream",
+      "license": "open",
+      "score": 1113.9601917962323,
+      "ci": 3.7115,
+      "votes": 75572
+    },
+    {
+      "rank": 59,
+      "model": "krea-2-large",
+      "model_display": "Krea 2 Large",
+      "vendor": "krea",
+      "license": "proprietary",
+      "score": 1113.5360737745373,
+      "ci": 4.0964,
+      "votes": 67668
+    },
+    {
+      "rank": 60,
+      "model": "seedream-4-0-high-res-fal",
+      "model_display": "Seedream 4.0 (High Res, fal)",
+      "vendor": "bytedance",
+      "license": "proprietary",
+      "score": 1112.6682427220894,
+      "ci": 3.2949,
+      "votes": 177996
+    },
+    {
+      "rank": 61,
+      "model": "gpt-image-1-mini",
+      "model_display": "GPT-Image-1 mini",
+      "vendor": "openai",
+      "license": "proprietary",
+      "score": 1109.0414492188631,
+      "ci": 3.2493,
+      "votes": 167354
+    },
+    {
+      "rank": 62,
+      "model": "wan-2-7-image-pro",
+      "model_display": "Wan 2.7 Image Pro",
+      "vendor": "alibaba",
+      "license": "proprietary",
+      "score": 1103.158977895433,
+      "ci": 5.075,
+      "votes": 29725
+    },
+    {
+      "rank": 63,
+      "model": "wan-2-7-image",
+      "model_display": "Wan 2.7 Image",
+      "vendor": "alibaba",
+      "license": "proprietary",
+      "score": 1100.0257257396743,
+      "ci": 5.0333,
+      "votes": 30161
+    },
+    {
+      "rank": 64,
+      "model": "recraft-v4-1-flash-v2",
+      "model_display": "Recraft V4.1 Flash V2",
+      "vendor": "recraft",
+      "license": "proprietary",
+      "score": 1098.971074714176,
+      "ci": 4.0359,
+      "votes": 96023
+    },
+    {
+      "rank": 65,
+      "model": "recraft-v4-1-flash",
+      "model_display": "Recraft V4.1 Flash",
+      "vendor": "recraft",
+      "license": "proprietary",
+      "score": 1098.567764656022,
+      "ci": 7.5875,
+      "votes": 5917
+    },
+    {
+      "rank": 66,
+      "model": "mai-image-1",
+      "model_display": "MAI-Image-1",
+      "vendor": "microsoft-ai",
+      "license": "proprietary",
+      "score": 1092.858381449807,
+      "ci": 3.6685,
+      "votes": 96002
+    },
+    {
+      "rank": 67,
+      "model": "z-image-turbo",
+      "model_display": "Z-Image-Turbo",
+      "vendor": "alibaba",
+      "license": "open",
+      "score": 1081.4516577006032,
+      "ci": 5.3915,
+      "votes": 24033
+    },
+    {
+      "rank": 68,
+      "model": "seedream-3-0",
+      "model_display": "Seedream 3.0",
+      "vendor": "bytedance",
+      "license": "proprietary",
+      "score": 1081.259259600676,
+      "ci": 5.1068,
+      "votes": 36143
+    },
+    {
+      "rank": 69,
+      "model": "flux-1-kontext-max",
+      "model_display": "FLUX.1 Kontext [max]",
+      "vendor": "bfl",
+      "license": "proprietary",
+      "score": 1074.9389428213954,
+      "ci": 3.2872,
+      "votes": 65231
+    },
+    {
+      "rank": 70,
+      "model": "flux-2-klein-9b",
+      "model_display": "FLUX.2 [klein] 9B",
+      "vendor": "bfl",
+      "license": "open",
+      "score": 1070.2031337522917,
+      "ci": 3.2707,
+      "votes": 146722
+    },
+    {
+      "rank": 71,
+      "model": "qwen-image-prompt-extend",
+      "model_display": "Qwen-Image (Prompt Extend)",
+      "vendor": "alibaba",
+      "license": "open",
+      "score": 1061.6499272293354,
+      "ci": 2.7505,
+      "votes": 705394
+    },
+    {
+      "rank": 72,
+      "model": "flux-1-kontext-pro",
+      "model_display": "FLUX.1 Kontext [pro]",
+      "vendor": "bfl",
+      "license": "proprietary",
+      "score": 1058.7235327106328,
+      "ci": 3.4867,
+      "votes": 329557
+    },
+    {
+      "rank": 73,
+      "model": "qwen-image",
+      "model_display": "Qwen-Image",
+      "vendor": "alibaba",
+      "license": "open",
+      "score": 1056.9473662675,
+      "ci": 2.679,
+      "votes": 84246
+    },
+    {
+      "rank": 74,
+      "model": "imagen-3-generate-002",
+      "model_display": "Imagen 3 (generate-002)",
+      "vendor": "google",
+      "license": "proprietary",
+      "score": 1056.8744358767628,
+      "ci": 3.2978,
+      "votes": 358101
+    },
+    {
+      "rank": 75,
+      "model": "ideogram-3-0-quality",
+      "model_display": "Ideogram 3.0 (Quality)",
+      "vendor": "ideogram",
+      "license": "proprietary",
+      "score": 1049.0347528712127,
+      "ci": 3.8121,
+      "votes": 115596
+    },
+    {
+      "rank": 76,
+      "model": "luma-photon",
+      "model_display": "Luma Photon",
+      "vendor": "luma-ai",
+      "license": "proprietary",
+      "score": 1035.7331654813395,
+      "ci": 3.7851,
+      "votes": 127680
+    },
+    {
+      "rank": 77,
+      "model": "p-image",
+      "model_display": "P-Image",
+      "vendor": "pruna",
+      "license": "proprietary",
+      "score": 1032.7415937255619,
+      "ci": 3.5288,
+      "votes": 106907
+    },
+    {
+      "rank": 78,
+      "model": "flux-2-klein-4b",
+      "model_display": "FLUX.2 [klein] 4B",
+      "vendor": "bfl",
+      "license": "open",
+      "score": 1030.0195266525884,
+      "ci": 3.2885,
+      "votes": 148297
+    },
+    {
+      "rank": 79,
+      "model": "runway-gen-4",
+      "model_display": "Runway Gen-4",
+      "vendor": "runway",
+      "license": "proprietary",
+      "score": 1024.3985664490358,
+      "ci": 4.5065,
+      "votes": 53024
+    },
+    {
+      "rank": 80,
+      "model": "recraft-v3",
+      "model_display": "Recraft V3",
+      "vendor": "recraft",
+      "license": "proprietary",
+      "score": 1021.7563091807058,
+      "ci": 3.7319,
+      "votes": 192725
+    },
+    {
+      "rank": 81,
+      "model": "flux1-1-pro",
+      "model_display": "FLUX1.1 [pro]",
+      "vendor": "bfl",
+      "license": "proprietary",
+      "score": 1015.5921911331125,
+      "ci": 3.5187,
+      "votes": 70460
+    },
+    {
+      "rank": 82,
+      "model": "ideogram-2-0",
+      "model_display": "Ideogram 2.0",
+      "vendor": "ideogram",
+      "license": "proprietary",
+      "score": 1013.3034764643166,
+      "ci": 3.5795,
+      "votes": 72090
+    },
+    {
+      "rank": 83,
+      "model": "lucid-origin",
+      "model_display": "Lucid Origin",
+      "vendor": "leonardo-ai",
+      "license": "proprietary",
+      "score": 1012.9898352693749,
+      "ci": 3.4523,
+      "votes": 284438
+    },
+    {
+      "rank": 84,
+      "model": "glm-image",
+      "model_display": "GLM-Image",
+      "vendor": "zai",
+      "license": "open",
+      "score": 1011.8881135110491,
+      "ci": 8.943,
+      "votes": 4750
+    },
+    {
+      "rank": 85,
+      "model": "gemini-2-0-flash-preview-image-generation",
+      "model_display": "Gemini 2.0 Flash Preview Image Generation",
+      "vendor": "google",
+      "license": "proprietary",
+      "score": 975.9813890553944,
+      "ci": 3.5084,
+      "votes": 255245
+    },
+    {
+      "rank": 86,
+      "model": "flux-1-dev-fp8",
+      "model_display": "FLUX.1 [dev] (FP8)",
+      "vendor": "bfl",
+      "license": "open",
+      "score": 969.3579400969259,
+      "ci": 3.7583,
+      "votes": 49221
+    },
+    {
+      "rank": 87,
+      "model": "dall-e-3",
+      "model_display": "DALL-E 3",
+      "vendor": "openai",
+      "license": "proprietary",
+      "score": 967.6395554512435,
+      "ci": 3.7789,
+      "votes": 238039
+    },
+    {
+      "rank": 88,
+      "model": "flux-1-kontext-dev",
+      "model_display": "FLUX.1 Kontext [dev]",
+      "vendor": "bfl",
+      "license": "open",
+      "score": 941.4074789092654,
+      "ci": 3.8241,
+      "votes": 214162
+    },
+    {
+      "rank": 89,
+      "model": "stable-diffusion-3-5-large",
+      "model_display": "Stable Diffusion 3.5 Large",
+      "vendor": "stability-ai",
+      "license": "open",
+      "score": 938.2503837689467,
+      "ci": 4.5015,
+      "votes": 23396
+    },
+    {
+      "rank": 90,
+      "model": "bagel",
+      "model_display": "BAGEL",
+      "vendor": "bytedance",
+      "license": "open",
+      "score": 897.2110052023827,
+      "ci": 5.8088,
+      "votes": 12301
+    }
+  ]
+}

@@ -8,12 +8,18 @@ on:
 permissions:
   contents: write
 
+concurrency:
+  # fetch.yml 和 fetch-aa.yml 都往同一个 data 分支强推，必须串行
+  group: arena-data
+  cancel-in-progress: false
 jobs:
   fetch:
     runs-on: ubuntu-latest
     timeout-minutes: 30
     steps:
       - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
 
       - uses: actions/setup-python@v5
         with:
@@ -22,28 +28,31 @@ jobs:
       - name: Install dependencies
         run: pip install jsonschema pyarrow
 
+      # 榜单数据在 data 分支（永远只有 1 个提交），先取进工作区，
+      # 脚本写完后只有变动的那部分会被重新打包。
+      - name: Pull data branch into worktree
+        run: |
+          git checkout origin/data -- data data-aa BOARDS.md
       - name: Fetch leaderboards from HuggingFace dataset
         run: python scripts/fetch_hf.py
 
-      - name: Commit and push
+      - name: Commit to data branch (single commit)
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add data/ BOARDS.md
-          if git diff --staged --quiet; then
+          # 只把数据目录写进「独立索引」→ 一棵只含数据的树；无父提交 + 强推覆盖，
+          # 所以 data 分支永远只有 1 个提交，仓库不再随天数长大。
+          export GIT_INDEX_FILE="$PWD/.git/data.index"
+          git read-tree --empty
+          git add -f data data-aa BOARDS.md
+          TREE=$(git write-tree)
+          unset GIT_INDEX_FILE
+          OLD=$(git rev-parse "origin/data^{tree}")
+          if [ "$TREE" = "$OLD" ]; then
             echo "No changes to commit"
             exit 0
           fi
           DATE=$(date -u +%Y-%m-%d)
-          git commit -m "data: update leaderboards $DATE"
-          # 两个工作流可能同时写库，push 被拒时重试几次
-          for i in 1 2 3 4 5; do
-            if git pull --rebase --autostash origin main && git push; then
-              echo "pushed on attempt $i"
-              exit 0
-            fi
-            echo "push retry $i"
-            sleep 5
-          done
-          echo "push failed after retries"
-          exit 1
+          NEW=$(git commit-tree "$TREE" -m "data: update leaderboards $DATE")
+          git push --force origin "$NEW:refs/heads/data"
+          echo "data 分支已更新: $NEW"

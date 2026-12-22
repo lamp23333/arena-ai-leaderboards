@@ -1,0 +1,4 @@
+# 榜单数据：放在 data 分支（永远只有 1 个提交），main 只留脚本/schema/workflow
+/data/
+/data-aa/
+/BOARDS.md

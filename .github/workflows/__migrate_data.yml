@@ -1,0 +1,28 @@
+name: migrate data to branch
+on:
+  workflow_dispatch:
+permissions:
+  contents: write
+jobs:
+  migrate:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+      - name: setup
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          pip install git-filter-repo
+      - name: rewrite main without data paths
+        run: |
+          echo "before=$(git rev-list --count main)"
+          git filter-repo --force --refs main --invert-paths \
+            --path data --path data-aa --path BOARDS.md
+          git remote add origin2 https://x-access-token:${{ github.token }}@github.com/${{ github.repository }}.git
+          git push --force origin2 main
+          echo "after=$(git rev-list --count main)"
+          git log --oneline -5 | cat
+          echo "tracked=$(git ls-tree -r --name-only main | wc -l)"
+          git ls-tree --name-only main

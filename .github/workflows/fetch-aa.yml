@@ -35,6 +35,20 @@ jobs:
           AA_API_KEY: ${{ secrets.AA_API_KEY }}
         run: python scripts/fetch_aa.py
 
+      # 只留最新一天（跟站点的 data/ 一致）：旧日期目录/文件在提交前删掉
+      - name: Prune old days (keep latest only)
+        run: |
+          KEEP=$(python3 -c "import json;print(json.load(open('data-aa/latest.json'))['date'])")
+          echo "keep=$KEEP"
+          for d in data-aa/*/; do
+            n=$(basename "$d")
+            [ "$n" = "$KEEP" ] || rm -rf "$d"
+          done
+          for f in data-aa/*.json; do
+            n=$(basename "$f" .json)
+            [ "$n" = "$KEEP" ] || [ "$n" = "latest" ] || rm -f "$f"
+          done
+          ls data-aa
       - name: Commit to data branch (single commit)
         run: |
           git config user.name "github-actions[bot]"

@@ -36,6 +36,16 @@ jobs:
       - name: Fetch leaderboards from HuggingFace dataset
         run: python scripts/fetch_hf.py
 
+      # 只留最新一天（跟站点的 data/ 一致）：旧日期目录在提交前删掉
+      - name: Prune old days (keep latest only)
+        run: |
+          KEEP=$(python3 -c "import json;print(json.load(open('data/latest.json'))['date'])")
+          echo "keep=$KEEP"
+          for d in data/*/; do
+            n=$(basename "$d")
+            [ "$n" = "$KEEP" ] || rm -rf "$d"
+          done
+          ls data
       - name: Commit to data branch (single commit)
         run: |
           git config user.name "github-actions[bot]"

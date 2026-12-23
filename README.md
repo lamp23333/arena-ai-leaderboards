@@ -1,6 +1,6 @@
 # Arena AI Leaderboards
 
-[![Basedon](./.github/badges/based-on.svg)](https://github.com/oolong-tea-2026/arena-ai-leaderboards)
+[![basedon](./.github/badges/based-on.svg)](https://github.com/oolong-tea-2026/arena-ai-leaderboards)
 [![license](./.github/badges/license.svg)](./LICENSE)
 
 阅前须知：

@@ -1,5 +1,8 @@
 # Arena AI Leaderboards
 
+[![Based on](./.github/badges/based-on.svg)](https://github.com/oolong-tea-2026/arena-ai-leaderboards)
+[![license](./.github/badges/license.svg)](./LICENSE)
+
 阅前须知：本文出现的占位符不是实际值，含义如下：
 
 | 占位符 | 含义 |

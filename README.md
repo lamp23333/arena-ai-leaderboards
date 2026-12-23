@@ -6,12 +6,10 @@
 > [!NOTE]
 > 阅前须知：本文出现的占位符不是实际值，含义如下
 >
-> | 占位符 | 含义 |
-> |---|---|
-> | `YYYY-MM-DD`、`YYYY-MM-DDTHH:MM:SS.ssssss+00:00`、`YYYY-MM-DDTHH:MM:SSZ` | 日期与时间戳格式，随抓取日期变化 |
-> | `[date]`、`[slug]`、`[category]`、`[config]` | `data/` 下的日期目录名（即 `YYYY-MM-DD`）、榜单 id（如 `text`、`language`）、分类切片名（如 `chinese`、`coding`）、Hugging Face 配置名 |
-> | `[model-slug]`、`[Model Display Name]`、`[vendor]` | 模型 id、模型展示名、厂商名 |
-> | `[int]`、`[number]`、`…` | 整数、小数或任意数值（随当天数据变化）、省略的同类项 |
+> - `YYYY-MM-DD`、`YYYY-MM-DDTHH:MM:SS.ssssss+00:00`、`YYYY-MM-DDTHH:MM:SSZ` —— 日期与时间戳格式，随抓取日期变化
+> - `[date]`、`[slug]`、`[category]`、`[config]` —— `data/` 下的日期目录名（即 `YYYY-MM-DD`）、榜单 id（如 `text`、`language`）、分类切片名（如 `chinese`、`coding`）、Hugging Face 配置名
+> - `[model-slug]`、`[Model Display Name]`、`[vendor]` —— 模型 id、模型展示名、厂商名
+> - `[int]`、`[number]`、`…` —— 整数、小数或任意数值（随当天数据变化）、省略的同类项
 
 
 ## 关于本仓库

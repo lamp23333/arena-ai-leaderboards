@@ -12,15 +12,15 @@
 > | `YYYY-MM-DD` | 日期，随抓取日期变化 |
 > | `YYYY-MM-DDTHH:MM:SS.ssssss+00:00` | 微秒级时间戳 |
 > | `YYYY-MM-DDTHH:MM:SSZ` | 秒级 UTC 时间戳 |
-> | `<date>` | `data/` 下的日期目录名，即 `YYYY-MM-DD` |
-> | `<slug>` | 榜单 id，如 `text`、`language` |
-> | `<category>` | 分类切片名，如 `chinese`、`coding` |
-> | `<config>` | Hugging Face 数据集中的配置名 |
-> | `<model-slug>` | 模型 id |
-> | `<Model Display Name>` | 模型展示名 |
-> | `<vendor>` | 厂商名 |
-> | `<int>` | 整数，随当天数据变化 |
-> | `<number>` | 小数或任意数值，随当天数据变化 |
+> | `[date]` | `data/` 下的日期目录名，即 `YYYY-MM-DD` |
+> | `[slug]` | 榜单 id，如 `text`、`language` |
+> | `[category]` | 分类切片名，如 `chinese`、`coding` |
+> | `[config]` | Hugging Face 数据集中的配置名 |
+> | `[model-slug]` | 模型 id |
+> | `[Model Display Name]` | 模型展示名 |
+> | `[vendor]` | 厂商名 |
+> | `[int]` | 整数，随当天数据变化 |
+> | `[number]` | 小数或任意数值，随当天数据变化 |
 > | `…` | 省略的同类项 |
 
 ## 关于本仓库
@@ -71,19 +71,19 @@ data  ← 数据（永远只有 1 个提交）
 
 - 数据源：Hugging Face 上 `lmarena-ai/leaderboard-dataset` 的 parquet 分片
   ```
-  https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset/resolve/refs%2Fconvert%2Fparquet/<config>/latest/0000.parquet
+  https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset/resolve/refs%2Fconvert%2Fparquet/[config]/latest/0000.parquet
   ```
 - 遍历 dataset 中的各个 config（`text` / `text-factuality` / `text-style-control` / `vision` / `document` / `search` / `search-factuality` / `search-style-control` / `image-edit` / `text-to-image` / `text-to-video` / `image-to-video` / `video-edit` / `webdev` / `agent*` 等），用 `pyarrow` 读表，`build_boards()` 拆成：
-  - `data/<date>/<slug>.json` —— overall 榜单
-  - `data/<date>/all/<slug>.json` —— 该榜的**全部分类**切片（比如 `text` 按 category 再分出 `chinese` / `coding` / `creative_writing` / `expert` / `hard_prompts` … 等多个切片，每条 model 带 `category` 字段）
+  - `data/[date]/[slug].json` —— overall 榜单
+  - `data/[date]/all/[slug].json` —— 该榜的**全部分类**切片（比如 `text` 按 category 再分出 `chinese` / `coding` / `creative_writing` / `expert` / `hard_prompts` … 等多个切片，每条 model 带 `category` 字段）
 - 写盘前用 `schemas/*.json` 做 JSON Schema 校验；有错会记在 `_index.json` 而不是静默吞掉。
-- 落地：`data/<date>/...`、`data/latest.json`、`BOARDS.md`。
+- 落地：`data/[date]/...`、`data/latest.json`、`BOARDS.md`。
 
 ### Artificial Analysis 侧 —— `scripts/fetch_aa.py`
 
 - 仓库 Secret 里有 `AA_API_KEY` 就走官方 API（`api/v2/language/models/free` 等）；
 - 没有 key 就解析 leaderboards 页面里的 Next.js RSC payload。
-- 落地 `data-aa/<date>/...`（`language`、`text-to-image`、`image-editing`、`text-to-video`、`text-to-video-audio`、`image-to-video`、`image-to-video-audio`、`text-to-speech`、`speech-to-speech`、`speech-to-text`、`music-instrumental`、`music-with-vocals` 等 AA 榜）、`data-aa/<date>.json`、`data-aa/latest.json`。
+- 落地 `data-aa/[date]/...`（`language`、`text-to-image`、`image-editing`、`text-to-video`、`text-to-video-audio`、`image-to-video`、`image-to-video-audio`、`text-to-speech`、`speech-to-speech`、`speech-to-text`、`music-instrumental`、`music-with-vocals` 等 AA 榜）、`data-aa/[date].json`、`data-aa/latest.json`。
 
 ### 提交策略
 
@@ -108,9 +108,9 @@ data  ← 数据（永远只有 1 个提交）
 
 ```
 https://www.valency.cn/api/v1/index.json                     目录：两家榜单的日期与榜单列表
-https://www.valency.cn/api/v1/arena/<slug>.json              Arena overall 榜单
-https://www.valency.cn/api/v1/arena/<slug>/<category>.json   Arena 榜单分类切片
-https://www.valency.cn/api/v1/aa/<slug>.json                 AA 榜
+https://www.valency.cn/api/v1/arena/[slug].json              Arena overall 榜单
+https://www.valency.cn/api/v1/arena/[slug]/[category].json   Arena 榜单分类切片
+https://www.valency.cn/api/v1/aa/[slug].json                 AA 榜
 ```
 
 ```bash
@@ -140,11 +140,11 @@ curl https://www.valency.cn/api/v1/aa/language.json
       {
         "slug": "text",
         "publish_date": "YYYY-MM-DD",
-        "count": <int>,
+        "count": [int],
         "categories": ["overall", "chinese", "coding", "…"],
         "url": "https://www.valency.cn/api/v1/arena/text.json",
-        "category_count": <int>,
-        "category_url": "https://www.valency.cn/api/v1/arena/text/<category>.json"
+        "category_count": [int],
+        "category_url": "https://www.valency.cn/api/v1/arena/text/[category].json"
       }
     ]
   },
@@ -155,7 +155,7 @@ curl https://www.valency.cn/api/v1/aa/language.json
         "slug": "language",
         "label": "Language Models",
         "score_label": "Index",
-        "count": <int>,
+        "count": [int],
         "columns": ["rank", "model", "vendor", "score", "price_in", "price_out", "speed"],
         "url": "https://www.valency.cn/api/v1/aa/language.json"
       }
@@ -215,18 +215,18 @@ python scripts/fetch_aa.py     # 写 data-aa/（可设 AA_API_KEY）
     "source_url": "https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset",
     "fetched_at": "YYYY-MM-DDTHH:MM:SS.ssssss+00:00",
     "last_updated": "YYYY-MM-DD",
-    "model_count": <int>
+    "model_count": [int]
   },
   "models": [
     {
       "rank": 1,
-      "model": "<model-slug>",
-      "model_display": "<Model Display Name>",
-      "vendor": "<vendor>",
+      "model": "[model-slug]",
+      "model_display": "[Model Display Name]",
+      "vendor": "[vendor]",
       "license": "proprietary",
-      "score": <number>,
-      "ci": <number>,
-      "votes": <int>
+      "score": [number],
+      "ci": [number],
+      "votes": [int]
     }
   ]
 }
@@ -260,16 +260,16 @@ python scripts/fetch_aa.py     # 写 data-aa/（可设 AA_API_KEY）
   "columns": ["rank", "model", "vendor", "score", "price_in", "price_out", "speed"],
   "date": "YYYY-MM-DD",
   "board": "language",
-  "count": <int>,
+  "count": [int],
   "models": [
     {
-      "model": "<model-slug>",
-      "model_display": "<Model Display Name>",
-      "vendor": "<vendor>",
-      "index": <number>,
-      "price_in": <number>,
-      "price_out": <number>,
-      "speed": <number>,
+      "model": "[model-slug]",
+      "model_display": "[Model Display Name]",
+      "vendor": "[vendor]",
+      "index": [number],
+      "price_in": [number],
+      "price_out": [number],
+      "speed": [number],
       "open_weights": null,
       "release_date": "YYYY-MM-DD"
     }
@@ -285,7 +285,7 @@ python scripts/fetch_aa.py     # 写 data-aa/（可设 AA_API_KEY）
 |---|---|---|
 | 数据来源 | arena.ai 页面解析 | LMArena 官方 HF parquet |
 | 覆盖榜单 | 仅 Arena | Arena + Artificial Analysis 两类 |
-| 分类切片 | 无 | `all/<slug>.json` + `/api/v1/.../<category>.json` |
+| 分类切片 | 无 | `all/[slug].json` + `/api/v1/.../[category].json` |
 | 历史 | 每天一个目录，保留历史 | 只保留最新一天 |
 | 发布 | 动态 API 网关 `api.wulong.dev` | 站点静态 API `/api/v1` + raw GitHub |
 | 仓库体积 | 每天增加约 10 MB | 恒定（`data` 分支单提交覆盖） |

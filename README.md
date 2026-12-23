@@ -1,28 +1,31 @@
 # Arena AI Leaderboards
 
+[![Based on](https://img.shields.io/badge/Based%20on-oolong--tea--2026-blue?style=flat-square&logo=github)](https://github.com/oolong-tea-2026/arena-ai-leaderboards)
+[![license](https://img.shields.io/badge/License-MIT-A31F34?style=flat-square)](./LICENSE)
 
-
-**阅前须知：**本文出现的占位符不是实际值，含义如下：
-
-| 占位符 | 含义 |
-|---|---|
-| `YYYY-MM-DD` | 日期，随抓取日期变化 |
-| `YYYY-MM-DDTHH:MM:SS.ssssss+00:00` | 微秒级时间戳 |
-| `YYYY-MM-DDTHH:MM:SSZ` | 秒级 UTC 时间戳 |
-| `<date>` | `data/` 下的日期目录名，即 `YYYY-MM-DD` |
-| `<slug>` | 榜单 id，如 `text`、`language` |
-| `<category>` | 分类切片名，如 `chinese`、`coding` |
-| `<config>` | Hugging Face 数据集中的配置名 |
-| `<model-slug>` | 模型 id |
-| `<Model Display Name>` | 模型展示名 |
-| `<vendor>` | 厂商名 |
-| `<int>` | 整数，随当天数据变化 |
-| `<number>` | 小数或任意数值，随当天数据变化 |
-| `…` | 省略的同类项 |
+> [!NOTE]
+> 阅前须知：
+> 本文出现的占位符不是实际值，含义如下：
+>
+> | 占位符 | 含义 |
+> |---|---|
+> | `YYYY-MM-DD` | 日期，随抓取日期变化 |
+> | `YYYY-MM-DDTHH:MM:SS.ssssss+00:00` | 微秒级时间戳 |
+> | `YYYY-MM-DDTHH:MM:SSZ` | 秒级 UTC 时间戳 |
+> | `<date>` | `data/` 下的日期目录名，即 `YYYY-MM-DD` |
+> | `<slug>` | 榜单 id，如 `text`、`language` |
+> | `<category>` | 分类切片名，如 `chinese`、`coding` |
+> | `<config>` | Hugging Face 数据集中的配置名 |
+> | `<model-slug>` | 模型 id |
+> | `<Model Display Name>` | 模型展示名 |
+> | `<vendor>` | 厂商名 |
+> | `<int>` | 整数，随当天数据变化 |
+> | `<number>` | 小数或任意数值，随当天数据变化 |
+> | `…` | 省略的同类项 |
 
 ## 关于本仓库
 
-- 本仓库是 **[oolong-tea-2026/arena-ai-leaderboards](https://github.com/oolong-tea-2026/arena-ai-leaderboards)** 的衍生改造版，抓取思路与仓库骨架来自原仓库，数据源、数据结构与发布方式按 **[个人网站的 AI 排行榜](https://www.valency.cn/ai-leaderboards/)** 重新设计。
+- 本仓库是 **[oolong-tea-2026/arena-ai-leaderboards](https://github.com/oolong-tea-2026/arena-ai-leaderboards)** 的衍生改造版，抓取思路与仓库骨架来自原仓库，数据源、数据结构与发布方式按**[个人网站的 AI 排行榜](https://www.valency.cn/ai-leaderboards/)**重新设计。
 - arena.ai 没有公开 API，原仓库的做法是**用 Jina Reader 把榜单页面转成文本，再让 LLM 解析成 JSON**。
 - 但现在 arena.ai 启用了 Cloudflare bot management，在中国访问或从 GitHub Actions 请求会被 403 拦下，原仓库的抓取方案从 2026-10-08 起就失效了。因此本仓库改用 **LMArena 官方发布在 Hugging Face 的结构化数据集**（`lmarena-ai/leaderboard-dataset` 的 parquet 分片）。纯文件下载，不用浏览器、不用 key、也不受 WAF 影响。
 - 本仓库**只负责抓取、保存每天的数据**，榜单页面与 API 由个人网站仓库（`lamp23333.github.io`，绑定 `valency.cn`）负责，它每小时取走本仓库的当天数据，生成 `/api/v1` 并部署上线。
@@ -233,12 +236,12 @@ python scripts/fetch_aa.py     # 写 data-aa/（可设 AA_API_KEY）
 |---|---|---|
 | `rank` | int | 名次 |
 | `model` | string | 模型 id（slug 形式） |
-| `model_display` | string 或 null | 展示名（带模式后缀，如 `(Max)`、`(High)`） |
-| `vendor` | string 或 null | 厂商 |
-| `license` | `"proprietary"` / `"open"` / null | 许可类别 |
-| `score` | number 或 null | Arena 分数 |
-| `ci` | number 或 null | 95% 置信区间（±） |
-| `votes` | int 或 null | 票数 |
+| `model_display` | string \| null | 展示名（带模式后缀，如 `(Max)`、`(High)`） |
+| `vendor` | string \| null | 厂商 |
+| `license` | `"proprietary"` \| `"open"` \| null | 许可类别 |
+| `score` | number \| null | Arena 分数 |
+| `ci` | number \| null | 95% 置信区间（±） |
+| `votes` | int \| null | 票数 |
 
 `meta.last_updated` 是**榜单官方自报的更新日**，可能比 `fetched_at` 早很多（官方不动榜就是这样）；`meta.category` 只在分类切片里有。
 

@@ -1,7 +1,5 @@
 # Arena AI Leaderboards
 
-
-
 ## 关于本仓库
 
 - 本仓库是 **[oolong-tea-2026/arena-ai-leaderboards](https://github.com/oolong-tea-2026/arena-ai-leaderboards)** 的衍生改造版，抓取思路与仓库骨架来自原仓库，数据源、数据结构与发布方式按**[个人网站的 AI 排行榜](https://www.valency.cn/ai-leaderboards/)**重新设计。

@@ -235,12 +235,12 @@ python scripts/fetch_aa.py     # 写 data-aa/（可设 AA_API_KEY）
 |---|---|---|
 | `rank` | int | 名次 |
 | `model` | string | 模型 id（slug 形式） |
-| `model_display` | string \| null | 展示名（带模式后缀，如 `(Max)`、`(High)`） |
-| `vendor` | string \| null | 厂商 |
-| `license` | `"proprietary"` \| `"open"` \| null | 许可类别 |
-| `score` | number \| null | Arena 分数 |
-| `ci` | number \| null | 95% 置信区间（±） |
-| `votes` | int \| null | 票数 |
+| `model_display` | string 或 null | 展示名（带模式后缀，如 `(Max)`、`(High)`） |
+| `vendor` | string 或 null | 厂商 |
+| `license` | `"proprietary"` 或 `"open"` 或 null | 许可类别 |
+| `score` | number 或 null | Arena 分数 |
+| `ci` | number 或 null | 95% 置信区间（±） |
+| `votes` | int 或 null | 票数 |
 
 `meta.last_updated` 是**榜单官方自报的更新日**，可能比 `fetched_at` 早很多（官方不动榜就是这样）；`meta.category` 只在分类切片里有。
 
@@ -280,7 +280,7 @@ python scripts/fetch_aa.py     # 写 data-aa/（可设 AA_API_KEY）
 
 ## 和原仓库的区别
 
-| | 原仓库 `@oolong-tea-2026` | 本仓库 |
+| 对比项 | 原仓库 `@oolong-tea-2026` | 本仓库 |
 |---|---|---|
 | 数据来源 | arena.ai 页面解析 | LMArena 官方 HF parquet |
 | 覆盖榜单 | 仅 Arena | Arena + Artificial Analysis 两类 |

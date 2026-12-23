@@ -1,7 +1,6 @@
 # Arena AI Leaderboards
 
-[![Based on](https://img.shields.io/badge/Based%20on-oolong--tea--2026-blue?style=flat-square&logo=github)](https://github.com/oolong-tea-2026/arena-ai-leaderboards)
-[![license](https://img.shields.io/badge/License-MIT-A31F34?style=flat-square)](./LICENSE)
+
 
 **阅前须知：**本文出现的占位符不是实际值，含义如下：
 

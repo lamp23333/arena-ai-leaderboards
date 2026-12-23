@@ -3,25 +3,27 @@
 [![Based on](https://img.shields.io/badge/Based%20on-oolong--tea--2026-blue?style=flat-square&logo=github)](https://github.com/oolong-tea-2026/arena-ai-leaderboards)
 [![license](https://img.shields.io/badge/License-MIT-A31F34?style=flat-square)](./LICENSE)
 
-> [!NOTE]
-> 阅前须知：
-> 本文出现的占位符不是实际值，含义如下：
->
-> | 占位符 | 含义 |
-> |---|---|
-> | `YYYY-MM-DD` | 日期，随抓取日期变化 |
-> | `YYYY-MM-DDTHH:MM:SS.ssssss+00:00` | 微秒级时间戳 |
-> | `YYYY-MM-DDTHH:MM:SSZ` | 秒级 UTC 时间戳 |
-> | `[date]` | `data/` 下的日期目录名，即 `YYYY-MM-DD` |
-> | `[slug]` | 榜单 id，如 `text`、`language` |
-> | `[category]` | 分类切片名，如 `chinese`、`coding` |
-> | `[config]` | Hugging Face 数据集中的配置名 |
-> | `[model-slug]` | 模型 id |
-> | `[Model Display Name]` | 模型展示名 |
-> | `[vendor]` | 厂商名 |
-> | `[int]` | 整数，随当天数据变化 |
-> | `[number]` | 小数或任意数值，随当天数据变化 |
-> | `…` | 省略的同类项 |
+<details>
+<summary>阅前须知：本文出现的占位符不是实际值，含义如下：</summary>
+
+| 占位符 | 含义 |
+|---|---|
+| `YYYY-MM-DD` | 日期，随抓取日期变化 |
+| `YYYY-MM-DDTHH:MM:SS.ssssss+00:00` | 微秒级时间戳 |
+| `YYYY-MM-DDTHH:MM:SSZ` | 秒级 UTC 时间戳 |
+| `[date]` | `data/` 下的日期目录名，即 `YYYY-MM-DD` |
+| `[slug]` | 榜单 id，如 `text`、`language` |
+| `[category]` | 分类切片名，如 `chinese`、`coding` |
+| `[config]` | Hugging Face 数据集中的配置名 |
+| `[model-slug]` | 模型 id |
+| `[Model Display Name]` | 模型展示名 |
+| `[vendor]` | 厂商名 |
+| `[int]` | 整数，随当天数据变化 |
+| `[number]` | 小数或任意数值，随当天数据变化 |
+| `…` | 省略的同类项 |
+
+</details>
+
 
 ## 关于本仓库
 

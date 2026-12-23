@@ -1,7 +1,7 @@
 # Arena AI Leaderboards
 
-[![Based on](https://img.shields.io/badge/Based%20on-oolong--tea--2026-blue?style=flat-square&logo=github)](https://github.com/oolong-tea-2026/arena-ai-leaderboards)
-[![license](https://img.shields.io/badge/License-MIT-A31F34?style=flat-square)](./LICENSE)
+[![Based on](./.github/badges/based-on.svg)](https://github.com/oolong-tea-2026/arena-ai-leaderboards)
+[![license](./.github/badges/license.svg)](./LICENSE)
 
 > [!NOTE]
 > 阅前须知：

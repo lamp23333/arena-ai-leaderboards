@@ -3,11 +3,6 @@
 [![Based on](https://lamp23333.github.io/badge/based-on.svg)](https://github.com/oolong-tea-2026/arena-ai-leaderboards)
 [![license](https://lamp23333.github.io/badge/license.svg)](./LICENSE)
 
-# Arena AI Leaderboards
-
-[![basedon](https://img.shields.io/badge/Based%20on-oolong--tea--2026-blue?style=flat-square&logo=github)](https://github.com/oolong-tea-2026/arena-ai-leaderboards)
-[![license](https://img.shields.io/badge/License-MIT-A31F34?style=flat-square)](./LICENSE)
-
 ## 关于本仓库
 
 - 本仓库是 **[oolong-tea-2026/arena-ai-leaderboards](https://github.com/oolong-tea-2026/arena-ai-leaderboards)** 的衍生改造版，抓取思路与仓库骨架来自原仓库，数据源、数据结构与发布方式按**[个人网站的 AI 排行榜](https://www.valency.cn/ai-leaderboards/)**重新设计。

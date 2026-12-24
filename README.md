@@ -3,131 +3,133 @@
 [![Based on](https://img.shields.io/badge/Based%20on-oolong--tea--2026-blue?style=flat-square&logo=github)](https://github.com/oolong-tea-2026/arena-ai-leaderboards)
 [![license](https://img.shields.io/badge/License-MIT-A31F34?style=flat-square)](./LICENSE)
 
+English | [简体中文](./README.zh-hans.md)
+
 > [!NOTE]
-> 阅前须知：本文出现的占位符不是实际值，含义如下
+> Note before reading: the placeholders in this document are not real values. Their meanings are as follows:
 >
-> - `YYYY-MM-DD` —— 日期，随抓取日期变化
-> - `YYYY-MM-DDTHH:MM:SS.ssssss+00:00` —— 微秒级时间戳
-> - `YYYY-MM-DDTHH:MM:SSZ` —— 秒级 UTC 时间戳
-> - `[date]` —— `data/` 下的日期目录名，即 `YYYY-MM-DD`
-> - `[slug]` —— 榜单 id，如 `text`、`language`
-> - `[category]` —— 分类切片名，如 `chinese`、`coding`
-> - `[config]` —— Hugging Face 数据集中的配置名
-> - `[model-slug]` —— 模型 id
-> - `[Model Display Name]` —— 模型展示名
-> - `[vendor]` —— 厂商名
-> - `[int]` —— 整数，随当天数据变化
-> - `[number]` —— 小数或任意数值，随当天数据变化
-> - `…` —— 省略的同类项
+> - `YYYY-MM-DD` — a date, varying with the fetch date
+> - `YYYY-MM-DDTHH:MM:SS.ssssss+00:00` — a microsecond-precision timestamp
+> - `YYYY-MM-DDTHH:MM:SSZ` — a second-precision UTC timestamp
+> - `[date]` — the name of a date directory under `data/`, i.e. `YYYY-MM-DD`
+> - `[slug]` — a leaderboard id, such as `text`, `language`
+> - `[category]` — a category slice name, such as `chinese`, `coding`
+> - `[config]` — a config name in the Hugging Face dataset
+> - `[model-slug]` — a model id
+> - `[Model Display Name]` — a model display name
+> - `[vendor]` — a vendor name
+> - `[int]` — an integer, varying with the day's data
+> - `[number]` — a decimal or arbitrary numeric value, varying with the day's data
+> - `…` — omitted items of the same kind
 
 
-## 关于本仓库
+## About this repository
 
-- 本仓库是 **[oolong-tea-2026/arena-ai-leaderboards](https://github.com/oolong-tea-2026/arena-ai-leaderboards)** 的衍生改造版，抓取思路与仓库骨架来自原仓库，数据源、数据结构与发布方式按 **[个人网站的 AI 排行榜](https://www.valency.cn/ai-leaderboards/)** 重新设计。
-- arena.ai 没有公开 API，原仓库的做法是**用 Jina Reader 把榜单页面转成文本，再让 LLM 解析成 JSON**。
-- 但现在 arena.ai 由 Cloudflare WAF 保护，在中国大陆直接访问或从 GitHub Actions 请求会被拦下返回 403，原仓库的抓取方案从 2026-10-08 起就失效了。因此本仓库改用 **LMArena 官方发布在 Hugging Face 的结构化数据集**（`lmarena-ai/leaderboard-dataset` 的 parquet 分片）。纯文件下载，不用浏览器、不用 key、也不受 WAF 影响。
-- **本仓库只负责抓取、保存每天的数据，榜单页面与 API 由个人网站仓库负责**，它每小时取走本仓库的当天数据，生成 `/api/v1` 并部署上线。
-- 数据写进仓库的 `data` 分支，每次抓取都用一整个无父提交覆盖它（不追加历史），且只保留最新一天的数据，这样仓库体积就不随天数增长了。否则按天累积，很快就会超过 jsDelivr 的 50 MB 上限，CDN 会直接拒绝服务。
-- 本仓库也抓取了 Artificial Analysis 的榜单数据，但**仅用于网站榜单的 API 数据来源失效时作兜底**。数据不如 Artificial Analysis 的 Data API 全面。
+- This repository is a derivative adaptation of **[oolong-tea-2026/arena-ai-leaderboards](https://github.com/oolong-tea-2026/arena-ai-leaderboards)**: the fetching approach and repository skeleton come from the original repository, while the data source, data structures, and publishing method are redesigned for **[the AI leaderboards on my personal website](https://www.valency.cn/ai-leaderboards/)**.
+- arena.ai has no public API. The original repository **uses Jina Reader to convert the leaderboard pages into text, and then has an LLM parse that text into JSON**.
+- But arena.ai is now protected by Cloudflare WAF: direct requests from mainland China or from GitHub Actions are blocked with a HTTP 403, so the original repository's fetching method has been broken since 2026-10-08. Therefore this repository uses **the structured dataset that LMArena officially publishes on Hugging Face** (the parquet shards of `lmarena-ai/leaderboard-dataset`). Plain file downloads — no browser, no key, and unaffected by WAF.
+- **This repository is only responsible for fetching and storing each day's data; the leaderboard pages and the API are handled by the personal website repository**, which takes this repository's daily data every hour, generates `/api/v1`, and deploys it.
+- The data is written to the `data` branch of this repository. Every fetch overwrites it with a single parentless commit (no history is appended), and only the latest day is kept, so the repository size does not grow with the number of days. Otherwise, accumulating day by day would quickly exceed jsDelivr's 50 MB limit and the CDN would refuse to serve it.
+- This repository also fetches leaderboard data from Artificial Analysis, but **only as a fallback for when the website's leaderboard API data source is unavailable**. The data is less complete than the Artificial Analysis Data API.
 
-## 仓库结构
+## Repository structure
 
 ```
-main  ← 代码（历史保留）
+main  ← code (history preserved)
 ├── scripts/
-│   ├── fetch_hf.py            Arena 侧：HF parquet → data/
-│   ├── fetch_aa.py            AA 侧：官方 API / 页面 RSC → data-aa/
-│   └── fetch_leaderboards.py  原仓库遗留的备选抓法（jina.ai + LLM 解析），默认不跑
+│   ├── fetch_hf.py            Arena side: HF parquet → data/
+│   ├── fetch_aa.py            AA side: official API / page RSC → data-aa/
+│   └── fetch_leaderboards.py  legacy fetcher from the original repo (jina.ai + LLM parsing), not run by default
 ├── schemas/
-│   ├── leaderboard.json       overall 榜单 schema
-│   ├── agent_leaderboard.json agent 类榜 schema
-│   └── index.json             日索引 schema
+│   ├── leaderboard.json       overall leaderboard schema
+│   ├── agent_leaderboard.json agent-type leaderboard schema
+│   └── index.json             daily index schema
 ├── .github/workflows/
-│   ├── fetch.yml              每日 01:37 UTC 抓 Arena
-│   ├── fetch-aa.yml           每日 02:17 UTC 抓 Artificial Analysis
-│   └── watchdog.yml           每 3 小时检查数据是不是今天的，不是就补跑
-└── LICENSE                     MIT
+│   ├── fetch.yml              daily 01:37 UTC — fetch Arena
+│   ├── fetch-aa.yml           daily 02:17 UTC — fetch Artificial Analysis
+│   └── watchdog.yml           every 3 hours — check whether the data is today's; re-run if not
+└── LICENSE                    MIT
 
-data  ← 数据（永远只有 1 个提交）
+data  ← data (always a single commit)
 ├── data/
 │   ├── latest.json            {"date": "YYYY-MM-DD", "path": "YYYY-MM-DD"}
 │   └── YYYY-MM-DD/
-│       ├── _index.json        当天目录 + 每榜统计
-│       ├── text.json  …       Arena overall 榜单
+│       ├── _index.json        index of that day + per-leaderboard stats
+│       ├── text.json  …       Arena overall leaderboards
 │       └── all/
-│           └── text.json …    榜单分类切片（每条 model 带 category）
+│           └── text.json …    leaderboard category slices (each model carries a category)
 ├── data-aa/
 │   ├── latest.json
 │   ├── YYYY-MM-DD.json
-│   └── YYYY-MM-DD/            AA 榜 + _index.json
-└── BOARDS.md                  可供人阅读的每榜单 Top 10 日报
+│   └── YYYY-MM-DD/            AA leaderboards + _index.json
+└── BOARDS.md                  human-readable Top 10 digest per leaderboard
 ```
 
-## 数据抓取原理
+## How the data is fetched
 
-### Arena 侧 —— `scripts/fetch_hf.py`
+### Arena side — `scripts/fetch_hf.py`
 
-- 数据源：Hugging Face 上 `lmarena-ai/leaderboard-dataset` 的 parquet 分片
+- Data source: the parquet shards of `lmarena-ai/leaderboard-dataset` on Hugging Face
   ```
   https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset/resolve/refs%2Fconvert%2Fparquet/[config]/latest/0000.parquet
   ```
-- 遍历 dataset 中的各个 config（`text` / `text-factuality` / `text-style-control` / `vision` / `document` / `search` / `search-factuality` / `search-style-control` / `image-edit` / `text-to-image` / `text-to-video` / `image-to-video` / `video-edit` / `webdev` / `agent*` 等），用 `pyarrow` 读表，`build_boards()` 拆成：
-  - `data/[date]/[slug].json` —— overall 榜单
-  - `data/[date]/all/[slug].json` —— 该榜的**全部分类**切片（比如 `text` 按 category 再分出 `chinese` / `coding` / `creative_writing` / `expert` / `hard_prompts` … 等多个切片，每条 model 带 `category` 字段）
-- 写盘前用 `schemas/*.json` 做 JSON Schema 校验；有错会记在 `_index.json` 而不是静默吞掉。
-- 落地：`data/[date]/...`、`data/latest.json`、`BOARDS.md`。
+- Iterates over the configs in the dataset (`text` / `text-factuality` / `text-style-control` / `vision` / `document` / `search` / `search-factuality` / `search-style-control` / `image-edit` / `text-to-image` / `text-to-video` / `image-to-video` / `video-edit` / `webdev` / `agent*`, etc.), reads the tables with `pyarrow`, and splits them with `build_boards()` into:
+  - `data/[date]/[slug].json` — the overall leaderboard
+  - `data/[date]/all/[slug].json` — **all** category slices of that leaderboard (for example, `text` is further split by category into many slices such as `chinese` / `coding` / `creative_writing` / `expert` / `hard_prompts` …; each model carries a `category` field)
+- Before writing, it validates against `schemas/*.json` with JSON Schema; errors are recorded in `_index.json` instead of being silently swallowed.
+- Output: `data/[date]/...`, `data/latest.json`, `BOARDS.md`.
 
-### Artificial Analysis 侧 —— `scripts/fetch_aa.py`
+### Artificial Analysis side — `scripts/fetch_aa.py`
 
-- 仓库 Secret 里有 `AA_API_KEY` 就走官方 API（`api/v2/language/models/free` 等）；
-- 没有 key 就解析 leaderboards 页面里的 Next.js RSC payload。
-- 落地 `data-aa/[date]/...`（`language`、`text-to-image`、`image-editing`、`text-to-video`、`text-to-video-audio`、`image-to-video`、`image-to-video-audio`、`text-to-speech`、`speech-to-speech`、`speech-to-text`、`music-instrumental`、`music-with-vocals` 等 AA 榜）、`data-aa/[date].json`、`data-aa/latest.json`。
+- If the repository secret `AA_API_KEY` is set, it uses the official API (`api/v2/language/models/free`, etc.);
+- Without a key, it parses the Next.js RSC payload from the leaderboards page.
+- Output: `data-aa/[date]/...` (AA leaderboards such as `language`, `text-to-image`, `image-editing`, `text-to-video`, `text-to-video-audio`, `image-to-video`, `image-to-video-audio`, `text-to-speech`, `speech-to-speech`, `speech-to-text`, `music-instrumental`, `music-with-vocals`), `data-aa/[date].json`, `data-aa/latest.json`.
 
-### 提交策略
+### Commit strategy
 
-1. 两个 fetch workflow 先 `git checkout origin/data -- data data-aa BOARDS.md`，把现网数据取进工作区（脚本要能对比/保留另一半数据）
-2. 跑抓取脚本
-3. **`Prune old days`**：只保留 `latest.json` 指向的那一天，旧日期删掉
-4. 用独立索引（`GIT_INDEX_FILE`）只把 `data` / `data-aa` / `BOARDS.md` 打成一棵**只含数据的树**，`git commit-tree` 生成**无父提交**，再 `git push --force origin $NEW:refs/heads/data`
-5. 两个 workflow 共享 `concurrency: group: arena-data`，串行执行，不会互相覆盖
+1. Both fetch workflows first run `git checkout origin/data -- data data-aa BOARDS.md` to bring the live data into the working tree (the script needs it to compare against / preserve the other half of the data)
+2. Run the fetching scripts
+3. **`Prune old days`**: keep only the day that `latest.json` points to, deleting older dates
+4. Using a separate index (`GIT_INDEX_FILE`), build a **data-only tree** from `data` / `data-aa` / `BOARDS.md`, create a **parentless commit** with `git commit-tree`, and then `git push --force origin $NEW:refs/heads/data`
+5. Both workflows share `concurrency: group: arena-data`, so they run serially and never overwrite each other
 
-### 时间表
+### Schedule
 
-| 时间 | 动作 |
+| Time | Action |
 |---|---|
-| 每日 01:37 UTC | `fetch.yml` 抓 Arena |
-| 每日 02:17 UTC | `fetch-aa.yml` 抓 Artificial Analysis |
-| 每 3 小时 | `watchdog.yml`：`data/latest.json` 或 `data-aa/latest.json` 不是今天就 `gh workflow run` 补跑 |
-| 每小时 :23（站点仓库） | 站点把本仓库 `data` 分支的最新一天搬过去，生成 `/api/v1` 并部署 |
+| Daily 01:37 UTC | `fetch.yml` fetches Arena |
+| Daily 02:17 UTC | `fetch-aa.yml` fetches Artificial Analysis |
+| Every 3 hours | `watchdog.yml`: if `data/latest.json` or `data-aa/latest.json` is not today's, catch up via `gh workflow run` |
+| Hourly at :23 (website repository) | The website pulls the latest day from this repository's `data` branch, generates `/api/v1`, and deploys it |
 
-## 数据使用方法
+## How to use the data
 
-### 1. 站点的静态只读 API（推荐，带 CORS）
+### 1. The website's static read-only API (recommended, CORS enabled)
 
 ```
-https://www.valency.cn/api/v1/index.json                     目录：两家榜单的日期与榜单列表
-https://www.valency.cn/api/v1/arena/[slug].json              Arena overall 榜单
-https://www.valency.cn/api/v1/arena/[slug]/[category].json   Arena 榜单分类切片
-https://www.valency.cn/api/v1/aa/[slug].json                 AA 榜
+https://www.valency.cn/api/v1/index.json                     Index: dates and leaderboard lists for both sources
+https://www.valency.cn/api/v1/arena/[slug].json              Arena overall leaderboards
+https://www.valency.cn/api/v1/arena/[slug]/[category].json   Arena leaderboard category slices
+https://www.valency.cn/api/v1/aa/[slug].json                 AA leaderboards
 ```
 
 ```bash
-# 先看目录（有哪些榜、日期、分类名）
+# start with the index (which leaderboards, dates, category names)
 curl https://www.valency.cn/api/v1/index.json
 
-# Arena 文本 overall 榜单
+# Arena text overall leaderboard
 curl https://www.valency.cn/api/v1/arena/text.json
 
-# 只要中文分类
+# the Chinese category only
 curl https://www.valency.cn/api/v1/arena/text/chinese.json
 
-# Artificial Analysis 语言模型榜
+# Artificial Analysis language models leaderboard
 curl https://www.valency.cn/api/v1/aa/language.json
 ```
 
-响应头带 `access-control-allow-origin: *`、`cache-control: max-age=600`，任何前端项目可以直接 `fetch`。
+The response headers include `access-control-allow-origin: *` and `cache-control: max-age=600`, so any frontend project can `fetch` it directly.
 
-`index.json` 长这样：
+`index.json` looks like this:
 
 ```json
 {
@@ -162,18 +164,18 @@ curl https://www.valency.cn/api/v1/aa/language.json
 }
 ```
 
-### 2. 直接读本仓库（`data` 分支的 raw 文件）
+### 2. Reading this repository directly (raw files from the `data` branch)
 
 ```bash
-# 最新日期指针
+# latest date pointer
 curl https://raw.githubusercontent.com/lamp23333/arena-ai-leaderboards/data/data/latest.json
-# 当天某个榜
+# a leaderboard for the day
 curl https://raw.githubusercontent.com/lamp23333/arena-ai-leaderboards/data/data/YYYY-MM-DD/text.json
-# 人类可读的日报
+# human-readable daily digest
 curl https://raw.githubusercontent.com/lamp23333/arena-ai-leaderboards/data/BOARDS.md
 ```
 
-> 注意路径是 `data/data/...`：前一个 `data` 是分支名，后一个 `data` 是目录。
+> Note that the path is `data/data/...`: the first `data` is the branch name, the second is the directory.
 
 ### 3. Python
 
@@ -188,22 +190,22 @@ for m in text["models"][:10]:
     name = m.get("model_display") or m["model"]
     print(f'#{m["rank"]:>2} {name} ({m.get("vendor")}) — {m["score"]:.1f} ±{m["ci"]}')
 
-# 分类切片
+# category slice
 zh = requests.get("https://www.valency.cn/api/v1/arena/text/chinese.json").json()
 for m in zh["models"][:5]:
     print(m["rank"], m["model"], m["score"])
 ```
 
-自己跑一遍也行（需要 Python 3，`pip install pyarrow jsonschema`）：
+You can also run it yourself (requires Python 3, `pip install pyarrow jsonschema`):
 
 ```bash
-python scripts/fetch_hf.py     # 写 data/ 与 BOARDS.md
-python scripts/fetch_aa.py     # 写 data-aa/（可设 AA_API_KEY）
+python scripts/fetch_hf.py     # writes data/ and BOARDS.md
+python scripts/fetch_aa.py     # writes data-aa/ (AA_API_KEY optional)
 ```
 
-## 数据格式
+## Data format
 
-### Arena 榜单
+### Arena leaderboards
 
 ```json
 {
@@ -230,22 +232,22 @@ python scripts/fetch_aa.py     # 写 data-aa/（可设 AA_API_KEY）
 }
 ```
 
-| 字段 | 类型 | 说明 |
+| Field | Type | Description |
 |---|---|---|
-| `rank` | int | 名次 |
-| `model` | string | 模型 id（slug 形式） |
-| `model_display` | string \| null | 展示名（带模式后缀，如 `(Max)`、`(High)`） |
-| `vendor` | string \| null | 厂商 |
-| `license` | `"proprietary"` \| `"open"` \| null | 许可类别 |
-| `score` | number \| null | Arena 分数 |
-| `ci` | number \| null | 95% 置信区间（±） |
-| `votes` | int \| null | 票数 |
+| `rank` | int | Ranking position |
+| `model` | string | Model id (slug form) |
+| `model_display` | string \| null | Display name (with mode suffix, e.g. `(Max)`, `(High)`) |
+| `vendor` | string \| null | Vendor |
+| `license` | `"proprietary"` \| `"open"` \| null | License category |
+| `score` | number \| null | Arena score |
+| `ci` | number \| null | 95% confidence interval (±) |
+| `votes` | int \| null | Vote count |
 
-`meta.last_updated` 是**榜单官方自报的更新日**，可能比 `fetched_at` 早很多（官方不动榜就是这样）；`meta.category` 只在分类切片里有。
+`meta.last_updated` is **the update date reported by the leaderboard itself**, and may be much earlier than `fetched_at` (that is normal when the official leaderboard does not change); `meta.category` is present only in category slices.
 
-### Artificial Analysis 榜单
+### Artificial Analysis leaderboards
 
-顶层直接就是 AA 的榜单对象，没有 `meta` 包一层：
+The top level is the AA leaderboard object itself, with no `meta` wrapper:
 
 ```json
 {
@@ -275,23 +277,23 @@ python scripts/fetch_aa.py     # 写 data-aa/（可设 AA_API_KEY）
 }
 ```
 
-不同榜的 `columns` 不同（语音、视频榜另有字段），以 `index.json` 里对应榜的 `columns` 为准。
+Different leaderboards have different `columns` (speech and video leaderboards have additional fields); refer to the `columns` of the corresponding leaderboard in `index.json`.
 
-## 和原仓库的区别
+## Differences from the original repository
 
-| | 原仓库 `@oolong-tea-2026` | 本仓库 |
+| | Original repository `@oolong-tea-2026` | This repository |
 |---|---|---|
-| 数据来源 | arena.ai 页面解析 | LMArena 官方 HF parquet |
-| 覆盖榜单 | 仅 Arena | Arena + Artificial Analysis 两类 |
-| 分类切片 | 无 | `all/[slug].json` + `/api/v1/.../[category].json` |
-| 历史 | 每天一个目录，保留历史 | 只保留最新一天 |
-| 发布 | 动态 API 网关 `api.wulong.dev` | 站点静态 API `/api/v1` + raw GitHub |
-| 仓库体积 | 每天增加约 10 MB | 恒定（`data` 分支单提交覆盖） |
+| Data source | arena.ai page parsing | LMArena official HF parquet |
+| Leaderboards covered | Arena only | Arena + Artificial Analysis (two sources) |
+| Category slices | None | `all/[slug].json` + `/api/v1/.../[category].json` |
+| History | One directory per day, history kept | Only the latest day kept |
+| Publishing | Dynamic API gateway `api.wulong.dev` | Static site API `/api/v1` + GitHub raw |
+| Repository size | ~10 MB added per day | Constant (`data` branch overwritten by a single commit) |
 
-## 致谢与声明
+## Credits and notices
 
-- 本仓库来自 **[oolong-tea-2026/arena-ai-leaderboards](https://github.com/oolong-tea-2026/arena-ai-leaderboards)** 。
-- 本仓库同样以 **MIT License** 发布，见 [LICENSE](./LICENSE)。
-- 数据分别来自 **LMArena**（`lmarena-ai/leaderboard-dataset`）与 **Artificial Analysis**，版权分别归 Arena Intelligence Inc. 和 Artificial Analysis, Inc. 所有；本仓库只做搬运与结构化整理，不代表上述机构的观点。
-- 本项目不用于任何商业盈利活动。
-- 本项目使用了 DeepSeek 进行开发辅助。
+- This repository originates from **[oolong-tea-2026/arena-ai-leaderboards](https://github.com/oolong-tea-2026/arena-ai-leaderboards)**.
+- This repository is likewise released under the **MIT License**; see [LICENSE](./LICENSE).
+- The data comes from **LMArena** (`lmarena-ai/leaderboard-dataset`) and **Artificial Analysis**; the copyrights belong to Arena Intelligence Inc. and Artificial Analysis, Inc. respectively. This repository only mirrors and structures the data and does not represent the views of the organizations mentioned above.
+- This project is not used for any commercial or profit-making activity.
+- This project used DeepSeek for development assistance.

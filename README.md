@@ -293,7 +293,6 @@ Different leaderboards have different `columns` (speech and video leaderboards h
 ## Credits and notices
 
 - This repository originates from **[oolong-tea-2026/arena-ai-leaderboards](https://github.com/oolong-tea-2026/arena-ai-leaderboards)**.
-- This repository is likewise released under the **MIT License**; see [LICENSE](./LICENSE).
 - The data comes from **LMArena** (`lmarena-ai/leaderboard-dataset`) and **Artificial Analysis**; the copyrights belong to Arena Intelligence Inc. and Artificial Analysis, Inc. respectively. This repository only mirrors and structures the data and does not represent the views of the organizations mentioned above.
 - This project is not used for any commercial or profit-making activity.
 - This project used DeepSeek for development assistance.

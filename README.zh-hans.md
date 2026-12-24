@@ -293,7 +293,10 @@ python scripts/fetch_aa.py     # 写 data-aa/（可设 AA_API_KEY）
 ## 致谢与声明
 
 - 本仓库来自 **[oolong-tea-2026/arena-ai-leaderboards](https://github.com/oolong-tea-2026/arena-ai-leaderboards)** 。
-- 本仓库同样以 **MIT License** 发布，见 [LICENSE](./LICENSE)。
 - 数据分别来自 **LMArena**（`lmarena-ai/leaderboard-dataset`）与 **Artificial Analysis**，版权分别归 Arena Intelligence Inc. 和 Artificial Analysis, Inc. 所有；本仓库只做搬运与结构化整理，不代表上述机构的观点。
 - 本项目不用于任何商业盈利活动。
 - 本项目使用了 DeepSeek 进行开发辅助。
+
+## License
+
+[MIT](./LICENSE)

@@ -25,7 +25,7 @@
 
 - 本仓库是 **[oolong-tea-2026/arena-ai-leaderboards](https://github.com/oolong-tea-2026/arena-ai-leaderboards)** 的衍生改造版，抓取思路与仓库骨架来自原仓库，数据源、数据结构与发布方式按 **[个人网站的 AI 排行榜](https://www.valency.cn/ai-leaderboards/)** 重新设计。
 - arena.ai 没有公开 API，原仓库的做法是**用 Jina Reader 把榜单页面转成文本，再让 LLM 解析成 JSON**。
-- 但现在 arena.ai 启用了 Cloudflare bot management，在中国访问或从 GitHub Actions 请求会被 403 拦下，原仓库的抓取方案从 2026-10-08 起就失效了。因此本仓库改用 **LMArena 官方发布在 Hugging Face 的结构化数据集**（`lmarena-ai/leaderboard-dataset` 的 parquet 分片）。纯文件下载，不用浏览器、不用 key、也不受 WAF 影响。
+- 但现在 arena.ai 由 Cloudflare WAF 保护，在中国大陆直接访问或从 GitHub Actions 请求会被拦下返回 403，原仓库的抓取方案从 2026-10-08 起就失效了。因此本仓库改用 **LMArena 官方发布在 Hugging Face 的结构化数据集**（`lmarena-ai/leaderboard-dataset` 的 parquet 分片）。纯文件下载，不用浏览器、不用 key、也不受 WAF 影响。
 - **本仓库只负责抓取、保存每天的数据，榜单页面与 API 由个人网站仓库负责**，它每小时取走本仓库的当天数据，生成 `/api/v1` 并部署上线。
 - 数据写进仓库的 `data` 分支，每次抓取都用一整个无父提交覆盖它（不追加历史），且只保留最新一天的数据，这样仓库体积就不随天数增长了。否则按天累积，很快就会超过 jsDelivr 的 50 MB 上限，CDN 会直接拒绝服务。
 - 本仓库也抓取了 Artificial Analysis 的榜单数据，但**仅用于网站榜单的 API 数据来源失效时作兜底**。数据不如 Artificial Analysis 的 Data API 全面。

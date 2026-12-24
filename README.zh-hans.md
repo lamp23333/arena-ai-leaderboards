@@ -26,8 +26,8 @@
 ## 关于本仓库
 
 - 本仓库是 **[oolong-tea-2026/arena-ai-leaderboards](https://github.com/oolong-tea-2026/arena-ai-leaderboards)** 的衍生改造版，抓取思路与仓库骨架来自原仓库，数据源、数据结构与发布方式按 **[个人网站的 AI 排行榜](https://www.valency.cn/ai-leaderboards/)** 重新设计。
-- arena.ai 没有公开 API，原仓库的做法是**用 Jina Reader 把榜单页面转成文本，再让 LLM 解析成 JSON**。
-- 但现在 arena.ai 由 Cloudflare WAF 保护，在中国大陆直接访问或从 GitHub Actions 请求会被拦下返回 403，原仓库的抓取方案从 2026-10-08 起就失效了。因此本仓库改用 **LMArena 官方发布在 Hugging Face 的结构化数据集**（`lmarena-ai/leaderboard-dataset` 的 parquet 分片）。纯文件下载，不用浏览器、不用 key、也不受 WAF 影响。
+- Arena AI 没有公开 API，原仓库的做法是**用 Jina Reader 把榜单页面转成文本，再让 LLM 解析成 JSON**。
+- 但现在 Arena AI 由 Cloudflare WAF 保护，在中国大陆直接访问或从 GitHub Actions 请求会被拦下返回 403，原仓库的抓取方案从 2026-10-08 起就失效了。因此本仓库改用 **LMArena 官方发布在 Hugging Face 的结构化数据集**（`lmarena-ai/leaderboard-dataset` 的 parquet 分片）。纯文件下载，不用浏览器、不用 key、也不受 WAF 影响。
 - **本仓库只负责抓取、保存每天的数据，榜单页面与 API 由个人网站仓库负责**，它每小时取走本仓库的当天数据，生成 `/api/v1` 并部署上线。
 - 数据写进仓库的 `data` 分支，每次抓取都用一整个无父提交覆盖它（不追加历史），且只保留最新一天的数据，这样仓库体积就不随天数增长了。否则按天累积，很快就会超过 jsDelivr 的 50 MB 上限，CDN 会直接拒绝服务。
 - 本仓库也抓取了 Artificial Analysis 的榜单数据，但**仅用于网站榜单的 API 数据来源失效时作兜底**。数据不如 Artificial Analysis 的 Data API 全面。
@@ -37,7 +37,7 @@
 ```
 main  ← 代码（历史保留）
 ├── scripts/
-│   ├── fetch_hf.py            Arena 侧：HF parquet → data/
+│   ├── fetch_hf.py            Arena AI 侧：HF parquet → data/
 │   ├── fetch_aa.py            AA 侧：官方 API / 页面 RSC → data-aa/
 │   └── fetch_leaderboards.py  原仓库遗留的备选抓法（jina.ai + LLM 解析），默认不跑
 ├── schemas/
@@ -45,7 +45,7 @@ main  ← 代码（历史保留）
 │   ├── agent_leaderboard.json agent 类榜 schema
 │   └── index.json             日索引 schema
 ├── .github/workflows/
-│   ├── fetch.yml              每日 01:37 UTC 抓 Arena
+│   ├── fetch.yml              每日 01:37 UTC 抓 Arena AI
 │   ├── fetch-aa.yml           每日 02:17 UTC 抓 Artificial Analysis
 │   └── watchdog.yml           每 3 小时检查数据是不是今天的，不是就补跑
 └── LICENSE                     MIT
@@ -55,7 +55,7 @@ data  ← 数据（永远只有 1 个提交）
 │   ├── latest.json            {"date": "YYYY-MM-DD", "path": "YYYY-MM-DD"}
 │   └── YYYY-MM-DD/
 │       ├── _index.json        当天目录 + 每榜统计
-│       ├── text.json  …       Arena overall 榜单
+│       ├── text.json  …       Arena AI overall 榜单
 │       └── all/
 │           └── text.json …    榜单分类切片（每条 model 带 category）
 ├── data-aa/
@@ -67,7 +67,7 @@ data  ← 数据（永远只有 1 个提交）
 
 ## 数据抓取原理
 
-### Arena 侧 —— `scripts/fetch_hf.py`
+### Arena AI 侧 —— `scripts/fetch_hf.py`
 
 - 数据源：Hugging Face 上 `lmarena-ai/leaderboard-dataset` 的 parquet 分片
   ```
@@ -97,7 +97,7 @@ data  ← 数据（永远只有 1 个提交）
 
 | 时间 | 动作 |
 |---|---|
-| 每日 01:37 UTC | `fetch.yml` 抓 Arena |
+| 每日 01:37 UTC | `fetch.yml` 抓 Arena AI |
 | 每日 02:17 UTC | `fetch-aa.yml` 抓 Artificial Analysis |
 | 每 3 小时 | `watchdog.yml`：`data/latest.json` 或 `data-aa/latest.json` 不是今天就 `gh workflow run` 补跑 |
 | 每小时 :23（站点仓库） | 站点把本仓库 `data` 分支的最新一天搬过去，生成 `/api/v1` 并部署 |
@@ -108,8 +108,8 @@ data  ← 数据（永远只有 1 个提交）
 
 ```
 https://www.valency.cn/api/v1/index.json                     目录：两家榜单的日期与榜单列表
-https://www.valency.cn/api/v1/arena/[slug].json              Arena overall 榜单
-https://www.valency.cn/api/v1/arena/[slug]/[category].json   Arena 榜单分类切片
+https://www.valency.cn/api/v1/arena/[slug].json              Arena AI overall 榜单
+https://www.valency.cn/api/v1/arena/[slug]/[category].json   Arena AI 榜单分类切片
 https://www.valency.cn/api/v1/aa/[slug].json                 AA 榜
 ```
 
@@ -117,7 +117,7 @@ https://www.valency.cn/api/v1/aa/[slug].json                 AA 榜
 # 先看目录（有哪些榜、日期、分类名）
 curl https://www.valency.cn/api/v1/index.json
 
-# Arena 文本 overall 榜单
+# Arena AI 文本 overall 榜单
 curl https://www.valency.cn/api/v1/arena/text.json
 
 # 只要中文分类
@@ -205,7 +205,7 @@ python scripts/fetch_aa.py     # 写 data-aa/（可设 AA_API_KEY）
 
 ## 数据格式
 
-### Arena 榜单
+### Arena AI 榜单
 
 ```json
 {
@@ -239,7 +239,7 @@ python scripts/fetch_aa.py     # 写 data-aa/（可设 AA_API_KEY）
 | `model_display` | string \| null | 展示名（带模式后缀，如 `(Max)`、`(High)`） |
 | `vendor` | string \| null | 厂商 |
 | `license` | `"proprietary"` \| `"open"` \| null | 许可类别 |
-| `score` | number \| null | Arena 分数 |
+| `score` | number \| null | Arena AI 分数 |
 | `ci` | number \| null | 95% 置信区间（±） |
 | `votes` | int \| null | 票数 |
 
@@ -283,8 +283,8 @@ python scripts/fetch_aa.py     # 写 data-aa/（可设 AA_API_KEY）
 
 | | 原仓库 `@oolong-tea-2026` | 本仓库 |
 |---|---|---|
-| 数据来源 | arena.ai 页面解析 | LMArena 官方 HF parquet |
-| 覆盖榜单 | 仅 Arena | Arena + Artificial Analysis 两类 |
+| 数据来源 | Arena AI 页面解析 | LMArena 官方 HF parquet |
+| 覆盖榜单 | 仅 Arena AI | Arena AI + Artificial Analysis 两类 |
 | 分类切片 | 无 | `all/[slug].json` + `/api/v1/.../[category].json` |
 | 历史 | 每天一个目录，保留历史 | 只保留最新一天 |
 | 发布 | 动态 API 网关 `api.wulong.dev` | 站点静态 API `/api/v1` + raw GitHub |

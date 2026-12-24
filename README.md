@@ -26,8 +26,8 @@ English | [简体中文](./README.zh-hans.md)
 ## About this repository
 
 - This repository is a derivative adaptation of **[oolong-tea-2026/arena-ai-leaderboards](https://github.com/oolong-tea-2026/arena-ai-leaderboards)**: the fetching approach and repository skeleton come from the original repository, while the data source, data structures, and publishing method are redesigned for **[the AI leaderboards on my personal website](https://www.valency.cn/ai-leaderboards/)**.
-- arena.ai has no public API. The original repository **uses Jina Reader to convert the leaderboard pages into text, and then has an LLM parse that text into JSON**.
-- But arena.ai is now protected by Cloudflare WAF: direct requests from mainland China or from GitHub Actions are blocked with a HTTP 403, so the original repository's fetching method has been broken since 2026-10-08. Therefore this repository uses **the structured dataset that LMArena officially publishes on Hugging Face** (the parquet shards of `lmarena-ai/leaderboard-dataset`). Plain file downloads — no browser, no key, and unaffected by WAF.
+- Arena AI has no public API. The original repository **uses Jina Reader to convert the leaderboard pages into text, and then has an LLM parse that text into JSON**.
+- But Arena AI is now protected by Cloudflare WAF: direct requests from mainland China or from GitHub Actions are blocked with a HTTP 403, so the original repository's fetching method has been broken since 2026-10-08. Therefore this repository uses **the structured dataset that LMArena officially publishes on Hugging Face** (the parquet shards of `lmarena-ai/leaderboard-dataset`). Plain file downloads — no browser, no key, and unaffected by WAF.
 - **This repository is only responsible for fetching and storing each day's data; the leaderboard pages and the API are handled by the personal website repository**, which takes this repository's daily data every hour, generates `/api/v1`, and deploys it.
 - The data is written to the `data` branch of this repository. Every fetch overwrites it with a single parentless commit (no history is appended), and only the latest day is kept, so the repository size does not grow with the number of days. Otherwise, accumulating day by day would quickly exceed jsDelivr's 50 MB limit and the CDN would refuse to serve it.
 - This repository also fetches leaderboard data from Artificial Analysis, but **only as a fallback for when the website's leaderboard API data source is unavailable**. The data is less complete than the Artificial Analysis Data API.
@@ -37,7 +37,7 @@ English | [简体中文](./README.zh-hans.md)
 ```
 main  ← code (history preserved)
 ├── scripts/
-│   ├── fetch_hf.py            Arena side: HF parquet → data/
+│   ├── fetch_hf.py            Arena AI side: HF parquet → data/
 │   ├── fetch_aa.py            AA side: official API / page RSC → data-aa/
 │   └── fetch_leaderboards.py  legacy fetcher from the original repo (jina.ai + LLM parsing), not run by default
 ├── schemas/
@@ -45,7 +45,7 @@ main  ← code (history preserved)
 │   ├── agent_leaderboard.json agent-type leaderboard schema
 │   └── index.json             daily index schema
 ├── .github/workflows/
-│   ├── fetch.yml              daily 01:37 UTC — fetch Arena
+│   ├── fetch.yml              daily 01:37 UTC — fetch Arena AI
 │   ├── fetch-aa.yml           daily 02:17 UTC — fetch Artificial Analysis
 │   └── watchdog.yml           every 3 hours — check whether the data is today's; re-run if not
 └── LICENSE                    MIT
@@ -55,7 +55,7 @@ data  ← data (always a single commit)
 │   ├── latest.json            {"date": "YYYY-MM-DD", "path": "YYYY-MM-DD"}
 │   └── YYYY-MM-DD/
 │       ├── _index.json        index of that day + per-leaderboard stats
-│       ├── text.json  …       Arena overall leaderboards
+│       ├── text.json  …       Arena AI overall leaderboards
 │       └── all/
 │           └── text.json …    leaderboard category slices (each model carries a category)
 ├── data-aa/
@@ -67,7 +67,7 @@ data  ← data (always a single commit)
 
 ## How the data is fetched
 
-### Arena side — `scripts/fetch_hf.py`
+### Arena AI side — `scripts/fetch_hf.py`
 
 - Data source: the parquet shards of `lmarena-ai/leaderboard-dataset` on Hugging Face
   ```
@@ -97,7 +97,7 @@ data  ← data (always a single commit)
 
 | Time | Action |
 |---|---|
-| Daily 01:37 UTC | `fetch.yml` fetches Arena |
+| Daily 01:37 UTC | `fetch.yml` fetches Arena AI |
 | Daily 02:17 UTC | `fetch-aa.yml` fetches Artificial Analysis |
 | Every 3 hours | `watchdog.yml`: if `data/latest.json` or `data-aa/latest.json` is not today's, catch up via `gh workflow run` |
 | Hourly at :23 (website repository) | The website pulls the latest day from this repository's `data` branch, generates `/api/v1`, and deploys it |
@@ -108,8 +108,8 @@ data  ← data (always a single commit)
 
 ```
 https://www.valency.cn/api/v1/index.json                     Index: dates and leaderboard lists for both sources
-https://www.valency.cn/api/v1/arena/[slug].json              Arena overall leaderboards
-https://www.valency.cn/api/v1/arena/[slug]/[category].json   Arena leaderboard category slices
+https://www.valency.cn/api/v1/arena/[slug].json              Arena AI overall leaderboards
+https://www.valency.cn/api/v1/arena/[slug]/[category].json   Arena AI leaderboard category slices
 https://www.valency.cn/api/v1/aa/[slug].json                 AA leaderboards
 ```
 
@@ -117,7 +117,7 @@ https://www.valency.cn/api/v1/aa/[slug].json                 AA leaderboards
 # start with the index (which leaderboards, dates, category names)
 curl https://www.valency.cn/api/v1/index.json
 
-# Arena text overall leaderboard
+# Arena AI text overall leaderboard
 curl https://www.valency.cn/api/v1/arena/text.json
 
 # the Chinese category only
@@ -205,7 +205,7 @@ python scripts/fetch_aa.py     # writes data-aa/ (AA_API_KEY optional)
 
 ## Data format
 
-### Arena leaderboards
+### Arena AI leaderboards
 
 ```json
 {
@@ -239,7 +239,7 @@ python scripts/fetch_aa.py     # writes data-aa/ (AA_API_KEY optional)
 | `model_display` | string \| null | Display name (with mode suffix, e.g. `(Max)`, `(High)`) |
 | `vendor` | string \| null | Vendor |
 | `license` | `"proprietary"` \| `"open"` \| null | License category |
-| `score` | number \| null | Arena score |
+| `score` | number \| null | Arena AI score |
 | `ci` | number \| null | 95% confidence interval (±) |
 | `votes` | int \| null | Vote count |
 
@@ -283,8 +283,8 @@ Different leaderboards have different `columns` (speech and video leaderboards h
 
 | | Original repository `@oolong-tea-2026` | This repository |
 |---|---|---|
-| Data source | arena.ai page parsing | LMArena official HF parquet |
-| Leaderboards covered | Arena only | Arena + Artificial Analysis (two sources) |
+| Data source | Arena AI page parsing | LMArena official HF parquet |
+| Leaderboards covered | Arena AI only | Arena AI + Artificial Analysis (two sources) |
 | Category slices | None | `all/[slug].json` + `/api/v1/.../[category].json` |
 | History | One directory per day, history kept | Only the latest day kept |
 | Publishing | Dynamic API gateway `api.wulong.dev` | Static site API `/api/v1` + GitHub raw |

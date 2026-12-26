@@ -1,0 +1,180 @@
+{
+  "meta": {
+    "leaderboard": "video-edit",
+    "source_url": "https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset",
+    "fetched_at": "2026-12-26T07:45:52.186794+00:00",
+    "last_updated": "2026-12-22",
+    "rows": 14,
+    "categories": [
+      "overall"
+    ],
+    "columns": {
+      "model": "model_name",
+      "org": "organization",
+      "license": "license",
+      "category": "category",
+      "date": "leaderboard_publish_date",
+      "rank": "rank",
+      "score": "rating",
+      "lower": "rating_lower",
+      "upper": "rating_upper",
+      "votes": "vote_count"
+    }
+  },
+  "models": [
+    {
+      "rank": 1,
+      "model": "muse-video-2",
+      "model_display": "Muse Video 2",
+      "vendor": "meta",
+      "license": "proprietary",
+      "score": 1454.2779467166595,
+      "ci": 20.1808,
+      "votes": 1023,
+      "category": "overall"
+    },
+    {
+      "rank": 2,
+      "model": "dreamina-seedance-2-6-720p",
+      "model_display": "Dreamina Seedance 2.6 (720p)",
+      "vendor": "bytedance",
+      "license": "proprietary",
+      "score": 1442.9867788394886,
+      "ci": 21.9981,
+      "votes": 751,
+      "category": "overall"
+    },
+    {
+      "rank": 3,
+      "model": "wan-3-0",
+      "model_display": "Wan 3.0",
+      "vendor": "alibaba",
+      "license": "proprietary",
+      "score": 1424.6057925338216,
+      "ci": 14.1612,
+      "votes": 2058,
+      "category": "overall"
+    },
+    {
+      "rank": 4,
+      "model": "dreamina-seedance-2-5-720p",
+      "model_display": "Dreamina Seedance 2.5 (720p)",
+      "vendor": "bytedance",
+      "license": "proprietary",
+      "score": 1408.9321240277638,
+      "ci": 10.9484,
+      "votes": 8501,
+      "category": "overall"
+    },
+    {
+      "rank": 5,
+      "model": "minimax-h3",
+      "model_display": "MiniMax H3",
+      "vendor": "minimax",
+      "license": "open",
+      "score": 1388.9813234679525,
+      "ci": 9.6255,
+      "votes": 14088,
+      "category": "overall"
+    },
+    {
+      "rank": 6,
+      "model": "gemini-omni-1-2-flash",
+      "model_display": "Gemini Omni 1.2 Flash",
+      "vendor": "google",
+      "license": "proprietary",
+      "score": 1387.5579603054102,
+      "ci": 11.7822,
+      "votes": 5652,
+      "category": "overall"
+    },
+    {
+      "rank": 7,
+      "model": "gemini-omni-flash",
+      "model_display": "Gemini Omni Flash",
+      "vendor": "google",
+      "license": "proprietary",
+      "score": 1384.4294189132538,
+      "ci": 11.6101,
+      "votes": 7632,
+      "category": "overall"
+    },
+    {
+      "rank": 8,
+      "model": "skyreels-v4",
+      "model_display": "SkyReels V4",
+      "vendor": "skyreel",
+      "license": "proprietary",
+      "score": 1362.231259274624,
+      "ci": 21.3281,
+      "votes": 697,
+      "category": "overall"
+    },
+    {
+      "rank": 9,
+      "model": "dreamina-seedance-2-0-720p",
+      "model_display": "Dreamina Seedance 2.0 (720p)",
+      "vendor": "bytedance",
+      "license": "proprietary",
+      "score": 1359.7712069844836,
+      "ci": 10.6095,
+      "votes": 9551,
+      "category": "overall"
+    },
+    {
+      "rank": 10,
+      "model": "happyhorse-1-0",
+      "model_display": "HappyHorse 1.0",
+      "vendor": "aorizon",
+      "license": "proprietary",
+      "score": 1305.4690609628472,
+      "ci": 13.8743,
+      "votes": 3251,
+      "category": "overall"
+    },
+    {
+      "rank": 11,
+      "model": "kling-o3-pro",
+      "model_display": "Kling O3 Pro",
+      "vendor": "kling",
+      "license": "proprietary",
+      "score": 1270.782890522076,
+      "ci": 8.3868,
+      "votes": 19710,
+      "category": "overall"
+    },
+    {
+      "rank": 12,
+      "model": "grok-imagine-video",
+      "model_display": "Grok Imagine Video",
+      "vendor": "xai",
+      "license": "proprietary",
+      "score": 1247.6345785396586,
+      "ci": 9.2111,
+      "votes": 19973,
+      "category": "overall"
+    },
+    {
+      "rank": 13,
+      "model": "kling-o1-pro",
+      "model_display": "Kling O1 Pro",
+      "vendor": "kling",
+      "license": "proprietary",
+      "score": 1191.0943612788833,
+      "ci": 9.2806,
+      "votes": 20251,
+      "category": "overall"
+    },
+    {
+      "rank": 14,
+      "model": "runway-gen-4-aleph",
+      "model_display": "Runway Gen-4 Aleph",
+      "vendor": "runway",
+      "license": "proprietary",
+      "score": 1181.0053547538096,
+      "ci": 9.0049,
+      "votes": 10153,
+      "category": "overall"
+    }
+  ]
+}

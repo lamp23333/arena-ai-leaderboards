@@ -1,0 +1,541 @@
+{
+  "meta": {
+    "leaderboard": "image-to-video",
+    "source_url": "https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset",
+    "fetched_at": "2026-12-26T07:45:52.186794+00:00",
+    "last_updated": "2026-12-22",
+    "model_count": 53
+  },
+  "models": [
+    {
+      "rank": 1,
+      "model": "muse-video-2",
+      "model_display": "Muse Video 2",
+      "vendor": "meta",
+      "license": "proprietary",
+      "score": 1583.7565084695252,
+      "ci": 13.2421,
+      "votes": 5746
+    },
+    {
+      "rank": 2,
+      "model": "dreamina-seedance-2-6-720p",
+      "model_display": "Dreamina Seedance 2.6 (720p)",
+      "vendor": "bytedance",
+      "license": "proprietary",
+      "score": 1571.2320239199657,
+      "ci": 19.0442,
+      "votes": 2205
+    },
+    {
+      "rank": 3,
+      "model": "gemini-omni-1-2-flash",
+      "model_display": "Gemini Omni 1.2 Flash",
+      "vendor": "google",
+      "license": "proprietary",
+      "score": 1510.822232293276,
+      "ci": 8.4183,
+      "votes": 144345
+    },
+    {
+      "rank": 4,
+      "model": "minimax-h3",
+      "model_display": "MiniMax H3",
+      "vendor": "minimax",
+      "license": "open",
+      "score": 1498.2144808061303,
+      "ci": 7.6289,
+      "votes": 179080
+    },
+    {
+      "rank": 5,
+      "model": "kling-4-0-20261103",
+      "model_display": "kling-4.0-20261103",
+      "vendor": "kling",
+      "license": "proprietary",
+      "score": 1497.758977389375,
+      "ci": 19.3228,
+      "votes": 1372
+    },
+    {
+      "rank": 6,
+      "model": "dreamina-seedance-2-5-720p",
+      "model_display": "Dreamina Seedance 2.5 (720p)",
+      "vendor": "bytedance",
+      "license": "proprietary",
+      "score": 1496.6548818332408,
+      "ci": 9.9862,
+      "votes": 62577
+    },
+    {
+      "rank": 7,
+      "model": "gemini-omni-1-1-flash",
+      "model_display": "Gemini Omni 1.1 Flash",
+      "vendor": "google",
+      "license": "proprietary",
+      "score": 1488.9359683369435,
+      "ci": 11.0785,
+      "votes": 3714
+    },
+    {
+      "rank": 8,
+      "model": "wan-3-0",
+      "model_display": "Wan 3.0",
+      "vendor": "alibaba",
+      "license": "proprietary",
+      "score": 1483.6295077559375,
+      "ci": 10.8295,
+      "votes": 3430
+    },
+    {
+      "rank": 9,
+      "model": "dreamina-seedance-2-0-720p",
+      "model_display": "Dreamina Seedance 2.0 (720p)",
+      "vendor": "bytedance",
+      "license": "proprietary",
+      "score": 1482.6337765389553,
+      "ci": 7.6286,
+      "votes": 163621
+    },
+    {
+      "rank": 10,
+      "model": "skyreels-v4",
+      "model_display": "SkyReels V4",
+      "vendor": "skyreel",
+      "license": "proprietary",
+      "score": 1478.359698595566,
+      "ci": 15.7685,
+      "votes": 1533
+    },
+    {
+      "rank": 11,
+      "model": "gemini-omni-flash",
+      "model_display": "Gemini Omni Flash",
+      "vendor": "google",
+      "license": "proprietary",
+      "score": 1470.2604837142862,
+      "ci": 6.8745,
+      "votes": 178100
+    },
+    {
+      "rank": 12,
+      "model": "hidream-o1-video-1-0",
+      "model_display": "HiDream-O1-Video-1.0",
+      "vendor": "hidream",
+      "license": "proprietary",
+      "score": 1457.0538729378031,
+      "ci": 9.0614,
+      "votes": 29555
+    },
+    {
+      "rank": 13,
+      "model": "flux-3-video-20260811",
+      "model_display": "FLUX 3 Video (20260811)",
+      "vendor": "bfl",
+      "license": "proprietary",
+      "score": 1456.5480741825832,
+      "ci": 6.8509,
+      "votes": 123018
+    },
+    {
+      "rank": 14,
+      "model": "grok-imagine-video-1-5-720p",
+      "model_display": "Grok Imagine Video 1.5 (720p)",
+      "vendor": "xai",
+      "license": "proprietary",
+      "score": 1451.2227841725635,
+      "ci": 6.0577,
+      "votes": 248620
+    },
+    {
+      "rank": 15,
+      "model": "happyhorse-1-0",
+      "model_display": "HappyHorse 1.0",
+      "vendor": "aorizon",
+      "license": "proprietary",
+      "score": 1443.5466996332016,
+      "ci": 10.2329,
+      "votes": 73162
+    },
+    {
+      "rank": 16,
+      "model": "wan-2-7",
+      "model_display": "Wan 2.7",
+      "vendor": "alibaba",
+      "license": "proprietary",
+      "score": 1429.711195908601,
+      "ci": 5.8581,
+      "votes": 116528
+    },
+    {
+      "rank": 17,
+      "model": "grok-imagine-video-720p",
+      "model_display": "Grok Imagine Video (720p)",
+      "vendor": "xai",
+      "license": "proprietary",
+      "score": 1406.4503349211582,
+      "ci": 4.8457,
+      "votes": 700451
+    },
+    {
+      "rank": 18,
+      "model": "veo-3-1-audio",
+      "model_display": "Veo 3.1 (Audio)",
+      "vendor": "google",
+      "license": "proprietary",
+      "score": 1398.9151065985338,
+      "ci": 10.5176,
+      "votes": 25235
+    },
+    {
+      "rank": 19,
+      "model": "veo-3-1-audio-1080p",
+      "model_display": "Veo 3.1 (Audio, 1080p)",
+      "vendor": "google",
+      "license": "proprietary",
+      "score": 1388.5915242924998,
+      "ci": 8.4881,
+      "votes": 54649
+    },
+    {
+      "rank": 20,
+      "model": "veo-3-1-fast-audio",
+      "model_display": "Veo 3.1 Fast (Audio)",
+      "vendor": "google",
+      "license": "proprietary",
+      "score": 1386.239360024918,
+      "ci": 8.8548,
+      "votes": 102424
+    },
+    {
+      "rank": 21,
+      "model": "grok-imagine-video-480p",
+      "model_display": "Grok Imagine Video (480p)",
+      "vendor": "xai",
+      "license": "proprietary",
+      "score": 1385.6231442995863,
+      "ci": 8.3495,
+      "votes": 19789
+    },
+    {
+      "rank": 22,
+      "model": "veo-3-1-fast-audio-1080p",
+      "model_display": "Veo 3.1 Fast (Audio, 1080p)",
+      "vendor": "google",
+      "license": "proprietary",
+      "score": 1373.021602676637,
+      "ci": 9.3308,
+      "votes": 55939
+    },
+    {
+      "rank": 23,
+      "model": "vidu-q3-pro",
+      "model_display": "Vidu Q3 Pro",
+      "vendor": "shengshu",
+      "license": "proprietary",
+      "score": 1362.9077147185408,
+      "ci": 8.5624,
+      "votes": 38435
+    },
+    {
+      "rank": 24,
+      "model": "kling-3-0-pro",
+      "model_display": "Kling 3.0 Pro",
+      "vendor": "kling",
+      "license": "proprietary",
+      "score": 1352.032648121055,
+      "ci": 5.6602,
+      "votes": 303324
+    },
+    {
+      "rank": 25,
+      "model": "veo-3-audio",
+      "model_display": "Veo 3 (Audio)",
+      "vendor": "google",
+      "license": "proprietary",
+      "score": 1331.6006083916263,
+      "ci": 11.4972,
+      "votes": 32392
+    },
+    {
+      "rank": 26,
+      "model": "veo-3-fast-audio",
+      "model_display": "Veo 3 Fast (Audio)",
+      "vendor": "google",
+      "license": "proprietary",
+      "score": 1327.5672974636382,
+      "ci": 9.5651,
+      "votes": 41228
+    },
+    {
+      "rank": 27,
+      "model": "wan-2-5-preview",
+      "model_display": "Wan 2.5 Preview",
+      "vendor": "alibaba",
+      "license": "proprietary",
+      "score": 1321.670320703477,
+      "ci": 10.3791,
+      "votes": 17035
+    },
+    {
+      "rank": 28,
+      "model": "wan-2-6",
+      "model_display": "Wan 2.6",
+      "vendor": "alibaba",
+      "license": "proprietary",
+      "score": 1309.6827479395406,
+      "ci": 6.5505,
+      "votes": 141640
+    },
+    {
+      "rank": 29,
+      "model": "seedance-1-5-pro",
+      "model_display": "Seedance 1.5 Pro",
+      "vendor": "bytedance",
+      "license": "proprietary",
+      "score": 1306.7528925411636,
+      "ci": 7.4001,
+      "votes": 252609
+    },
+    {
+      "rank": 30,
+      "model": "pixverse-v5-6",
+      "model_display": "PixVerse V5.6",
+      "vendor": "pixverse",
+      "license": "proprietary",
+      "score": 1298.3219688909248,
+      "ci": 7.3256,
+      "votes": 130245
+    },
+    {
+      "rank": 31,
+      "model": "kling-2-6-pro",
+      "model_display": "Kling 2.6 Pro",
+      "vendor": "kling",
+      "license": "proprietary",
+      "score": 1293.926892017443,
+      "ci": 7.6513,
+      "votes": 208464
+    },
+    {
+      "rank": 32,
+      "model": "kling-2-5-turbo-1080p",
+      "model_display": "Kling 2.5 Turbo (1080p)",
+      "vendor": "kling",
+      "license": "proprietary",
+      "score": 1276.4656423689007,
+      "ci": 12.6701,
+      "votes": 3799
+    },
+    {
+      "rank": 33,
+      "model": "seedance-1-0-pro",
+      "model_display": "Seedance 1.0 Pro",
+      "vendor": "bytedance",
+      "license": "proprietary",
+      "score": 1274.0176946947515,
+      "ci": 7.9758,
+      "votes": 34020
+    },
+    {
+      "rank": 34,
+      "model": "hailuo-2-3",
+      "model_display": "Hailuo 2.3",
+      "vendor": "minimax",
+      "license": "proprietary",
+      "score": 1262.9548199541773,
+      "ci": 4.8804,
+      "votes": 419362
+    },
+    {
+      "rank": 35,
+      "model": "veo-3",
+      "model_display": "Veo 3",
+      "vendor": "google",
+      "license": "proprietary",
+      "score": 1259.5529604155386,
+      "ci": 10.5182,
+      "votes": 26103
+    },
+    {
+      "rank": 36,
+      "model": "veo-3-fast",
+      "model_display": "Veo 3 Fast",
+      "vendor": "google",
+      "license": "proprietary",
+      "score": 1259.535100903714,
+      "ci": 9.9725,
+      "votes": 26300
+    },
+    {
+      "rank": 37,
+      "model": "vidu-q2-turbo",
+      "model_display": "Vidu Q2 Turbo",
+      "vendor": "shengshu",
+      "license": "proprietary",
+      "score": 1244.6853512194102,
+      "ci": 16.8826,
+      "votes": 2509
+    },
+    {
+      "rank": 38,
+      "model": "p-video",
+      "model_display": "P-Video",
+      "vendor": "pruna",
+      "license": "proprietary",
+      "score": 1240.3613505029564,
+      "ci": 16.0622,
+      "votes": 24332
+    },
+    {
+      "rank": 39,
+      "model": "kling-2-1-master",
+      "model_display": "Kling 2.1 Master",
+      "vendor": "kling",
+      "license": "proprietary",
+      "score": 1236.2443103950857,
+      "ci": 8.1287,
+      "votes": 29824
+    },
+    {
+      "rank": 40,
+      "model": "hailuo-02-pro",
+      "model_display": "Hailuo 02 Pro",
+      "vendor": "minimax",
+      "license": "proprietary",
+      "score": 1229.914988115499,
+      "ci": 10.8399,
+      "votes": 21743
+    },
+    {
+      "rank": 41,
+      "model": "kling-2-1-standard",
+      "model_display": "Kling 2.1 Standard",
+      "vendor": "kling",
+      "license": "proprietary",
+      "score": 1229.9036317339842,
+      "ci": 8.5815,
+      "votes": 29957
+    },
+    {
+      "rank": 42,
+      "model": "luma-ray3",
+      "model_display": "Luma Ray3",
+      "vendor": "luma-ai",
+      "license": "proprietary",
+      "score": 1227.2410837892685,
+      "ci": 19.0919,
+      "votes": 1585
+    },
+    {
+      "rank": 43,
+      "model": "hailuo-02-standard",
+      "model_display": "Hailuo 02 Standard",
+      "vendor": "minimax",
+      "license": "proprietary",
+      "score": 1225.017432007322,
+      "ci": 9.7719,
+      "votes": 21785
+    },
+    {
+      "rank": 44,
+      "model": "vidu-q2-pro",
+      "model_display": "Vidu Q2 Pro",
+      "vendor": "shengshu",
+      "license": "proprietary",
+      "score": 1224.4836645235755,
+      "ci": 16.8671,
+      "votes": 2614
+    },
+    {
+      "rank": 45,
+      "model": "hunyuanvideo-1-5",
+      "model_display": "HunyuanVideo 1.5",
+      "vendor": "tencent",
+      "license": "open",
+      "score": 1198.7972088381566,
+      "ci": 15.615,
+      "votes": 5495
+    },
+    {
+      "rank": 46,
+      "model": "hailuo-02-fast",
+      "model_display": "Hailuo 02 Fast",
+      "vendor": "minimax",
+      "license": "proprietary",
+      "score": 1195.1901326212687,
+      "ci": 10.8355,
+      "votes": 22519
+    },
+    {
+      "rank": 47,
+      "model": "seedance-1-0-lite",
+      "model_display": "Seedance 1.0 Lite",
+      "vendor": "bytedance",
+      "license": "proprietary",
+      "score": 1186.5282814160805,
+      "ci": 8.0085,
+      "votes": 33741
+    },
+    {
+      "rank": 48,
+      "model": "wan-2-2-a14b",
+      "model_display": "Wan 2.2 A14B",
+      "vendor": "alibaba",
+      "license": "open",
+      "score": 1171.5859099644363,
+      "ci": 10.2626,
+      "votes": 27054
+    },
+    {
+      "rank": 49,
+      "model": "veo-2",
+      "model_display": "Veo 2",
+      "vendor": "google",
+      "license": "proprietary",
+      "score": 1167.2188093142868,
+      "ci": 16.3685,
+      "votes": 10303
+    },
+    {
+      "rank": 50,
+      "model": "ltx-2-19b",
+      "model_display": "LTX-2 19B",
+      "vendor": "lightricks",
+      "license": "open",
+      "score": 1161.2915895999413,
+      "ci": 4.8434,
+      "votes": 310071
+    },
+    {
+      "rank": 51,
+      "model": "luma-ray2",
+      "model_display": "Luma Ray2",
+      "vendor": "luma-ai",
+      "license": "proprietary",
+      "score": 1110.041533374054,
+      "ci": 16.4472,
+      "votes": 9521
+    },
+    {
+      "rank": 52,
+      "model": "runway-gen-4-turbo",
+      "model_display": "Runway Gen-4 Turbo",
+      "vendor": "runway",
+      "license": "proprietary",
+      "score": 1053.8548260934017,
+      "ci": 13.6043,
+      "votes": 6801
+    },
+    {
+      "rank": 53,
+      "model": "pika-2-2",
+      "model_display": "Pika 2.2",
+      "vendor": "pika",
+      "license": "proprietary",
+      "score": 998.5223419064579,
+      "ci": 13.8833,
+      "votes": 8635
+    }
+  ]
+}

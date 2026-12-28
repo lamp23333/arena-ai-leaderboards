@@ -21,6 +21,8 @@ jobs:
     timeout-minutes: 10
     steps:
       - uses: actions/checkout@v4
+        with:
+          ref: data
 
       - name: Check data freshness
         env:
@@ -29,9 +31,8 @@ jobs:
         run: |
           set -u
           TODAY=$(date -u +%F)
-          BASE="https://raw.githubusercontent.com/$GITHUB_REPOSITORY/data"
-          ARENA=$(curl -s "$BASE/data/latest.json" | python3 -c "import json,sys;print(json.load(sys.stdin).get('date',''))")
-          AA=$(curl -s "$BASE/data-aa/latest.json" | python3 -c "import json,sys;print(json.load(sys.stdin).get('date',''))")
+          ARENA=$(python3 -c "import json;print(json.load(open('data/latest.json')).get('date',''))")
+          AA=$(python3 -c "import json;print(json.load(open('data-aa/latest.json')).get('date',''))")
           echo "today=$TODAY arena=$ARENA aa=$AA force=$FORCE"
 
           if [ "$ARENA" != "$TODAY" ] || [ "$FORCE" = "true" ]; then
